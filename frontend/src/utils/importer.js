@@ -1,5 +1,6 @@
 // CSV / XLSX reading and row validation for the import wizard.
 export function parseCSV(text) {
+  text = text.replace(/^\uFEFF/, '')
   const first = text.split(/\r?\n/)[0] || ''
   const delim = [';', '\t', ','].map((d) => [d, first.split(d).length]).sort((a, b) => b[1] - a[1])[0][0]
   const rows = []; let row = [], cur = '', q = false
@@ -14,6 +15,7 @@ export function parseCSV(text) {
   if (cur || row.length) { row.push(cur); rows.push(row) }
   return rows.filter((r) => r.some((c) => String(c).trim() !== ''))
 }
+
 
 export async function readFile(file) {
   const ext = file.name.split('.').pop().toLowerCase()
@@ -54,25 +56,56 @@ export function parseType(v) {
   return null
 }
 
-const guesses = { date: /date|jour|تاريخ/i, label: /desc|label|libell|design|article|intitul|nom|وصف/i, amount: /montant|amount|total|somme|prix|valeur|مبلغ/i, type: /type|sens|nature|نوع/i, category: /cat|فئة/i }
+const guesses = {
+  date: /date|jour|dt|created|تاريخ/i,
+  label: /desc|label|libell|design|article|intitul|motif|nom|client|fournisseur|وصف|البيان/i,
+  amount: /montant|amount|total|somme|prix|valeur|ttc|مبلغ/i,
+  type: /type|sens|nature|direction|نوع/i,
+  category: /cat|فئة/i,
+  debit: /debit|sortie|depense|decaissement|سحب/i,
+  credit: /credit|entree|recette|encaissement|ايداع/i,
+}
+
 export function guessMapping(headers) {
   const used = new Set(), map = {}
-  Object.entries(guesses).forEach(([k, re]) => { const i = headers.findIndex((h, idx) => !used.has(idx) && re.test(String(h))); map[k] = i >= 0 ? String(i) : ''; if (i >= 0) used.add(i) })
+  Object.entries(guesses).forEach(([k, re]) => {
+    const i = headers.findIndex((h, idx) => !used.has(idx) && re.test(norm(h)))
+    map[k] = i >= 0 ? String(i) : ''
+    if (i >= 0) used.add(i)
+  })
   return map
 }
 
 // Returns { ok, errors:[translation keys], tx } for one raw row.
-export function validateRow(r, map, catLookup) {
-  const get = (k) => (map[k] === '' ? undefined : r[+map[k]])
-  const errors = [], date = parseDate(get('date')), amount = parseAmount(get('amount')), label = String(get('label') ?? '').trim()
+export function validateRow(r, map, catLookup = {}) {
+  const get = (k) => (!map[k] && map[k] !== 0 ? undefined : r[+map[k]])
+  const errors = []
+  const date = parseDate(get('date'))
+  const label = String(get('label') ?? '').trim()
+
+  let amount = parseAmount(get('amount'))
+  const rawType = map.type === '' ? '' : String(get('type') ?? '').trim()
+  let type = rawType ? parseType(rawType) : null
+
+  // Fallback si pas de colonne "Montant" unique mais Débit / Crédit séparés
+  if (amount === null && (map.debit !== '' || map.credit !== '')) {
+    const credit = parseAmount(get('credit'))
+    const debit = parseAmount(get('debit'))
+    if (credit && credit > 0) { amount = credit; type = type || 'income' }
+    else if (debit && debit > 0) { amount = debit; type = type || 'expense' }
+  }
+
   if (!date) errors.push('errDate')
   if (amount === null || amount === 0) errors.push('errAmount')
   if (!label) errors.push('errLabel')
-  const rawType = map.type === '' ? '' : String(get('type') ?? '').trim()
-  let type = rawType ? parseType(rawType) : null
   if (rawType && !type) errors.push('errType')
-  if (!rawType && amount) type = amount < 0 ? 'expense' : 'income' // no type given: the sign decides
+  if (!rawType && !type && amount) type = amount < 0 ? 'expense' : 'income'
+
   const category = catLookup[norm(get('category'))] || 'other'
-  return { ok: !errors.length, errors, tx: errors.length ? null : { date, label, amount: Math.abs(amount), type, category, notes: '' } }
+  return {
+    ok: !errors.length,
+    errors,
+    tx: errors.length ? null : { date, label, amount: Math.abs(amount), type, category, notes: '' },
+  }
 }
 export const normalize = norm
