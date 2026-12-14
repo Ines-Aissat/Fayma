@@ -3,14 +3,18 @@
 
 /* Brand palette (official Fayma colors) */
 @theme {
-  --color-rose-soft: #E8AABE;
-  --color-rose: #DB6A8F;
-  --color-brand: #CA3C66;
+  /* Fayma palette: teal is the main brand colour, rose/berry is the secondary accent */
+  --color-brand: #CA3C66; /* primary actions, active navigation */
+  --color-brand-dark: #2F7F7E;  /* hover state and teal text on light backgrounds */
+  --color-brand-soft: #E8AABE;  
   --color-teal: #4AA3A2;
   --color-teal-soft: #A7E0E0;
+  --color-berry: #CA3C66;       /* expenses, alerts, errors */
+  --color-rose: #DB6A8F;
+  --color-rose-soft: #E8AABE;
   --font-sans: "Inter", "Segoe UI", system-ui, "Noto Sans Arabic", sans-serif;
 }
-body { @apply bg-[#FBF7F8] text-slate-800 antialiased; }
+body { @apply bg-[#F6FAFA] text-slate-800 antialiased; }
 .dark body { @apply bg-[#17141A] text-slate-200; }
 button { cursor: pointer; }
-:focus-visible { outline: 2px solid #4AA3A2; outline-offset: 2px; }
+:focus-visible { outline: 2px solid #2F7F7E; outline-offset: 2px; }

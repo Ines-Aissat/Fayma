@@ -16,7 +16,7 @@ export default function DelayModal({ event, onApply, onClose }) {
         <Field label={t('delayDays')} error={!ok && t('errNumber')}><input type="number" min="1" max="365" className={inputCls} value={days} onChange={(e) => setDays(e.target.value)} autoFocus /></Field>
         <dl className="grid grid-cols-2 gap-3 rounded-2xl bg-teal-soft/40 p-4 text-sm dark:bg-teal/15">
           <div><dt className="text-xs text-slate-500">{t('originalDate')}</dt><dd className="font-semibold">{fmtDate(event.date, long)}</dd></div>
-          <div><dt className="text-xs text-slate-500">{t('simulatedDate')}</dt><dd className="font-semibold text-brand">{ok ? fmtDate(addDaysISO(event.date, n), long) : '—'}</dd></div>
+          <div><dt className="text-xs text-slate-500">{t('simulatedDate')}</dt><dd className="font-semibold text-berry">{ok ? fmtDate(addDaysISO(event.date, n), long) : '—'}</dd></div>
         </dl>
         <p className="text-xs text-slate-500 dark:text-slate-400">{t('delayNote')}</p>
         <div className="flex justify-end gap-2"><button className={ghostBtn} onClick={onClose}>{t('cancel')}</button><button className={primaryBtn} disabled={!ok} onClick={() => { onApply(event.id, n); onClose() }}>{t('applyDelay')}</button></div>

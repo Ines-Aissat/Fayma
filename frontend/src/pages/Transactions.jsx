@@ -10,6 +10,7 @@ import ConfirmDialog from '../components/ui/ConfirmDialog'
 import DemoBanner from '../components/ui/DemoBanner'
 import AccountSelect from '../components/ui/AccountSelect'
 import CategorySelect from '../components/ui/CategorySelect'
+import { useOpenNew } from '../hooks/useOpenNew'
 import { inputCls, primaryBtn, ghostBtn, card } from '../components/ui/Field'
 
 export default function Transactions() {
@@ -18,7 +19,8 @@ export default function Transactions() {
   const [params] = useSearchParams()
   const blank = { q: '', type: '', category: '', accountId: params.get('account') || '', from: '', to: '', sort: 'dateDesc' }
   const [f, setF] = useState(blank)
-  const [form, setForm] = useState(null) // null | 'new' | transaction
+  const openNew = useOpenNew()
+  const [form, setForm] = useState(openNew ? 'new' : null) // null | 'new' | transaction
   const [del, setDel] = useState(null)
   const [importing, setImporting] = useState(false)
   const set = (k) => (e) => setF({ ...f, [k]: e?.target ? e.target.value : e })

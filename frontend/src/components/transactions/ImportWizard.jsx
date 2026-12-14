@@ -59,13 +59,13 @@ export default function ImportWizard({ onClose }) {
       ) : step === 1 ? (
         <div className="space-y-4">
           <div onDragOver={(e) => { e.preventDefault(); setDrag(true) }} onDragLeave={() => setDrag(false)} onDrop={(e) => { e.preventDefault(); setDrag(false); handleFile(e.dataTransfer.files[0]) }}
-            className={`flex flex-col items-center gap-3 rounded-2xl border-2 border-dashed p-10 text-center transition ${drag ? 'border-brand bg-brand/5' : 'border-rose-soft dark:border-white/20'}`}>
+            className={`flex flex-col items-center gap-3 rounded-2xl border-2 border-dashed p-10 text-center transition ${drag ? 'border-brand bg-brand/5' : 'border-teal-soft dark:border-white/20'}`}>
             <UploadCloud className="h-10 w-10 text-rose" aria-hidden />
             <p className="text-sm">{t('dropHere')}</p>
             <button className={ghostBtn} onClick={() => input.current.click()}>{t('chooseFile')}</button>
             <input ref={input} type="file" accept=".csv,.xlsx,.xls" className="hidden" onChange={(e) => handleFile(e.target.files[0])} aria-label={t('chooseFile')} />
           </div>
-          {error && <p role="alert" className="text-sm font-medium text-brand">{error}</p>}
+          {error && <p role="alert" className="text-sm font-medium text-berry">{error}</p>}
           {file && !error && <p className="flex items-center gap-2 text-sm"><FileSpreadsheet className="h-5 w-5 text-teal" /> <b>{file.name}</b> · {(file.size / 1024).toFixed(1)} KB · {table.rows.length} {t('line').toLowerCase()}s</p>}
           <div className="flex justify-end"><button className={primaryBtn} disabled={!file || !!error} onClick={() => setStep(2)}>{t('next')}</button></div>
         </div>
@@ -83,13 +83,13 @@ export default function ImportWizard({ onClose }) {
             <Field label={`${t('destAccount')} *`}><AccountSelect value={accountId} onChange={setAccountId} /></Field>
           </div>
           <p className="text-sm font-medium">{t('preview')}</p>
-          <div className="max-h-64 overflow-auto rounded-xl border border-rose-soft/40 dark:border-white/10">
+          <div className="max-h-64 overflow-auto rounded-xl border border-teal-soft/40 dark:border-white/10">
             <table className="w-full min-w-[560px] text-xs">
               <tbody>{parsed.slice(0, 12).map((p) => (
-                <tr key={p.line} className={`border-b border-rose-soft/20 dark:border-white/5 ${p.ok ? '' : 'bg-brand/10'}`}>
+                <tr key={p.line} className={`border-b border-teal-soft/20 dark:border-white/5 ${p.ok ? '' : 'bg-berry/10'}`}>
                   <td className="px-2 py-1.5 text-slate-500">{p.line}</td>
                   {p.ok ? <><td className="px-2">{p.tx.date}</td><td className="px-2">{p.tx.label}</td><td className="px-2">{t(p.tx.type === 'income' ? 'incoming' : 'outgoing')}</td><td className="px-2 text-end tabular-nums">{fmtMoney(p.tx.amount)}</td></>
-                    : <td colSpan={4} className="px-2 py-1.5 font-medium text-brand">{errText(p)} · <span className="font-normal text-slate-500">{p.raw.join(' | ').slice(0, 70)}</span></td>}
+                    : <td colSpan={4} className="px-2 py-1.5 font-medium text-berry">{errText(p)} · <span className="font-normal text-slate-500">{p.raw.join(' | ').slice(0, 70)}</span></td>}
                 </tr>))}</tbody>
             </table>
           </div>
@@ -99,10 +99,10 @@ export default function ImportWizard({ onClose }) {
         <div className="space-y-4">
           <div className="grid grid-cols-2 gap-3">
             <div className="rounded-2xl bg-teal-soft/50 p-4 dark:bg-teal/20"><p className="text-xs">{t('validRows')}</p><p className="text-2xl font-bold">{valid.length}</p></div>
-            <div className="rounded-2xl bg-rose-soft/40 p-4 dark:bg-brand/20"><p className="text-xs">{t('invalidRows')}</p><p className="text-2xl font-bold">{invalid.length}</p></div>
+            <div className="rounded-2xl bg-rose-soft/40 p-4 dark:bg-berry/20"><p className="text-xs">{t('invalidRows')}</p><p className="text-2xl font-bold">{invalid.length}</p></div>
           </div>
           {invalid.length > 0 && <ul className="max-h-40 overflow-y-auto rounded-xl bg-rose-soft/20 p-3 text-xs dark:bg-white/5">{invalid.map((p) => <li key={p.line}>{t('line')} {p.line} — {errText(p)}</li>)}</ul>}
-          {!valid.length && <p className="text-sm font-medium text-brand">{t('noValid')}</p>}
+          {!valid.length && <p className="text-sm font-medium text-berry">{t('noValid')}</p>}
           <div className="flex justify-between"><button className={ghostBtn} onClick={() => setStep(2)}>{t('back')}</button><button className={primaryBtn} disabled={!valid.length} onClick={confirm}>{t('confirmImport')}</button></div>
         </div>
       )}

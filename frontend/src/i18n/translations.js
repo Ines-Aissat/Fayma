@@ -58,6 +58,41 @@ export const translations = {
     uncertainty: 'عدم اليقين',
   },
 }
+
+// Authentication labels, written as key: [fr, en, ar] and merged into the dictionary above.
+const AUTH = {
+  authWelcome: ['Bienvenue sur Fayma', 'Welcome to Fayma', 'مرحباً بك في فايمة'],
+  authTagline: ['Anticipez votre trésorerie, en toute sérénité.', 'Anticipate your cash flow with peace of mind.', 'توقّع خزينتك بكل اطمئنان.'],
+  tabLogin: ['Se connecter', 'Log in', 'تسجيل الدخول'], tabRegister: ['Créer un compte', 'Sign up', 'إنشاء حساب'],
+  shopName: ['Nom du commerçant ou de la boutique', 'Merchant or shop name', 'اسم التاجر أو المحل'], email: ['Adresse e-mail', 'Email address', 'البريد الإلكتروني'],
+  password: ['Mot de passe', 'Password', 'كلمة المرور'], showPassword: ['Afficher le mot de passe', 'Show password', 'إظهار كلمة المرور'], hidePassword: ['Masquer le mot de passe', 'Hide password', 'إخفاء كلمة المرور'],
+  authOr: ['ou', 'or', 'أو'], demoMode: ['Continuer en mode démo', 'Continue in demo mode', 'المتابعة في الوضع التجريبي'],
+  demoHint: ['Explorez Fayma avec des données synthétiques, sans créer de compte.', 'Explore Fayma with synthetic data, no account needed.', 'استكشف فايمة ببيانات اصطناعية دون إنشاء حساب.'],
+  errEmail: ['Adresse e-mail invalide.', 'Invalid email address.', 'بريد إلكتروني غير صالح.'], errPasswordLen: ['6 caractères minimum.', 'At least 6 characters.', '6 أحرف على الأقل.'],
+  errCredentials: ['E-mail ou mot de passe incorrect.', 'Incorrect email or password.', 'بريد إلكتروني أو كلمة مرور غير صحيحة.'], errEmailExists: ['Un compte existe déjà avec cet e-mail.', 'An account already exists with this email.', 'يوجد حساب بهذا البريد بالفعل.'],
+  errGeneric: ['Une erreur est survenue. Réessayez.', 'Something went wrong. Please try again.', 'حدث خطأ. حاول مرة أخرى.'],
+  mockNote: ['Connexion simulée : les comptes sont enregistrés uniquement dans ce navigateur.', 'Simulated sign-in: accounts are stored in this browser only.', 'تسجيل دخول تجريبي: الحسابات محفوظة في هذا المتصفح فقط.'],
+  switchAccount: ['Changer de compte', 'Switch account', 'تغيير الحساب'], logout: ['Se déconnecter', 'Log out', 'تسجيل الخروج'], profileMenu: ['Menu du profil', 'Profile menu', 'قائمة الملف الشخصي'],
+}
+Object.entries(AUTH).forEach(([key, [fr, en, ar]]) => { translations.fr[key] = fr; translations.en[key] = en; translations.ar[key] = ar })
+
+
+// Home page labels (friendlier wording), key: [fr, en, ar].
+const HOME = {
+  helloName: ['Bonjour, {name} 👋', 'Hello, {name} 👋', 'مرحباً، {name} 👋'],
+  statusOk: ['Tout va bien cette semaine', 'All good this week', 'كل شيء على ما يرام هذا الأسبوع'],
+  watchPoints: ['point(s) à surveiller', 'thing(s) to watch', 'نقطة للمتابعة'], planEvent: ['Prévoir un événement', 'Plan an event', 'تخطيط حدث'],
+  next7: ['Prévision à 7 jours', 'Next 7 days', 'توقع 7 أيام'], vsToday: ['par rapport à aujourd’hui', 'compared to today', 'مقارنة باليوم'], nextDue: ['Prochaine échéance', 'Next due date', 'الموعد القادم'],
+  seeAll: ['Voir tout', 'See all', 'عرض الكل'], checkEvents: ['Voir mes échéances', 'View my due dates', 'عرض مواعيدي'], watchTitle: ['Points à surveiller', 'Things to watch', 'نقاط تستحق المتابعة'],
+  tipTitle: ['Le conseil du jour', 'Today’s tip', 'نصيحة اليوم'],
+  onbTitle: ['Bienvenue sur Fayma', 'Welcome to Fayma', 'مرحباً بك في فايمة'], onbSub: ['Commencez en 1 minute.', 'Get started in 1 minute.', 'ابدأ في دقيقة واحدة.'],
+  onbOwnTitle: ['Utiliser mes données', 'Use my own data', 'استخدام بياناتي'], onbOwnText: ['Créez votre caisse, puis ajoutez ou importez vos transactions (CSV / Excel).', 'Create your cash register, then add or import your transactions (CSV / Excel).', 'أنشئ صندوقك ثم أضف معاملاتك أو استوردها (CSV / Excel).'],
+  onbOwnBtn: ['Créer ma première caisse', 'Create my first account', 'إنشاء أول صندوق'], onbDemoTitle: ['Essayer la démo', 'Try the demo', 'جرّب النسخة التجريبية'],
+  onbDemoText: ['Découvrez Fayma avec un commerce fictif déjà rempli.', 'Discover Fayma with a ready-made fictional shop.', 'اكتشف فايمة مع محل وهمي جاهز.'],
+  chartTitle: ['Évolution prévue de votre caisse', 'Expected evolution of your cash', 'تطوّر صندوقك المتوقع'], rangeLabel: ['Fourchette probable', 'Likely range', 'المجال المحتمل'],
+}
+Object.entries(HOME).forEach(([key, [fr, en, ar]]) => { translations.fr[key] = fr; translations.en[key] = en; translations.ar[key] = ar })
+
 export const languages = [
   { code: 'fr', label: 'FR', dir: 'ltr', locale: 'fr-FR' },
   { code: 'ar', label: 'AR', dir: 'rtl', locale: 'ar-DZ' },

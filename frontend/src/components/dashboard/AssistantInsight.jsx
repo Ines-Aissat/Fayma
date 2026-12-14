@@ -1,15 +1,14 @@
 import { Lightbulb } from 'lucide-react'
 import { useApp } from '../../hooks/AppContext'
 
-// Text comes from predefined mock data (no LLM connected yet).
+// Daily tip. Text comes from predefined mock data (no LLM connected yet).
 export default function AssistantInsight({ text }) {
   const { t, tl } = useApp()
   return (
-    <section className="rounded-3xl border border-teal/30 bg-teal-soft/40 p-5 dark:border-teal/30 dark:bg-teal/10">
-      <h3 className="mb-2 flex items-center gap-2 font-semibold"><Lightbulb className="h-5 w-5 text-teal" aria-hidden /> {t('assistant')}</h3>
-      <span className="mb-2 inline-block rounded-full bg-white/70 px-2.5 py-0.5 text-xs font-semibold text-teal-900 dark:bg-white/10 dark:text-teal-soft">{t('suggestion')}</span>
+    <section className="rounded-2xl border border-teal-soft/50 border-s-4 border-s-rose-soft bg-white p-5 shadow-sm dark:border-white/10 dark:border-s-rose-soft/60 dark:bg-[#211D26]">
+      <h3 className="mb-2 flex items-center gap-2 font-semibold"><span className="flex h-8 w-8 items-center justify-center rounded-full bg-rose-soft/40 text-berry dark:bg-berry/20 dark:text-rose-soft"><Lightbulb className="h-4 w-4" aria-hidden /></span>{t('tipTitle')}</h3>
       <p className="text-sm leading-relaxed">{tl(text)}</p>
-      <p className="mt-3 text-xs text-slate-600 dark:text-slate-400">{t('advisory')}</p>
+      <p className="mt-3 text-xs text-slate-500 dark:text-slate-400">{t('advisory')}</p>
     </section>
   )
 }

@@ -3,10 +3,15 @@ import { buildDemoStore } from '../data/demoData'
 import { accountBalance, consolidatedBalance, applyDelay, resetDelay, todayISO } from '../utils/finance'
 
 // Single source of truth for accounts, transactions and future events (persisted in localStorage).
-const KEY = 'fayma-data-v2'
+export const dataKeyFor = (email) => `fayma-data-v2:${email}`
 const empty = { demoLoaded: false, accounts: [], transactions: [], events: [], nextTx: 1, nextEv: 1, nextAcc: 1 }
 const pad = (p, n) => `${p}-${String(n).padStart(4, '0')}`
-const init = () => { try { return { ...empty, ...JSON.parse(localStorage.getItem(KEY)) } } catch { return empty } }
+// Reads this user's saved data; a brand-new demo user starts with the synthetic scenario.
+const makeInit = (key, seedDemo) => () => {
+  if (!key) return empty
+  try { const raw = localStorage.getItem(key); if (raw) return { ...empty, ...JSON.parse(raw) } } catch { /* ignore corrupt data */ }
+  return seedDemo ? buildDemoStore() : empty
+}
 
 function reducer(s, a) {
   switch (a.type) {
@@ -34,9 +39,9 @@ function reducer(s, a) {
 const Ctx = createContext(null)
 export const useData = () => useContext(Ctx)
 
-export function DataProvider({ children }) {
-  const [s, d] = useReducer(reducer, undefined, init)
-  useEffect(() => { try { localStorage.setItem(KEY, JSON.stringify(s)) } catch { /* storage full or blocked */ } }, [s])
+export function DataProvider({ children, storageKey, seedDemo }) {
+  const [s, d] = useReducer(reducer, undefined, makeInit(storageKey, seedDemo))
+  useEffect(() => { try { if (storageKey) localStorage.setItem(storageKey, JSON.stringify(s)) } catch { /* storage full or blocked */ } }, [s])
   const value = useMemo(() => ({
     ...s,
     activeAccounts: s.accounts.filter((a) => !a.archived),
