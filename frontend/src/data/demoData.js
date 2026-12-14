@@ -67,3 +67,35 @@ export function buildDemoScenario() {
     },
   }
 }
+
+// ---- Phase 2: synthetic accounts, transactions and future events (SIMULATED) ----
+export function buildDemoStore() {
+  const A = { main: 'ACC-0001', bank: 'ACC-0002', second: 'ACC-0003' }
+  const txs = []
+  const add = (i, type, amount, label, category, accountId, notes = '') => txs.push({ date: addDays(TODAY, i), type, amount, label, category, accountId, notes })
+  for (let i = -29; i <= -1; i++) add(i, 'income', 10500 + Math.abs(Math.round(Math.sin(i * 2.3) * 4200)), 'Ventes caisse POS', 'sales', ((i % 10) + 10) % 10 === 0 ? A.second : ((i % 10) + 10) % 10 < 5 ? A.main : A.bank)
+  ;[[-27, 62000, 'bank'], [-20, 71000, 'main'], [-13, 58000, 'bank'], [-6, 66000, 'main']].forEach(([i, a, k]) => add(i, 'expense', a, 'Achat marchandises - grossiste', 'supplier', A[k], k === 'bank' ? 'Paiement par chèque' : 'Paiement en espèces'))
+  add(-24, 'expense', 60000, 'Loyer du local', 'rent', A.bank)
+  add(-16, 'expense', 72000, 'Salaires des employés', 'salaries', A.bank)
+  add(-11, 'expense', 14500, 'Facture Sonelgaz', 'utilities', A.bank)
+  add(-9, 'expense', 4800, 'Abonnement internet', 'utilities', A.main)
+  add(-4, 'expense', 6200, 'Achat emballages', 'supplier', A.main)
+  add(-2, 'expense', 9000, 'Impôts (IFU)', 'taxes', A.bank)
+  add(-22, 'income', 25000, 'Règlement client kridi - Karim B.', 'kridi', A.bank)
+  add(-8, 'income', 18000, 'Règlement client kridi - Samira H.', 'kridi', A.bank)
+  add(-3, 'income', 22000, 'Règlement client kridi - Nassim A.', 'kridi', A.bank)
+  txs.sort((a, b) => b.date.localeCompare(a.date))
+  const transactions = txs.map((t, i) => ({ ...t, id: `TX-${String(i + 1).padStart(4, '0')}` }))
+  // Opening balances are chosen so the consolidated balance today equals the Phase 1 demo balance (165 000 DZD).
+  const net = (id) => transactions.filter((t) => t.accountId === id).reduce((s, t) => s + (t.type === 'income' ? t.amount : -t.amount), 0)
+  const mk = (id, name, type, target, minThreshold, description) => ({ id, name, type, initialBalance: target - net(id), minThreshold, description, createdAt: addDays(TODAY, -90) })
+  const accounts = [
+    mk(A.main, 'Caisse principale', 'cash', 63000, 15000, 'Caisse du magasin (ventes POS)'),
+    mk(A.bank, 'Compte bancaire CPA', 'bank', 62000, 30000, 'Compte professionnel'),
+    mk(A.second, 'Caisse secondaire', 'cash', 40000, 5000, 'Caisse du week-end'),
+  ]
+  const cat = ['kridi', 'rent', 'supplier', 'salaries', 'kridi']
+  const events = demoEvents.map((e, i) => ({ ...e, id: `EV-${String(i + 1).padStart(4, '0')}`, category: cat[i], accountId: e.type === 'income' ? A.bank : A.bank, notes: '', simulatedDate: null, delayDays: 0 }))
+  events.push({ id: 'EV-0006', date: '2026-12-25', type: 'expense', amount: 5000, label: { fr: 'Abonnement internet', en: 'Internet subscription', ar: 'اشتراك الإنترنت' }, category: 'utilities', accountId: A.main, notes: '', delayed: false, simulatedDate: null, delayDays: 0 })
+  return { demoLoaded: true, accounts, transactions, events, nextTx: transactions.length + 1, nextEv: 7, nextAcc: 4 }
+}

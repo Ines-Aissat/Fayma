@@ -3,7 +3,7 @@ import { Menu, Moon, Sun, Bell } from 'lucide-react'
 import { useApp } from '../../hooks/AppContext'
 import { languages } from '../../i18n/translations'
 
-const titles = { '/': 'dashboard', '/transactions': 'transactions', '/future-events': 'futureEvents', '/forecasts': 'forecasts' }
+const titles = { '/': 'dashboard', '/transactions': 'transactions', '/accounts': 'accounts', '/future-events': 'futureEvents', '/forecasts': 'forecasts' }
 
 export default function Header({ onMenu }) {
   const { t, theme, setTheme, lang, setLang, demo } = useApp()
