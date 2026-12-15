@@ -1,0 +1,289 @@
+date_origine,horizon,modele,prediction_alerte,alerte_reelle
+2026-01-01,7,HW flux séparés,False,False
+2026-01-01,7,HW flux net,False,False
+2026-01-01,7,Baseline,False,False
+2026-01-01,30,HW flux séparés,False,False
+2026-01-01,30,HW flux net,False,False
+2026-01-01,30,Baseline,False,False
+2026-01-08,7,HW flux séparés,False,False
+2026-01-08,7,HW flux net,False,False
+2026-01-08,7,Baseline,False,False
+2026-01-08,30,HW flux séparés,False,False
+2026-01-08,30,HW flux net,False,False
+2026-01-08,30,Baseline,False,False
+2026-01-15,7,HW flux séparés,False,False
+2026-01-15,7,HW flux net,False,False
+2026-01-15,7,Baseline,False,False
+2026-01-15,30,HW flux séparés,False,False
+2026-01-15,30,HW flux net,False,False
+2026-01-15,30,Baseline,False,False
+2026-01-22,7,HW flux séparés,False,False
+2026-01-22,7,HW flux net,False,False
+2026-01-22,7,Baseline,False,False
+2026-01-22,30,HW flux séparés,False,False
+2026-01-22,30,HW flux net,False,False
+2026-01-22,30,Baseline,False,False
+2026-01-29,7,HW flux séparés,False,False
+2026-01-29,7,HW flux net,False,False
+2026-01-29,7,Baseline,False,False
+2026-01-29,30,HW flux séparés,False,False
+2026-01-29,30,HW flux net,False,False
+2026-01-29,30,Baseline,False,False
+2026-02-05,7,HW flux séparés,False,False
+2026-02-05,7,HW flux net,False,False
+2026-02-05,7,Baseline,False,False
+2026-02-05,30,HW flux séparés,False,False
+2026-02-05,30,HW flux net,False,False
+2026-02-05,30,Baseline,False,False
+2026-02-12,7,HW flux séparés,False,False
+2026-02-12,7,HW flux net,False,False
+2026-02-12,7,Baseline,False,False
+2026-02-12,30,HW flux séparés,False,False
+2026-02-12,30,HW flux net,False,False
+2026-02-12,30,Baseline,False,False
+2026-02-19,7,HW flux séparés,False,False
+2026-02-19,7,HW flux net,False,False
+2026-02-19,7,Baseline,False,False
+2026-02-19,30,HW flux séparés,False,False
+2026-02-19,30,HW flux net,False,False
+2026-02-19,30,Baseline,False,False
+2026-02-26,7,HW flux séparés,False,False
+2026-02-26,7,HW flux net,False,False
+2026-02-26,7,Baseline,False,False
+2026-02-26,30,HW flux séparés,False,False
+2026-02-26,30,HW flux net,False,False
+2026-02-26,30,Baseline,False,False
+2026-03-05,7,HW flux séparés,False,False
+2026-03-05,7,HW flux net,False,False
+2026-03-05,7,Baseline,False,False
+2026-03-05,30,HW flux séparés,False,False
+2026-03-05,30,HW flux net,False,False
+2026-03-05,30,Baseline,False,False
+2026-03-12,7,HW flux séparés,False,False
+2026-03-12,7,HW flux net,False,False
+2026-03-12,7,Baseline,False,False
+2026-03-12,30,HW flux séparés,False,False
+2026-03-12,30,HW flux net,False,False
+2026-03-12,30,Baseline,False,False
+2026-03-19,7,HW flux séparés,False,False
+2026-03-19,7,HW flux net,False,False
+2026-03-19,7,Baseline,False,False
+2026-03-19,30,HW flux séparés,False,False
+2026-03-19,30,HW flux net,False,False
+2026-03-19,30,Baseline,False,False
+2026-03-26,7,HW flux séparés,False,False
+2026-03-26,7,HW flux net,False,False
+2026-03-26,7,Baseline,False,False
+2026-03-26,30,HW flux séparés,False,False
+2026-03-26,30,HW flux net,False,False
+2026-03-26,30,Baseline,False,False
+2026-04-02,7,HW flux séparés,False,False
+2026-04-02,7,HW flux net,False,False
+2026-04-02,7,Baseline,False,False
+2026-04-02,30,HW flux séparés,False,False
+2026-04-02,30,HW flux net,False,False
+2026-04-02,30,Baseline,False,False
+2026-04-09,7,HW flux séparés,False,False
+2026-04-09,7,HW flux net,False,False
+2026-04-09,7,Baseline,False,False
+2026-04-09,30,HW flux séparés,False,False
+2026-04-09,30,HW flux net,False,False
+2026-04-09,30,Baseline,False,False
+2026-04-16,7,HW flux séparés,False,False
+2026-04-16,7,HW flux net,False,False
+2026-04-16,7,Baseline,False,False
+2026-04-16,30,HW flux séparés,False,False
+2026-04-16,30,HW flux net,False,False
+2026-04-16,30,Baseline,False,False
+2026-04-23,7,HW flux séparés,False,False
+2026-04-23,7,HW flux net,False,False
+2026-04-23,7,Baseline,False,False
+2026-04-23,30,HW flux séparés,False,False
+2026-04-23,30,HW flux net,False,False
+2026-04-23,30,Baseline,False,False
+2026-04-30,7,HW flux séparés,False,False
+2026-04-30,7,HW flux net,False,False
+2026-04-30,7,Baseline,False,False
+2026-04-30,30,HW flux séparés,False,False
+2026-04-30,30,HW flux net,False,False
+2026-04-30,30,Baseline,False,False
+2026-05-07,7,HW flux séparés,False,False
+2026-05-07,7,HW flux net,False,False
+2026-05-07,7,Baseline,False,False
+2026-05-07,30,HW flux séparés,False,False
+2026-05-07,30,HW flux net,False,False
+2026-05-07,30,Baseline,False,False
+2026-05-14,7,HW flux séparés,False,False
+2026-05-14,7,HW flux net,False,False
+2026-05-14,7,Baseline,False,False
+2026-05-14,30,HW flux séparés,False,False
+2026-05-14,30,HW flux net,False,False
+2026-05-14,30,Baseline,False,False
+2026-05-21,7,HW flux séparés,False,False
+2026-05-21,7,HW flux net,False,False
+2026-05-21,7,Baseline,False,False
+2026-05-21,30,HW flux séparés,False,False
+2026-05-21,30,HW flux net,False,False
+2026-05-21,30,Baseline,False,False
+2026-05-28,7,HW flux séparés,False,False
+2026-05-28,7,HW flux net,False,False
+2026-05-28,7,Baseline,False,False
+2026-05-28,30,HW flux séparés,False,False
+2026-05-28,30,HW flux net,False,False
+2026-05-28,30,Baseline,False,False
+2026-06-04,7,HW flux séparés,False,False
+2026-06-04,7,HW flux net,False,False
+2026-06-04,7,Baseline,False,False
+2026-06-04,30,HW flux séparés,False,False
+2026-06-04,30,HW flux net,False,False
+2026-06-04,30,Baseline,False,False
+2026-06-11,7,HW flux séparés,False,False
+2026-06-11,7,HW flux net,False,False
+2026-06-11,7,Baseline,False,False
+2026-06-11,30,HW flux séparés,False,False
+2026-06-11,30,HW flux net,False,False
+2026-06-11,30,Baseline,False,False
+2026-06-18,7,HW flux séparés,False,False
+2026-06-18,7,HW flux net,False,False
+2026-06-18,7,Baseline,False,False
+2026-06-18,30,HW flux séparés,False,False
+2026-06-18,30,HW flux net,False,False
+2026-06-18,30,Baseline,False,False
+2026-06-25,7,HW flux séparés,False,False
+2026-06-25,7,HW flux net,False,False
+2026-06-25,7,Baseline,False,False
+2026-06-25,30,HW flux séparés,False,False
+2026-06-25,30,HW flux net,False,False
+2026-06-25,30,Baseline,False,False
+2026-07-02,7,HW flux séparés,False,False
+2026-07-02,7,HW flux net,False,False
+2026-07-02,7,Baseline,False,False
+2026-07-02,30,HW flux séparés,False,False
+2026-07-02,30,HW flux net,False,False
+2026-07-02,30,Baseline,False,False
+2026-07-09,7,HW flux séparés,False,False
+2026-07-09,7,HW flux net,False,False
+2026-07-09,7,Baseline,False,False
+2026-07-09,30,HW flux séparés,False,False
+2026-07-09,30,HW flux net,False,False
+2026-07-09,30,Baseline,False,False
+2026-07-16,7,HW flux séparés,False,False
+2026-07-16,7,HW flux net,False,False
+2026-07-16,7,Baseline,False,False
+2026-07-16,30,HW flux séparés,False,False
+2026-07-16,30,HW flux net,False,False
+2026-07-16,30,Baseline,False,False
+2026-07-23,7,HW flux séparés,False,False
+2026-07-23,7,HW flux net,False,False
+2026-07-23,7,Baseline,False,False
+2026-07-23,30,HW flux séparés,False,False
+2026-07-23,30,HW flux net,False,False
+2026-07-23,30,Baseline,False,False
+2026-07-30,7,HW flux séparés,False,False
+2026-07-30,7,HW flux net,False,False
+2026-07-30,7,Baseline,False,False
+2026-07-30,30,HW flux séparés,False,False
+2026-07-30,30,HW flux net,False,False
+2026-07-30,30,Baseline,False,False
+2026-08-06,7,HW flux séparés,False,False
+2026-08-06,7,HW flux net,False,False
+2026-08-06,7,Baseline,False,False
+2026-08-06,30,HW flux séparés,False,False
+2026-08-06,30,HW flux net,False,False
+2026-08-06,30,Baseline,False,False
+2026-08-13,7,HW flux séparés,False,False
+2026-08-13,7,HW flux net,False,False
+2026-08-13,7,Baseline,False,False
+2026-08-13,30,HW flux séparés,False,False
+2026-08-13,30,HW flux net,False,False
+2026-08-13,30,Baseline,False,False
+2026-08-20,7,HW flux séparés,False,False
+2026-08-20,7,HW flux net,False,False
+2026-08-20,7,Baseline,False,False
+2026-08-20,30,HW flux séparés,False,False
+2026-08-20,30,HW flux net,False,False
+2026-08-20,30,Baseline,False,False
+2026-08-27,7,HW flux séparés,False,False
+2026-08-27,7,HW flux net,False,False
+2026-08-27,7,Baseline,False,False
+2026-08-27,30,HW flux séparés,False,False
+2026-08-27,30,HW flux net,False,False
+2026-08-27,30,Baseline,False,False
+2026-09-03,7,HW flux séparés,False,False
+2026-09-03,7,HW flux net,False,False
+2026-09-03,7,Baseline,False,False
+2026-09-03,30,HW flux séparés,False,False
+2026-09-03,30,HW flux net,False,False
+2026-09-03,30,Baseline,False,False
+2026-09-10,7,HW flux séparés,False,False
+2026-09-10,7,HW flux net,False,False
+2026-09-10,7,Baseline,False,False
+2026-09-10,30,HW flux séparés,False,False
+2026-09-10,30,HW flux net,False,False
+2026-09-10,30,Baseline,False,False
+2026-09-17,7,HW flux séparés,False,False
+2026-09-17,7,HW flux net,False,False
+2026-09-17,7,Baseline,False,False
+2026-09-17,30,HW flux séparés,False,False
+2026-09-17,30,HW flux net,False,False
+2026-09-17,30,Baseline,False,False
+2026-09-24,7,HW flux séparés,False,False
+2026-09-24,7,HW flux net,False,False
+2026-09-24,7,Baseline,False,False
+2026-09-24,30,HW flux séparés,False,False
+2026-09-24,30,HW flux net,False,False
+2026-09-24,30,Baseline,False,False
+2026-10-01,7,HW flux séparés,False,False
+2026-10-01,7,HW flux net,False,False
+2026-10-01,7,Baseline,False,False
+2026-10-01,30,HW flux séparés,False,False
+2026-10-01,30,HW flux net,False,False
+2026-10-01,30,Baseline,False,False
+2026-10-08,7,HW flux séparés,False,False
+2026-10-08,7,HW flux net,False,False
+2026-10-08,7,Baseline,False,False
+2026-10-08,30,HW flux séparés,False,False
+2026-10-08,30,HW flux net,False,False
+2026-10-08,30,Baseline,False,False
+2026-10-15,7,HW flux séparés,False,False
+2026-10-15,7,HW flux net,False,False
+2026-10-15,7,Baseline,False,False
+2026-10-15,30,HW flux séparés,False,False
+2026-10-15,30,HW flux net,False,False
+2026-10-15,30,Baseline,False,False
+2026-10-22,7,HW flux séparés,False,False
+2026-10-22,7,HW flux net,False,False
+2026-10-22,7,Baseline,False,False
+2026-10-22,30,HW flux séparés,False,False
+2026-10-22,30,HW flux net,False,False
+2026-10-22,30,Baseline,False,False
+2026-10-29,7,HW flux séparés,False,False
+2026-10-29,7,HW flux net,False,False
+2026-10-29,7,Baseline,False,False
+2026-10-29,30,HW flux séparés,False,False
+2026-10-29,30,HW flux net,False,False
+2026-10-29,30,Baseline,False,False
+2026-11-05,7,HW flux séparés,False,False
+2026-11-05,7,HW flux net,False,False
+2026-11-05,7,Baseline,False,False
+2026-11-05,30,HW flux séparés,False,False
+2026-11-05,30,HW flux net,False,False
+2026-11-05,30,Baseline,False,False
+2026-11-12,7,HW flux séparés,False,False
+2026-11-12,7,HW flux net,False,False
+2026-11-12,7,Baseline,False,False
+2026-11-12,30,HW flux séparés,False,False
+2026-11-12,30,HW flux net,False,False
+2026-11-12,30,Baseline,False,False
+2026-11-19,7,HW flux séparés,False,False
+2026-11-19,7,HW flux net,False,False
+2026-11-19,7,Baseline,False,False
+2026-11-19,30,HW flux séparés,False,False
+2026-11-19,30,HW flux net,False,False
+2026-11-19,30,Baseline,False,False
+2026-11-26,7,HW flux séparés,False,False
+2026-11-26,7,HW flux net,False,False
+2026-11-26,7,Baseline,False,False
+2026-11-26,30,HW flux séparés,False,False
+2026-11-26,30,HW flux net,False,False
+2026-11-26,30,Baseline,False,False
