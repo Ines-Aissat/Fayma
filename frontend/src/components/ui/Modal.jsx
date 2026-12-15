@@ -15,7 +15,7 @@ export default function Modal({ title, onClose, children, wide }) {
       <div role="dialog" aria-modal="true" aria-label={title} className={`max-h-[92vh] w-full overflow-y-auto rounded-t-3xl bg-white p-5 shadow-xl dark:bg-[#211D26] sm:rounded-3xl sm:p-6 ${wide ? 'max-w-4xl' : 'max-w-lg'}`}>
         <div className="mb-4 flex items-center justify-between gap-3">
           <h2 className="text-lg font-semibold">{title}</h2>
-          <button onClick={onClose} aria-label={t('close')} className="rounded-lg p-1.5 hover:bg-teal-soft/25 dark:hover:bg-white/10"><X className="h-5 w-5" /></button>
+          <button onClick={onClose} aria-label={t('close')} className="rounded-lg p-1.5 hover:bg-rose-soft/25 dark:hover:bg-white/10"><X className="h-5 w-5" /></button>
         </div>
         {children}
       </div>

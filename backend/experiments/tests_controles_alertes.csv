@@ -1,0 +1,5 @@
+test,attendu,obtenu,valide
+Solde confortable sans passage sous le seuil,none,none,True
+Solde proche du seuil avec passage en dessous,predictive,predictive,True
+Solde déjà sous le seuil,immediate,immediate,True
+Solde au seuil sans baisse,none,none,True

@@ -52,14 +52,14 @@ export default function Auth() {
 
       <main className="flex flex-col p-4 sm:p-8">
         <div className="flex justify-end gap-2">
-          <div role="group" aria-label={t('language')} className="flex rounded-xl border border-teal-soft/40 bg-white p-0.5 dark:border-white/10 dark:bg-[#211D26]">
+          <div role="group" aria-label={t('language')} className="flex rounded-xl border border-rose-soft/40 bg-white p-0.5 dark:border-white/10 dark:bg-[#211D26]">
             {languages.map((l) => (
               <button key={l.code} onClick={() => setLang(l.code)} aria-pressed={lang === l.code}
                 className={`rounded-lg px-2.5 py-1.5 text-xs font-semibold transition ${lang === l.code ? 'bg-brand text-white' : 'text-slate-500 hover:text-brand dark:text-slate-400'}`}>{l.label}</button>
             ))}
           </div>
           <button onClick={() => setTheme(theme === 'dark' ? 'light' : 'dark')} aria-label={t('theme')}
-            className="flex h-9 w-9 items-center justify-center rounded-xl border border-teal-soft/40 bg-white text-slate-600 dark:border-white/10 dark:bg-[#211D26] dark:text-slate-300">
+            className="flex h-9 w-9 items-center justify-center rounded-xl border border-rose-soft/40 bg-white text-slate-600 dark:border-white/10 dark:bg-[#211D26] dark:text-slate-300">
             {theme === 'dark' ? <Sun className="h-4 w-4" /> : <Moon className="h-4 w-4" />}
           </button>
         </div>
@@ -69,12 +69,12 @@ export default function Auth() {
           <h1 className="text-2xl font-bold">{t('authWelcome')}</h1>
           <p className="mb-6 mt-1 text-sm text-slate-500 dark:text-slate-400">{t('authTagline')}</p>
 
-          <div role="tablist" className="mb-5 flex gap-1 rounded-xl bg-teal-soft/30 p-1 dark:bg-white/5">
+          <div role="tablist" className="mb-5 flex gap-1 rounded-xl bg-rose-soft/25 p-1 dark:bg-white/5">
             <button role="tab" aria-selected={!reg} className={tab('login')} onClick={() => changeMode('login')}>{t('tabLogin')}</button>
             <button role="tab" aria-selected={reg} className={tab('register')} onClick={() => changeMode('register')}>{t('tabRegister')}</button>
           </div>
 
-          <form onSubmit={submit} noValidate className="space-y-4 rounded-3xl border border-teal-soft/40 bg-white p-5 shadow-sm dark:border-white/10 dark:bg-[#211D26] sm:p-6">
+          <form onSubmit={submit} noValidate className="space-y-4 rounded-3xl border border-rose-soft/40 bg-white p-5 shadow-sm dark:border-white/10 dark:bg-[#211D26] sm:p-6">
             {reg && (
               <Field label={t('shopName')} error={err.name}>
                 <span className="relative block"><Store className="pointer-events-none absolute start-3 top-2.5 h-4 w-4 text-slate-400" aria-hidden />

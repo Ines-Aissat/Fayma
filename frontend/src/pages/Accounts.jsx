@@ -38,7 +38,7 @@ export default function Accounts() {
           return (
             <article key={a.id} className={`${card} space-y-3`}>
               <div className="flex items-start justify-between gap-2">
-                <div className="flex items-center gap-3"><span className="flex h-10 w-10 items-center justify-center rounded-xl bg-teal-soft/60 text-brand-dark dark:bg-brand/20 dark:text-teal-soft"><Icon className="h-5 w-5" aria-hidden /></span>
+                <div className="flex items-center gap-3"><span className="flex h-10 w-10 items-center justify-center rounded-xl bg-teal-soft/60 text-teal-dark dark:bg-teal/20 dark:text-teal-soft"><Icon className="h-5 w-5" aria-hidden /></span>
                   <div><h3 className="font-semibold">{a.name}</h3><p className="text-xs text-slate-500">{t('type_' + a.type)} · {a.id}</p></div></div>
                 <div className="flex"><button className={iconBtn} onClick={() => setForm(a)} aria-label={`${t('edit')} ${a.name}`}><Pencil className="h-4 w-4" /></button><button className={iconBtn} onClick={() => setDel(a)} aria-label={`${t('delete')} ${a.name}`}><Trash2 className="h-4 w-4" /></button></div>
               </div>

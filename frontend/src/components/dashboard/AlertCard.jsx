@@ -16,7 +16,7 @@ export default function AlertCard({ alert }) {
           <p className="text-sm font-medium"><span className="sr-only">{t(critical ? 'critical' : 'warning')} : </span>{tl(alert.message)}</p>
           <p className="text-xs text-slate-600 dark:text-slate-300">{fmtDate(alert.date)} · {t('projected')} {fmtMoney(alert.projected)} · {gap}</p>
           <p className="text-xs text-slate-600 dark:text-slate-300">{t('cause')} : {tl(alert.cause)}</p>
-          <Link to="/future-events" className="inline-block pt-1 text-xs font-semibold text-brand-dark underline dark:text-teal-soft">{t('checkEvents')}</Link>
+          <Link to="/future-events" className="inline-block pt-1 text-xs font-semibold text-teal-dark underline dark:text-teal-soft">{t('checkEvents')}</Link>
         </div>
       </div>
     </article>

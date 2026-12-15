@@ -3,7 +3,8 @@ import { translations, languages } from '../i18n/translations'
 import { loadDemoScenario } from '../services/api'
 import { buildDemoScenario } from '../data/demoData'
 import { useData } from './DataContext'
-import { effectiveDate, addDaysISO } from '../utils/finance'
+import { addDaysISO, todayISO } from '../utils/finance'
+import { expandRecurringEvents } from '../utils/recurrence'
 
 const AppContext = createContext(null)
 export const useApp = () => useContext(AppContext)
@@ -14,6 +15,7 @@ export function AppProvider({ children }) {
   const [lang, setLang] = useState(() => localStorage.getItem('fayma-lang') || 'fr')
   const data = useData()
   const [loading, setLoading] = useState(false)
+  const [apiMode, setApiMode] = useState(null)
   const current = languages.find((l) => l.code === lang)
 
   useEffect(() => {
@@ -22,25 +24,56 @@ export function AppProvider({ children }) {
   }, [theme])
   useEffect(() => {
     document.documentElement.lang = lang
-    document.documentElement.dir = current.dir // RTL for Arabic
+    document.documentElement.dir = current.dir
     localStorage.setItem('fayma-lang', lang)
   }, [lang, current.dir])
 
   const t = useCallback((k) => translations[lang][k] ?? translations.fr[k] ?? k, [lang])
-  const tl = useCallback((o) => (typeof o === 'string' ? o : o ? o[lang] ?? o.fr : ''), [lang]) // pick text from {fr,en,ar}
+  const tl = useCallback((o) => (typeof o === 'string' ? o : o ? o[lang] ?? o.fr : ''), [lang])
   const fmtMoney = (n) => `${new Intl.NumberFormat(current.locale, { maximumFractionDigits: 0 }).format(n)} DZD`
   const fmtDate = (d, opts = { day: 'numeric', month: 'short' }) => new Intl.DateTimeFormat(current.locale, opts).format(new Date(d))
 
-  // Mock forecast (rows/alerts/text) stays static; balances, events and monthly totals come from the shared store.
-  const scenario = useMemo(() => (data.demoLoaded ? buildDemoScenario() : null), [data.demoLoaded])
+  const threshold = data.activeAccounts.reduce((s, a) => s + (a.minThreshold || 0), 0)
+  const hasRealData = data.demoLoaded || data.activeAccounts.length > 0 || data.transactions.length > 0 || data.events.length > 0
+
+  const scenario = useMemo(() => {
+    if (!hasRealData) return null
+    return buildDemoScenario({ events: data.events, initialBalance: data.total, threshold })
+  }, [hasRealData, data.events, data.total, threshold])
+
   const demo = useMemo(() => {
     if (!scenario) return null
-    const today = scenario.today, from = addDaysISO(today, -30)
+    const today = todayISO()
+    const from = addDaysISO(today, -30)
     const recent = data.transactions.filter((x) => x.date > from && x.date <= today)
     const sum = (type) => recent.filter((x) => x.type === type).reduce((a, x) => a + x.amount, 0)
-    const events = data.events.filter((e) => effectiveDate(e) >= today).sort((a, b) => effectiveDate(a).localeCompare(effectiveDate(b)))
-      .slice(0, 6).map((e) => ({ date: effectiveDate(e), type: e.type, amount: e.amount, label: e.label }))
-    return { ...scenario, initialBalance: data.total, events, metrics: { ...scenario.metrics, monthIncome: sum('income'), monthExpenses: sum('expense') } }
+
+    const events = expandRecurringEvents(data.events, today, addDaysISO(today, 90))
+      .slice(0, 6)
+      .map((o) => ({ date: o.date, type: o.type, amount: o.amount, label: o.label, recurrence: o.recurrence }))
+
+    const baseStart = scenario.rows.find((r) => r.actual != null && r.forecast != null)?.forecast ?? scenario.initialBalance
+    const balanceDiff = data.total - baseStart
+
+    const updatedRows = scenario.rows.map((r) => ({
+      ...r,
+      actual: r.actual != null ? r.actual + balanceDiff : null,
+      forecast: r.forecast != null ? r.forecast + balanceDiff : null,
+    }))
+
+    return {
+      ...scenario,
+      today,
+      initialBalance: data.total,
+      rows: updatedRows,
+      events,
+      metrics: {
+        ...scenario.metrics,
+        forecast7: scenario.metrics.forecast7 + balanceDiff,
+        monthIncome: sum('income'),
+        monthExpenses: sum('expense'),
+      },
+    }
   }, [scenario, data.transactions, data.events, data.total])
 
   const loadDemo = async () => {
@@ -51,7 +84,7 @@ export function AppProvider({ children }) {
   }
 
   return (
-    <AppContext.Provider value={{ theme, setTheme, lang, setLang, dir: current.dir, t, tl, fmtMoney, fmtDate, demo, loading, loadDemo }}>
+    <AppContext.Provider value={{ theme, setTheme, lang, setLang, dir: current.dir, t, tl, fmtMoney, fmtDate, demo, today: scenario?.today || todayISO(), loading, loadDemo, apiMode, setApiMode }}>
       {children}
     </AppContext.Provider>
   )

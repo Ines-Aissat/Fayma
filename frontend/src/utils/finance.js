@@ -13,14 +13,4 @@ export const effectiveDate = (e) => (e.delayed && e.simulatedDate) || e.date
 export const applyDelay = (e, days) => ({ ...e, delayed: true, delayDays: days, simulatedDate: addDaysISO(e.date, days) })
 export const resetDelay = (e) => ({ ...e, delayed: false, delayDays: 0, simulatedDate: null })
 
-// Builds the body of the future POST /api/forecast request (Phase 3 will send it).
-export function toForecastPayload({ accounts, transactions, events }, horizonDays = 30) {
-  const active = accounts.filter((a) => !a.archived)
-  return {
-    initial_balance: active.reduce((s, a) => s + a.initialBalance, 0), // balance before the listed transactions
-    min_threshold: active.reduce((s, a) => s + (a.minThreshold || 0), 0),
-    horizon_days: horizonDays,
-    transactions: transactions.map((t) => ({ date: t.date, type: t.type, amount: t.amount, label: labelOf(t.label) })),
-    planned_events: events.map((e) => ({ date: effectiveDate(e), type: e.type, amount: e.amount, label: labelOf(e.label), delayed: !!e.delayed })),
-  }
-}
+// The POST /api/forecast request is built (and validated) in utils/forecast.js -> buildForecastRequest().

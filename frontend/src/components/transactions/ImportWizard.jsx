@@ -59,7 +59,7 @@ export default function ImportWizard({ onClose }) {
       ) : step === 1 ? (
         <div className="space-y-4">
           <div onDragOver={(e) => { e.preventDefault(); setDrag(true) }} onDragLeave={() => setDrag(false)} onDrop={(e) => { e.preventDefault(); setDrag(false); handleFile(e.dataTransfer.files[0]) }}
-            className={`flex flex-col items-center gap-3 rounded-2xl border-2 border-dashed p-10 text-center transition ${drag ? 'border-brand bg-brand/5' : 'border-teal-soft dark:border-white/20'}`}>
+            className={`flex flex-col items-center gap-3 rounded-2xl border-2 border-dashed p-10 text-center transition ${drag ? 'border-brand bg-brand/5' : 'border-rose-soft dark:border-white/20'}`}>
             <UploadCloud className="h-10 w-10 text-rose" aria-hidden />
             <p className="text-sm">{t('dropHere')}</p>
             <button className={ghostBtn} onClick={() => input.current.click()}>{t('chooseFile')}</button>
@@ -83,10 +83,10 @@ export default function ImportWizard({ onClose }) {
             <Field label={`${t('destAccount')} *`}><AccountSelect value={accountId} onChange={setAccountId} /></Field>
           </div>
           <p className="text-sm font-medium">{t('preview')}</p>
-          <div className="max-h-64 overflow-auto rounded-xl border border-teal-soft/40 dark:border-white/10">
+          <div className="max-h-64 overflow-auto rounded-xl border border-rose-soft/40 dark:border-white/10">
             <table className="w-full min-w-[560px] text-xs">
               <tbody>{parsed.slice(0, 12).map((p) => (
-                <tr key={p.line} className={`border-b border-teal-soft/20 dark:border-white/5 ${p.ok ? '' : 'bg-berry/10'}`}>
+                <tr key={p.line} className={`border-b border-rose-soft/20 dark:border-white/5 ${p.ok ? '' : 'bg-berry/10'}`}>
                   <td className="px-2 py-1.5 text-slate-500">{p.line}</td>
                   {p.ok ? <><td className="px-2">{p.tx.date}</td><td className="px-2">{p.tx.label}</td><td className="px-2">{t(p.tx.type === 'income' ? 'incoming' : 'outgoing')}</td><td className="px-2 text-end tabular-nums">{fmtMoney(p.tx.amount)}</td></>
                     : <td colSpan={4} className="px-2 py-1.5 font-medium text-berry">{errText(p)} · <span className="font-normal text-slate-500">{p.raw.join(' | ').slice(0, 70)}</span></td>}

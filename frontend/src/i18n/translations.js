@@ -93,6 +93,73 @@ const HOME = {
 }
 Object.entries(HOME).forEach(([key, [fr, en, ar]]) => { translations.fr[key] = fr; translations.en[key] = en; translations.ar[key] = ar })
 
+
+// Recurring events labels, key: [fr, en, ar].
+const REC = {
+  recurrence: ['Répétition', 'Repeat', 'التكرار'], firstDate: ['Première échéance', 'First due date', 'أول موعد'],
+  rec_none: ['Aucune (une seule fois)', 'None (one time only)', 'بدون (مرة واحدة)'], rec_weekly: ['Hebdomadaire', 'Weekly', 'أسبوعي'], rec_monthly: ['Mensuelle', 'Monthly', 'شهري'],
+  rec_quarterly: ['Trimestrielle', 'Quarterly', 'فصلي'], rec_yearly: ['Annuelle', 'Yearly', 'سنوي'],
+  repeatUntil: ['Répéter jusqu’au — facultatif', 'Repeat until — optional', 'التكرار حتى — اختياري'], endDate: ['Date de fin', 'End date', 'تاريخ الانتهاء'], until: ['jusqu’au', 'until', 'حتى'],
+  nextOccurrence: ['Prochaine échéance', 'Next occurrence', 'الموعد التالي'],
+  errEndDate: ['La date de fin doit être égale ou postérieure à la première échéance.', 'The end date must be on or after the first due date.', 'يجب أن يكون تاريخ الانتهاء مساوياً لأول موعد أو بعده.'],
+}
+Object.entries(REC).forEach(([key, [fr, en, ar]]) => { translations.fr[key] = fr; translations.en[key] = en; translations.ar[key] = ar })
+
+// Forecast page (POST /api/forecast), key: [fr, en, ar]. {placeholders} are filled by the page.
+const FC = {
+  liveApi: ['Live API', 'Live API', 'API مباشر'], modeDemo: ['Mode démo', 'Demo mode', 'الوضع التجريبي'],
+  liveApiHint: ['Prévision calculée par le backend Fayma.', 'Forecast computed by the Fayma backend.', 'التوقع محسوب من خادم فايمة.'],
+  modeDemoHint: ['Estimation locale : le backend n’a pas été utilisé.', 'Local estimate: the backend was not used.', 'تقدير محلي: لم يُستخدم الخادم.'],
+  syntheticData: ['Données synthétiques (démo)', 'Synthetic data (demo)', 'بيانات اصطناعية (تجريبية)'],
+  refresh: ['Actualiser', 'Refresh', 'تحديث'], refreshing: ['Calcul en cours…', 'Computing…', 'جارٍ الحساب…'],
+  fcComputing: ['Calcul de la prévision…', 'Computing your forecast…', 'جارٍ حساب التوقعات…'],
+  fcFinal: ['Solde final prévu', 'Projected final balance', 'الرصيد النهائي المتوقع'], fcFinalDesc: ['À la fin des {n} jours', 'At the end of {n} days', 'في نهاية {n} يوماً'],
+  fcMin: ['Solde minimal prévu', 'Projected minimum balance', 'أدنى رصيد متوقع'], fcMinDesc: ['Atteint le {date}', 'Reached on {date}', 'يُبلغ في {date}'],
+  fcThreshold: ['Seuil minimal', 'Minimum threshold', 'الحد الأدنى'], fcThresholdDesc: ['Somme des seuils de vos comptes', 'Sum of your accounts’ thresholds', 'مجموع حدود حساباتك'],
+  fcModel: ['Modèle utilisé', 'Model used', 'النموذج المستخدم'], modelLocal: ['Moyenne hebdomadaire locale', 'Local weekly average', 'متوسط أسبوعي محلي'],
+  fcModelLive: ['Calculé par l’API', 'Computed by the API', 'محسوب من الواجهة'], fcModelDemo: ['Estimation de secours', 'Fallback estimate', 'تقدير احتياطي'],
+  fcAlertsTitle: ['Alertes de la prévision', 'Forecast alerts', 'تنبيهات التوقع'],
+  alertType_none: ['Aucune alerte', 'No alert', 'لا تنبيه'], alertType_predictive: ['Alerte prédictive', 'Predictive alert', 'تنبيه استباقي'], alertType_immediate: ['Alerte immédiate', 'Immediate alert', 'تنبيه فوري'],
+  alertMsg_none: ['Le solde prévu reste au-dessus du seuil minimal sur toute la période.', 'The projected balance stays above the minimum threshold for the whole period.', 'يبقى الرصيد المتوقع فوق الحد الأدنى طوال الفترة.'],
+  alertMsg_predictive: ['Un passage sous le seuil minimal est prévu le {date}.', 'A drop below the minimum threshold is expected on {date}.', 'يُتوقع انخفاض الرصيد عن الحد الأدنى في {date}.'],
+  alertMsg_immediate: ['Votre solde actuel est déjà inférieur au seuil minimal.', 'Your current balance is already below the minimum threshold.', 'رصيدك الحالي أقل بالفعل من الحد الأدنى.'],
+  fcShortfall: ['Manque maximal prévu', 'Largest projected shortfall', 'أكبر عجز متوقع'],
+  fcDelayTitle: ['Simuler un retard de paiement client', 'Simulate a late customer payment', 'محاكاة تأخر دفعة زبون'],
+  fcDelayHint: ['Activez un retard : la prévision et les alertes sont recalculées automatiquement.', 'Turn on a delay: the forecast and alerts are recomputed automatically.', 'فعّل التأخير: يُعاد حساب التوقع والتنبيهات تلقائياً.'],
+  fcDelayNone: ['Aucun règlement client ponctuel attendu sur cet horizon.', 'No one-off customer payment expected over this horizon.', 'لا توجد دفعة زبون منفردة متوقعة في هذا الأفق.'],
+  fcDelayDays: ['Retard', 'Delay', 'التأخير'], daysUnit: ['jours', 'days', 'أيام'], fcDelayOriginal: ['Prévu le', 'Planned for', 'مخطط في'], fcDelayNew: ['Reçu le', 'Received on', 'يُستلم في'],
+  fcTableTitle: ['Prévision jour par jour', 'Day-by-day forecast', 'التوقع يوماً بيوم'],
+  colIncome: ['Entrées prévues', 'Expected income', 'الإيرادات المتوقعة'], colExpense: ['Sorties prévues', 'Expected expenses', 'المصاريف المتوقعة'],
+  colNet: ['Flux net', 'Net flow', 'صافي التدفق'], colEvents: ['Dont événements', 'Of which events', 'منها الأحداث'], colBalance: ['Solde prévu', 'Projected balance', 'الرصيد المتوقع'],
+  fcWarnShort: ['Historique insuffisant : {days} jour(s) de transactions, 28 requis (encore {missing}). L’API n’a pas été appelée ; une estimation locale peu fiable est affichée.', 'Not enough history: {days} day(s) of transactions, 28 required ({missing} more). The API was not called; a rough local estimate is shown.', 'السجل غير كافٍ: {days} يوم من المعاملات والمطلوب 28 (ينقص {missing}). لم يتم استدعاء الواجهة؛ يُعرض تقدير محلي غير موثوق.'],
+  fcWarnNoHistory: ['Aucune transaction : ajoutez ou importez au moins 28 jours d’historique pour obtenir une prévision.', 'No transactions: add or import at least 28 days of history to get a forecast.', 'لا توجد معاملات: أضف أو استورد 28 يوماً على الأقل من السجل للحصول على توقع.'],
+  fcWarnDropped: ['{count} transaction(s) invalide(s) ignorée(s) (date, montant ou type incorrect).', '{count} invalid transaction(s) ignored (bad date, amount or type).', 'تم تجاهل {count} معاملة غير صالحة (تاريخ أو مبلغ أو نوع خاطئ).'],
+  fcWarnEvents: ['{count} date(s) de fin ignorée(s) car incohérente(s) avec la répétition.', '{count} end date(s) ignored because they do not match the repeat rule.', 'تم تجاهل {count} تاريخ(تواريخ) انتهاء لعدم توافقها مع التكرار.'],
+  fcFallUnreachable: ['API injoignable : estimation locale affichée (Mode démo). Vérifiez que le backend tourne sur localhost:8000.', 'API unreachable: showing a local estimate (Demo mode). Check that the backend is running on localhost:8000.', 'الواجهة غير متاحة: يُعرض تقدير محلي (الوضع التجريبي). تأكد من تشغيل الخادم على localhost:8000.'],
+  fcFallServer: ['Erreur du serveur : estimation locale affichée (Mode démo).', 'Server error: showing a local estimate (Demo mode).', 'خطأ في الخادم: يُعرض تقدير محلي (الوضع التجريبي).'],
+  fcFallInvalid: ['Requête refusée ou réponse inattendue de l’API : estimation locale affichée (Mode démo).', 'Request rejected or unexpected API response: showing a local estimate (Demo mode).', 'رُفض الطلب أو الاستجابة غير متوقعة: يُعرض تقدير محلي (الوضع التجريبي).'],
+  fcDetail: ['Détail', 'Detail', 'التفاصيل'], fcRetry: ['Réessayer', 'Try again', 'إعادة المحاولة'],
+  fcEmptyText: ['Chargez le scénario démo, ou ajoutez au moins 28 jours de transactions pour obtenir une prévision.', 'Load the demo scenario, or add at least 28 days of transactions to get a forecast.', 'حمّل السيناريو التجريبي أو أضف 28 يوماً على الأقل من المعاملات للحصول على توقع.'],
+  hypTitle: ['Hypothèses & Fiabilité', 'Assumptions & Reliability', 'الفرضيات والموثوقية'],
+  hypThreshold: ['Seuil minimal', 'Minimum threshold', 'الحد الأدنى'],
+  hypThresholdText: ['Une alerte apparaît dès que le solde prévu passe sous {amount}. Si votre solde actuel est déjà en dessous, l’alerte est immédiate.', 'An alert appears as soon as the projected balance falls below {amount}. If your current balance is already below it, the alert is immediate.', 'يظهر تنبيه بمجرد انخفاض الرصيد المتوقع عن {amount}. وإذا كان رصيدك الحالي أقل منه فالتنبيه فوري.'],
+  hypModel: ['Modèle', 'Model', 'النموذج'],
+  hypModelLive: ['{model} : entrées et sorties sont prévues à partir de la saisonnalité hebdomadaire de votre historique. Les catégories récurrentes (loyer, salaires…) sont retirées du modèle statistique et remplacées par vos événements planifiés.', '{model}: income and expenses are forecast from the weekly pattern of your history. Recurring categories (rent, salaries…) are removed from the statistical model and replaced by your planned events.', '{model}: تُتوقع الإيرادات والمصاريف انطلاقاً من النمط الأسبوعي لسجلك. تُستبعد الفئات المتكررة (الإيجار، الرواتب…) من النموذج الإحصائي وتُعوَّض بأحداثك المخططة.'],
+  hypModelLocal: ['Estimation locale : moyenne des mêmes jours de la semaine sur vos dernières semaines, plus vos événements planifiés. Moins fiable que le modèle de l’API.', 'Local estimate: average of the same weekdays over your latest weeks, plus your planned events. Less reliable than the API model.', 'تقدير محلي: متوسط أيام الأسبوع نفسها خلال آخر أسابيعك، مضافاً إليه أحداثك المخططة. أقل موثوقية من نموذج الواجهة.'],
+  hypUncertainty: ['Incertitude', 'Uncertainty', 'عدم اليقين'],
+  hypBandShown: ['La zone colorée (P10–P90) indique où votre solde a 80 % de chances de se situer. Elle est calculée localement à partir de la variabilité de vos flux quotidiens.', 'The shaded area (P10–P90) shows where your balance has an 80% chance of falling. It is computed locally from the variability of your daily flows.', 'تُظهر المنطقة الملونة (P10–P90) المجال الذي يوجد فيه رصيدك باحتمال 80%. وهي محسوبة محلياً من تقلب تدفقاتك اليومية.'],
+  hypBandNone: ['L’API renvoie un scénario central, sans intervalle d’incertitude : le solde réel peut s’écarter de la courbe.', 'The API returns a central scenario with no uncertainty range: your real balance may differ from the curve.', 'تُرجع الواجهة سيناريو مركزياً دون مجال عدم يقين: قد يختلف رصيدك الفعلي عن المنحنى.'],
+  hypAssumptions: ['Hypothèses actives', 'Active assumptions', 'الفرضيات الفعّالة'],
+  hypHistory: ['Historique utilisé : {days} jours (minimum requis : 28).', 'History used: {days} days (minimum required: 28).', 'السجل المستخدم: {days} يوماً (الحد الأدنى المطلوب: 28).'],
+  hypStart: ['Solde de départ : {amount}.', 'Starting balance: {amount}.', 'الرصيد الابتدائي: {amount}.'], hypHorizon: ['Horizon de prévision : {n} jours.', 'Forecast horizon: {n} days.', 'أفق التوقع: {n} يوماً.'],
+  hypEvents: ['{count} événement(s) futur(s) pris en compte.', '{count} future event(s) taken into account.', 'تم احتساب {count} حدث(أحداث) مستقبلي.'],
+  hypDelays: ['{count} retard(s) client simulé(s) : {list}.', '{count} simulated customer delay(s): {list}.', '{count} تأخير(تأخيرات) زبائن محاكاة: {list}.'], hypNoDelays: ['Aucun retard client simulé.', 'No simulated customer delay.', 'لا توجد تأخيرات زبائن محاكاة.'],
+  hypSynthetic: ['Les données sont synthétiques (démo) et ne représentent aucun commerçant réel.', 'The data is synthetic (demo) and does not represent any real merchant.', 'البيانات اصطناعية (تجريبية) ولا تمثل أي تاجر حقيقي.'],
+  hypReliability: ['Fiabilité indicative', 'Indicative reliability', 'الموثوقية التقريبية'], rel_limited: ['Limitée', 'Limited', 'محدودة'], rel_fair: ['Correcte', 'Fair', 'مقبولة'], rel_good: ['Bonne', 'Good', 'جيدة'],
+  relNote: ['Indicateur fondé sur la longueur de l’historique (limitée sous 28 jours ou en estimation locale, bonne à partir de 12 semaines) ; ce n’est pas une garantie.', 'Indicator based on history length (limited under 28 days or for a local estimate, good from 12 weeks); it is not a guarantee.', 'مؤشر مبني على طول السجل (محدودة دون 28 يوماً أو في التقدير المحلي، جيدة بدءاً من 12 أسبوعاً)؛ وليس ضماناً.'],
+}
+Object.entries(FC).forEach(([key, [fr, en, ar]]) => { translations.fr[key] = fr; translations.en[key] = en; translations.ar[key] = ar })
+
 export const languages = [
   { code: 'fr', label: 'FR', dir: 'ltr', locale: 'fr-FR' },
   { code: 'ar', label: 'AR', dir: 'rtl', locale: 'ar-DZ' },

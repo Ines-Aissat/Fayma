@@ -101,7 +101,7 @@ export function validateRow(r, map, catLookup = {}) {
   if (rawType && !type) errors.push('errType')
   if (!rawType && !type && amount) type = amount < 0 ? 'expense' : 'income'
 
-  const category = catLookup[norm(get('category'))] || 'other'
+  const category = catLookup[norm(get('category'))] || 'autre'
   return {
     ok: !errors.length,
     errors,
