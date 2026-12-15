@@ -11,7 +11,6 @@ import StatCard from '../components/dashboard/StatCard'
 import ForecastChart from '../components/dashboard/ForecastChart'
 import AlertCard from '../components/dashboard/AlertCard'
 import UpcomingEvents from '../components/dashboard/UpcomingEvents'
-import AssistantInsight from '../components/dashboard/AssistantInsight'
 
 const Panel = ({ title, action, children }) => (
   <section className="rounded-2xl border border-rose-soft/50 bg-white p-5 shadow-sm dark:border-white/10 dark:bg-[#211D26]">
@@ -21,35 +20,33 @@ const Panel = ({ title, action, children }) => (
 )
 
 export default function Dashboard() {
-  const { t, tl, fmtMoney, fmtDate, demo } = useApp()
-  const { activeAccounts, transactions, events, total } = useData()
+  const { t, tl, fmtMoney, fmtDate } = useApp()
+  const { account, transactions, events, total } = useData()
   const fc = useForecast(30)
 
-  const hasData = Boolean(demo) || activeAccounts.length > 0 || transactions.length > 0 || events.length > 0
+  const hasData = Boolean(account) || transactions.length > 0 || events.length > 0
   if (!hasData) return (<><WelcomeSection /><OnboardingCard /></>)
 
   const today = todayISO()
-  const threshold = activeAccounts.reduce((s, a) => s + (a.minThreshold || 0), 0)
+  const threshold = account?.minThreshold || 0
 
-  // Upcoming events from live store (or demo fallback)
-  const liveEvents = expandRecurringEvents(events, today, addDaysISO(today, 90))
+  // Upcoming events from live store
+  const upcoming = expandRecurringEvents(events, today, addDaysISO(today, 90))
     .slice(0, 6)
     .map((o) => ({ date: o.date, type: o.type, amount: o.amount, label: o.label, recurrence: o.recurrence }))
-  const upcoming = liveEvents.length ? liveEvents : (demo?.events || [])
   const next = upcoming[0]
 
-  // Live forecast metrics from useForecast (falls back to demo if no transactions exist yet)
+  // Live forecast metrics from useForecast
   const result = fc.result
   const currentBalance = total
-  const forecast7Val = result?.daily?.[6]?.balance ?? result?.finalBalance ?? demo?.metrics?.forecast7 ?? currentBalance
+  const forecast7Val = result?.daily?.[6]?.balance ?? result?.finalBalance ?? currentBalance
   const delta = forecast7Val - currentBalance
 
-  const chartRows = fc.chartRows.length ? fc.chartRows : (demo?.rows || [])
+  const chartRows = fc.chartRows
   const chartThreshold = result?.minThreshold ?? threshold
   const alerts = result
     ? (result.alertType === 'none' ? [] : (result.alerts.length ? result.alerts : [{ id: 'fc-alert', type: result.alertType, date: result.daily?.[0]?.date }]))
-    : (demo?.alerts || [])
-  const insightText = result?.explanation || demo?.explanation || ''
+    : []
 
   const seeAll = <Link to="/future-events" className="text-sm font-medium text-teal-dark hover:underline dark:text-teal-soft">{t('seeAll')}</Link>
 
@@ -65,7 +62,6 @@ export default function Dashboard() {
       <div className="grid gap-6 lg:grid-cols-3">
         <div className="min-w-0 space-y-6 lg:col-span-2">
           {chartRows.length > 0 && <ForecastChart rows={chartRows} threshold={chartThreshold} />}
-          {insightText && <AssistantInsight text={insightText} />}
         </div>
         <div className="min-w-0 space-y-6">
           <Panel title={t('eventsTitle')} action={seeAll}><UpcomingEvents events={upcoming.slice(0, 4)} /></Panel>

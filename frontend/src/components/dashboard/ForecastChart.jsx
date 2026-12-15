@@ -5,7 +5,7 @@ import { useApp } from '../../hooks/AppContext'
 // Reusable: pass `rows` ({date, actual, forecast, p10, p90, band}) and `threshold`.
 // - Dashboard: no extra props, the chart keeps its own 7 / 30 day toggle.
 // - Forecast page: `horizon` is controlled by the page (it drives POST /api/forecast) and `showToggle={false}`.
-// The P10–P90 band is drawn only when rows carry it (demo / local mode); the backend response has none.
+// The P10–P90 band is drawn only when rows carry it (local mode); the backend response has none.
 const FMT = { day: 'numeric', month: 'long', timeZone: 'UTC' }
 
 function CustomTooltip({ active, payload, label }) {

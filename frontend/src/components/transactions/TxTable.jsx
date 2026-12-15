@@ -9,7 +9,7 @@ const PAGE_SIZES = [20, 50, 100]
 // Reusable transactions table with client-side pagination (20 rows by default).
 export default function TxTable({ rows, onEdit, onDelete }) {
   const { t, tl, fmtMoney, fmtDate } = useApp()
-  const { accountName } = useData()
+  const { account } = useData()
   const [page, setPage] = useState(1)
   const [pageSize, setPageSize] = useState(20)
 
@@ -22,6 +22,7 @@ export default function TxTable({ rows, onEdit, onDelete }) {
   const currentPage = Math.min(page, totalPages)
   const start = (currentPage - 1) * pageSize
   const visibleRows = rows.slice(start, start + pageSize)
+  const accLabel = account?.name || account?.label || account?.id || 'ACC-0001'
 
   const th = 'px-3 py-2.5 text-start text-xs font-semibold uppercase tracking-wide text-slate-500 dark:text-slate-400'
 
@@ -59,7 +60,7 @@ export default function TxTable({ rows, onEdit, onDelete }) {
                   </td>
                   <td className="px-3 py-3">{t('cat_' + r.category)}</td>
                   <td className="px-3 py-3 whitespace-nowrap">{fmtDate(r.date, { day: 'numeric', month: 'short', year: 'numeric' })}</td>
-                  <td className="px-3 py-3">{accountName(r.accountId)}</td>
+                  <td className="px-3 py-3">{tl(accLabel)}</td>
                   <td className={`px-3 py-3 text-end font-bold tabular-nums whitespace-nowrap ${inc ? 'text-teal-dark dark:text-teal-soft' : 'text-berry'}`}>
                     {inc ? '+' : '−'}{fmtMoney(r.amount)}
                   </td>

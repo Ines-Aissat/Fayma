@@ -1,18 +1,18 @@
 import { useState } from 'react'
-import { Eye, EyeOff, Mail, Lock, Store, Moon, Sun, Sparkles, Loader2, ShieldCheck } from 'lucide-react'
+import { Eye, EyeOff, Mail, Lock, Store, Moon, Sun, Loader2, ShieldCheck } from 'lucide-react'
 import { useApp } from '../hooks/AppContext'
 import { useAuth } from '../hooks/AuthContext'
 import { languages } from '../i18n/translations'
-import { Field, inputCls, primaryBtn, ghostBtn } from '../components/ui/Field'
+import { Field, inputCls, primaryBtn } from '../components/ui/Field'
 import logoFayma from '../assets/fayma_logo.png'
 
 const EMAIL_RE = /^[^\s@]+@[^\s@]+\.[^\s@]+$/
 const errorKeys = { invalid_credentials: 'errCredentials', email_exists: 'errEmailExists' }
 
-// Login / Sign-up screen with a one-click demo mode.
+// Login / Sign-up screen.
 export default function Auth() {
   const { t, theme, setTheme, lang, setLang } = useApp()
-  const { login, register, loginAsDemo } = useAuth()
+  const { login, register } = useAuth()
   const [mode, setMode] = useState('login')
   const [f, setF] = useState({ name: '', email: '', password: '' })
   const [show, setShow] = useState(false)
@@ -34,7 +34,6 @@ export default function Auth() {
     try { await (reg ? register(f) : login(f)) } // on success the app switches to the dashboard
     catch (x) { setErr({ form: t(errorKeys[x.code] || 'errGeneric') }); setBusy(false) }
   }
-  const demo = async () => { setBusy(true); await loginAsDemo() }
   const tab = (m) => `flex-1 rounded-lg px-3 py-2 text-sm font-semibold transition ${mode === m ? 'bg-brand text-white shadow-sm' : 'text-slate-600 hover:text-brand dark:text-slate-300'}`
 
   return (
@@ -95,9 +94,6 @@ export default function Auth() {
             <button type="submit" disabled={busy} className={`${primaryBtn} w-full`}>{busy && <Loader2 className="h-4 w-4 animate-spin" />}{t(reg ? 'tabRegister' : 'tabLogin')}</button>
           </form>
 
-          <div className="my-5 flex items-center gap-3 text-xs text-slate-400"><span className="h-px flex-1 bg-rose-soft/40 dark:bg-white/10" />{t('authOr')}<span className="h-px flex-1 bg-rose-soft/40 dark:bg-white/10" /></div>
-          <button onClick={demo} disabled={busy} className={`${ghostBtn} w-full border-teal/50 text-teal hover:bg-teal-soft/30 dark:border-teal/50`}><Sparkles className="h-4 w-4" />{t('demoMode')}</button>
-          <p className="mt-2 text-center text-xs text-slate-500 dark:text-slate-400">{t('demoHint')}</p>
           <p className="mt-6 text-center text-xs text-slate-400">{t('mockNote')}</p>
         </div>
       </main>

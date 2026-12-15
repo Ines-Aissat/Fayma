@@ -1,25 +1,25 @@
 import { useMemo, useRef, useState } from 'react'
 import { UploadCloud, CheckCircle2, FileSpreadsheet } from 'lucide-react'
 import Modal from '../ui/Modal'
-import AccountSelect from '../ui/AccountSelect'
 import { Field, inputCls, primaryBtn, ghostBtn } from '../ui/Field'
 import { useApp } from '../../hooks/AppContext'
 import { useData } from '../../hooks/DataContext'
 import { categories } from '../../data/categories'
 import { readFile, guessMapping, validateRow, normalize } from '../../utils/importer'
 
+const SINGLE_ACCOUNT_ID = 'ACC-0001'
 const FIELDS = [['date', true], ['label', true], ['amount', true], ['type', false], ['category', false]]
 const fieldKey = { date: 'date', label: 'description', amount: 'amount', type: 'type', category: 'category' }
 
 // 3 steps: upload -> preview & mapping -> confirm. Invalid rows are never imported silently.
 export default function ImportWizard({ onClose }) {
   const { t, fmtMoney } = useApp()
-  const { activeAccounts, importTransactions } = useData()
+  const { importTransactions } = useData()
   const [step, setStep] = useState(1)
   const [file, setFile] = useState(null)
   const [table, setTable] = useState({ headers: [], rows: [] })
   const [map, setMap] = useState({})
-  const [accountId, setAccountId] = useState(activeAccounts[0]?.id || '')
+  const [accountId] = useState(SINGLE_ACCOUNT_ID)
   const [error, setError] = useState('')
   const [done, setDone] = useState(null)
   const [drag, setDrag] = useState(false)
@@ -80,7 +80,6 @@ export default function ImportWizard({ onClose }) {
                 </select>
               </Field>
             ))}
-            <Field label={`${t('destAccount')} *`}><AccountSelect value={accountId} onChange={setAccountId} /></Field>
           </div>
           <p className="text-sm font-medium">{t('preview')}</p>
           <div className="max-h-64 overflow-auto rounded-xl border border-rose-soft/40 dark:border-white/10">

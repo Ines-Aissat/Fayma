@@ -1,10 +1,11 @@
 import { Routes, Route, Navigate } from 'react-router-dom'
+import './i18n/phase3'
 import MainLayout from './components/layout/MainLayout'
 import Dashboard from './pages/Dashboard'
 import Transactions from './pages/Transactions'
 import FutureEvents from './pages/FutureEvents'
-import Accounts from './pages/Accounts'
 import Forecast from './pages/Forecast'
+import Chatbot from './pages/Chatbot'
 import Auth from './pages/Auth'
 import { useAuth } from './hooks/AuthContext'
 
@@ -22,9 +23,9 @@ export default function App() {
       <Route element={<RequireAuth />}>
         <Route index element={<Dashboard />} />
         <Route path="transactions" element={<Transactions />} />
-        <Route path="accounts" element={<Accounts />} />
         <Route path="future-events" element={<FutureEvents />} />
         <Route path="forecasts" element={<Forecast />} />
+        <Route path="chatbot" element={<Chatbot />} />
       </Route>
       <Route path="*" element={<Navigate to="/" replace />} />
     </Routes>

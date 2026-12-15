@@ -1,6 +1,8 @@
 import { addDaysISO, labelOf } from './finance'
 import { addMonthsClamped, RECURRENCES } from './recurrence'
 
+export const SINGLE_ACCOUNT_ID = 'ACC-0001'
+
 // ---------------------------------------------------------------------------
 // Contract with POST /api/forecast (backend/app/schemas/forecast.py)
 //  - category: one of BACKEND_CATEGORIES (the backend also accepts a few aliases, we send clean keys)
@@ -35,35 +37,37 @@ export const historySpanDays = (txs) => {
 }
 
 // Builds a request that satisfies every backend validation, plus the warnings the UI must show.
-// `state` is the DataContext state: { accounts, transactions, events }.
-export function buildForecastRequest({ accounts, transactions, events }, horizonDays = 30, lang = 'fr') {
-  const active = accounts.filter((a) => !a.archived)
-  const activeIds = new Set(active.map((a) => a.id))
+// `state` is the DataContext state: { account, transactions, events }.
+export function buildForecastRequest({ account, transactions = [], events = [] }, horizonDays = 30, lang = 'fr') {
   const warnings = []
+  const isPrimaryAccount = (accId) => !accId || accId === SINGLE_ACCOUNT_ID
 
-  // History = transactions of the accounts that make up the balance, oldest first (ties keep a stable order).
+  // History = transactions of ACC-0001, oldest first (ties keep a stable order).
   let dropped = 0
   const history = []
   transactions.forEach((t, i) => {
     const amount = Number(t.amount)
-    if (!activeIds.has(t.accountId) || !isISO(t.date) || !(amount > 0) || !['income', 'expense'].includes(t.type)) { if (activeIds.has(t.accountId)) dropped++; return }
+    if (!isPrimaryAccount(t.accountId) || !isISO(t.date) || !(amount > 0) || !['income', 'expense'].includes(t.type)) {
+      if (isPrimaryAccount(t.accountId)) dropped++
+      return
+    }
     const category = normalizeCategory(t.category)
     history.push({ i, date: t.date, type: t.type, amount, category, label: (labelOf(t.label, lang) || '').trim() || category })
   })
   history.sort((a, b) => a.date.localeCompare(b.date) || b.i - a.i) // store keeps newest first, so reverse index = chronological
   const txs = history.map(({ i: _i, ...t }) => t)
 
-  // Balance at the end of history = what the accounts hold today (initial balances + all transactions).
-  const initial = active.reduce((s, a) => s + (Number(a.initialBalance) || 0), 0)
+  // Balance at the end of history = what ACC-0001 holds today (initial balance + all transactions).
+  const initial = Number(account?.initialBalance) || 0
   const net = txs.reduce((s, t) => s + (t.type === 'income' ? t.amount : -t.amount), 0)
   const initial_balance = Math.round((initial + net) * 100) / 100
-  const min_threshold = Math.max(0, active.reduce((s, a) => s + (Number(a.minThreshold) || 0), 0))
+  const min_threshold = Math.max(0, Number(account?.minThreshold) || 0)
 
   let fixedEvents = 0
   const planned_events = []
   events.forEach((e) => {
     const amount = Number(e.amount)
-    if ((e.accountId && !activeIds.has(e.accountId)) || !isISO(e.date) || !(amount > 0) || !['income', 'expense'].includes(e.type)) return
+    if (!isPrimaryAccount(e.accountId) || !isISO(e.date) || !(amount > 0) || !['income', 'expense'].includes(e.type)) return
     const recurrence = RECURRENCES.includes(e.recurrence) ? e.recurrence : 'none'
     let end_date = recurrence !== 'none' && isISO(e.end_date) && e.end_date >= e.date ? e.end_date : null
     if (e.end_date && end_date !== e.end_date) fixedEvents++ // end_date dropped: not recurrent or before the first date
@@ -86,16 +90,26 @@ export function buildForecastRequest({ accounts, transactions, events }, horizon
 }
 
 // ---------------------------------------------------------------------------
-// Unified view-model used by the page, whatever the source (API or local demo engine).
+// Unified view-model used by the page, whatever the source (API or local fallback engine).
 // daily: { date, income, expense, net, eventsNet, balance, p10?, p90? }
 // ---------------------------------------------------------------------------
 export function normalizeApiResponse(r) {
   if (!r || !Array.isArray(r.daily_forecasts) || !r.daily_forecasts.length) throw Object.assign(new Error('bad_response'), { code: 'bad_response' })
+  // P10–P90 (backend: balance_p10 / balance_p90). The band is shown only if every day carries finite bounds.
+  const num = (v) => (v == null || v === '' ? NaN : Number(v))
+  const daily = r.daily_forecasts.map((d) => {
+    const a = num(d.balance_p10), b = num(d.balance_p90)
+    const ok = Number.isFinite(a) && Number.isFinite(b)
+    return {
+      date: d.date, income: d.predicted_income, expense: d.predicted_expense, net: d.predicted_net, eventsNet: d.planned_events_net, balance: d.predicted_balance,
+      ...(ok ? { p10: Math.min(a, b, d.predicted_balance), p90: Math.max(a, b, d.predicted_balance) } : {}),
+    }
+  })
   return {
-    source: 'live', horizon: r.horizon_days, modelUsed: r.model_used, hasBand: false,
+    source: 'live', horizon: r.horizon_days, modelUsed: r.model_used, hasBand: daily.every((d) => d.p10 != null),
     initialBalance: r.initial_balance, minThreshold: r.min_threshold, finalBalance: r.final_balance, minimumBalance: r.minimum_balance,
     alertType: r.alert_type, alerts: (r.alerts || []).map((a) => ({ type: a.type || r.alert_type, message: a.message, date: a.date || null })),
-    daily: r.daily_forecasts.map((d) => ({ date: d.date, income: d.predicted_income, expense: d.predicted_expense, net: d.predicted_net, eventsNet: d.planned_events_net, balance: d.predicted_balance })),
+    daily,
   }
 }
 
@@ -118,7 +132,7 @@ function occurrences(ev, start, end) {
 const weekday = (iso) => new Date(iso + 'T00:00:00Z').getUTCDay()
 const mean = (a) => (a.length ? a.reduce((s, x) => s + x, 0) / a.length : 0)
 
-// Local / demo engine (used when the API is unreachable). Same request in, same view-model out.
+// Local fallback engine (used when the API is unreachable). Same request in, same view-model out.
 // Method: average of the same weekday over the last weeks of history (recurring categories are left to planned events,
 // like the backend), + planned events with their delay, + an 80 % band (P10–P90) from the dispersion of daily net flows.
 export function localForecast(payload) {
@@ -149,7 +163,7 @@ export function localForecast(payload) {
     const spread = 1.28 * sd * Math.sqrt(k)
     daily.push({ date, income, expense, net, eventsNet, balance, p10: balance - spread, p90: balance + spread })
   }
-  return finalize({ source: 'demo', horizon: h, modelUsed: null, hasBand: true, initialBalance: initial_balance, minThreshold: min_threshold, daily })
+  return finalize({ source: 'local', horizon: h, modelUsed: null, hasBand: true, initialBalance: initial_balance, minThreshold: min_threshold, daily })
 }
 
 // Same alert rules as backend/app/services/alerts.py.

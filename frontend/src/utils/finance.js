@@ -5,8 +5,13 @@ export const labelOf = (l, lang = 'fr') => (typeof l === 'string' ? l : l?.[lang
 export const signed = (t) => (t.type === 'income' ? t.amount : -t.amount)
 
 // Balance is ALWAYS computed: initial balance + income - expenses of that account.
-export const accountBalance = (acc, txs) => acc.initialBalance + txs.filter((t) => t.accountId === acc.id).reduce((s, t) => s + signed(t), 0)
-export const consolidatedBalance = (accs, txs) => accs.filter((a) => !a.archived).reduce((s, a) => s + accountBalance(a, txs), 0)
+export const accountBalance = (acc, txs = []) => {
+  if (!acc) return 0
+  const base = Number(acc.initialBalance) || 0
+  const list = Array.isArray(txs) ? txs : []
+  return base + list.filter((t) => t.accountId === acc.id).reduce((s, t) => s + signed(t), 0)
+}
+export const consolidatedBalance = (accs, txs) => (Array.isArray(accs) ? accs : []).filter((a) => !a.archived).reduce((s, a) => s + accountBalance(a, txs), 0)
 
 // Future events: the effective date is the simulated one when a delay is applied.
 export const effectiveDate = (e) => (e.delayed && e.simulatedDate) || e.date

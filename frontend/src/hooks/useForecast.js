@@ -7,7 +7,7 @@ import { normalizeApiResponse, localForecast, describeError, toChartRows } from 
 // Calls POST /api/forecast whenever the request changes (horizon, transactions, events, delays...) or on `refresh()`.
 // - the previous result stays on screen while a new one loads (`loading` is true, no flicker);
 // - fewer than 28 days of history -> the backend is not called (it would answer 400), a local estimate is shown + a warning;
-// - API unreachable / error -> graceful fallback to the local demo engine, `mode` becomes 'demo' and `fallback` says why.
+// - API unreachable / error -> graceful fallback to the local engine, `mode` becomes 'local' and `fallback` says why.
 export function useForecast(initialHorizon = 30) {
   const { forecastRequest } = useData()
   const { setApiMode } = useApp()
@@ -31,13 +31,13 @@ export function useForecast(initialHorizon = 30) {
       setApiMode(mode)
     }
     const run = async () => {
-      if (!ready) return commit(localForecast(payload), 'demo', { reason: 'shortHistory' })
+      if (!ready) return commit(localForecast(payload), 'local', { reason: 'shortHistory' })
       try {
         commit(normalizeApiResponse(await getForecast(payload, { signal: ctrl.signal })), 'live')
       } catch (err) {
         if (err?.code === 'ERR_CANCELED' || err?.name === 'CanceledError') return
         const e = describeError(err)
-        commit(localForecast(payload), 'demo', { reason: e.kind, status: e.status, detail: e.detail })
+        commit(localForecast(payload), 'local', { reason: e.kind, status: e.status, detail: e.detail })
       }
     }
     const timer = setTimeout(run, 200) // small debounce: several quick toggles = one request

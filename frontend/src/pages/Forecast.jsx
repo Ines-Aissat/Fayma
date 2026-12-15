@@ -1,6 +1,6 @@
 import { useState } from 'react'
 import { Link } from 'react-router-dom'
-import { Wallet, TrendingDown, ShieldAlert, RefreshCw, Loader2, AlertTriangle, CheckCircle2, Wifi, FlaskConical, Clock, Info, ArrowUpRight, ArrowDownRight, Plus, Trash2 } from 'lucide-react'
+import { Wallet, TrendingDown, ShieldAlert, RefreshCw, Loader2, AlertTriangle, CheckCircle2, Wifi, FlaskConical, Clock, ArrowUpRight, ArrowDownRight, Plus, Trash2 } from 'lucide-react'
 import { useApp } from '../hooks/AppContext'
 import { useData } from '../hooks/DataContext'
 import { useForecast } from '../hooks/useForecast'
@@ -10,6 +10,7 @@ import { card, primaryBtn, ghostBtn, inputCls, iconBtn } from '../components/ui/
 import { MIN_HISTORY_DAYS } from '../utils/forecast'
 import { addDaysISO } from '../utils/finance'
 
+const SINGLE_ACCOUNT_ID = 'ACC-0001'
 const fill = (s, v = {}) => String(s).replace(/\{(\w+)\}/g, (_, k) => v[k] ?? '')
 const D = { day: 'numeric', month: 'short', timeZone: 'UTC' }
 const DLONG = { weekday: 'short', day: 'numeric', month: 'short', timeZone: 'UTC' }
@@ -27,8 +28,8 @@ const Notice = ({ children, action }) => (
 )
 
 export default function Forecast() {
-  const { t, tl, fmtMoney, fmtDate, loading: demoLoading, loadDemo } = useApp()
-  const { demoLoaded, events, activeAccounts, addEvent, updateEvent, deleteEvent, simulateDelay, clearDelay } = useData()
+  const { t, tl, fmtMoney, fmtDate } = useApp()
+  const { events, addEvent, updateEvent, deleteEvent, simulateDelay, clearDelay } = useData()
   const fc = useForecast(30)
   const { result, payload, mode } = fc
 
@@ -49,8 +50,7 @@ export default function Forecast() {
     <div className="flex flex-wrap items-center justify-between gap-3">
       <div className="flex flex-wrap items-center gap-2">
         {mode === 'live' && <Chip icon={Wifi} className="bg-teal-soft/60 text-teal-dark dark:bg-teal/20 dark:text-teal-soft" title={t('liveApiHint')} role="status">{t('liveApi')}</Chip>}
-        {mode === 'demo' && <Chip icon={FlaskConical} className="bg-amber-100 text-amber-800 dark:bg-amber-400/20 dark:text-amber-200" title={t('modeDemoHint')} role="status">{t('modeDemo')}</Chip>}
-        {demoLoaded && <Chip icon={Info} className="bg-rose-soft/40 text-[#8f2646] dark:bg-berry/20 dark:text-rose-soft">{t('syntheticData')}</Chip>}
+        {mode === 'local' && <Chip icon={FlaskConical} className="bg-amber-100 text-amber-800 dark:bg-amber-400/20 dark:text-amber-200" title={t('modeLocalHint')} role="status">{t('modeLocal')}</Chip>}
         {fc.loading && result && <span className="inline-flex items-center gap-1.5 text-xs text-slate-500 dark:text-slate-400" role="status"><Loader2 className="h-3.5 w-3.5 animate-spin" aria-hidden />{t('refreshing')}</span>}
       </div>
       <div className="flex items-center gap-2">
@@ -70,7 +70,6 @@ export default function Forecast() {
         <h2 className="text-lg font-semibold">{t('emptyTitle')}</h2>
         <p className="text-sm text-slate-500 dark:text-slate-400">{t('fcEmptyText')}</p>
         <div className="flex flex-wrap justify-center gap-3">
-          <button className={primaryBtn} onClick={loadDemo} disabled={demoLoading}>{demoLoading ? t('loading') : t('loadDemo')}</button>
           <Link to="/transactions" className={ghostBtn}>{t('transactions')}</Link>
         </div>
       </div>
@@ -92,9 +91,8 @@ export default function Forecast() {
   const alertMsg = (a) => fill(t('alertMsg_' + (a.type || result.alertType)), { date: a.date ? fmtDate(a.date, { day: 'numeric', month: 'long', timeZone: 'UTC' }) : '' })
 
   // One-off customer payments (this re-triggers POST /api/forecast on any change).
-  const activeIds = new Set(activeAccounts.map((a) => a.id))
   const start = result.daily[0].date, end = result.daily[result.daily.length - 1].date
-  const delayable = events.filter((e) => e.type === 'income' && (!e.recurrence || e.recurrence === 'none') && (!e.accountId || activeIds.has(e.accountId)))
+  const delayable = events.filter((e) => e.type === 'income' && (!e.recurrence || e.recurrence === 'none'))
     .sort((a, b) => a.date.localeCompare(b.date))
   const delayedSent = payload.planned_events.filter((e) => e.delay_days > 0)
 
@@ -110,7 +108,7 @@ export default function Forecast() {
       amount,
       date: baseDate,
       category: 'credit_client',
-      accountId: activeAccounts[0]?.id || '',
+      accountId: SINGLE_ACCOUNT_ID,
       recurrence: 'none',
       end_date: null,
       delayed: delayDays > 0,
@@ -128,7 +126,7 @@ export default function Forecast() {
     else simulateDelay(e.id, daysDiff(e.date, newDate))
   }
 
-  const level = mode === 'demo' || fc.historyDays < MIN_HISTORY_DAYS ? 'limited' : fc.historyDays < 84 ? 'fair' : 'good'
+  const level = mode === 'local' || fc.historyDays < MIN_HISTORY_DAYS ? 'limited' : fc.historyDays < 84 ? 'fair' : 'good'
   const levelCls = { limited: 'bg-amber-100 text-amber-800 dark:bg-amber-400/20 dark:text-amber-200', fair: 'bg-rose-soft/40 text-[#8f2646] dark:bg-berry/20 dark:text-rose-soft', good: 'bg-teal-soft/60 text-teal-dark dark:bg-teal/20 dark:text-teal-soft' }[level]
   const th = 'sticky top-0 z-10 bg-white px-3 py-2.5 text-xs font-semibold uppercase tracking-wide text-slate-500 dark:bg-[#211D26] dark:text-slate-400'
   const signedMoney = (v) => `${v > 0 ? '+' : v < 0 ? '−' : ''}${fmtMoney(Math.abs(v))}`
@@ -143,7 +141,7 @@ export default function Forecast() {
           <p className="font-medium">{fill(t({ noHistory: 'fcWarnNoHistory', shortHistory: 'fcWarnShort', droppedRows: 'fcWarnDropped', fixedEvents: 'fcWarnEvents' }[w.code]), w)}</p>
         </Notice>
       ))}
-      {mode === 'demo' && reason && reason !== 'shortHistory' && (
+      {mode === 'local' && reason && reason !== 'shortHistory' && (
         <Notice action={<button className={ghostBtn} onClick={fc.refresh} disabled={fc.loading}><RefreshCw className="h-4 w-4" aria-hidden />{t('fcRetry')}</button>}>
           <p className="font-medium">{t({ unreachable: 'fcFallUnreachable', server: 'fcFallServer', invalid: 'fcFallInvalid' }[reason] || 'fcFallUnreachable')}</p>
           {fc.fallback.detail && <p className="break-words text-xs opacity-80">{t('fcDetail')} : {fc.fallback.status ? `HTTP ${fc.fallback.status} · ` : ''}{fc.fallback.detail}</p>}
@@ -274,7 +272,6 @@ export default function Forecast() {
               <li>{fill(t('hypHorizon'), { n: result.horizon })}</li>
               <li>{fill(t('hypEvents'), { count: payload.planned_events.length })}</li>
               <li>{delayedSent.length ? fill(t('hypDelays'), { count: delayedSent.length, list: delayedSent.map((e) => `${e.label} (+${e.delay_days} ${t('daysUnit')})`).join(', ') }) : t('hypNoDelays')}</li>
-              {demoLoaded && <li>{t('hypSynthetic')}</li>}
             </ul>
           </div>
           <p className="mt-3 text-xs text-slate-500 dark:text-slate-400">{t('relNote')} {t('advisory')}</p>
