@@ -1,0 +1,4775 @@
+{
+  "initial_balance": 90000,
+  "min_threshold": 50000,
+  "horizon_days": 30,
+  "transactions": [
+    {
+      "date": "2026-01-01",
+      "type": "expense",
+      "amount": 37610.0,
+      "category": "autre",
+      "label": "Historique quotidien agrégé"
+    },
+    {
+      "date": "2026-01-01",
+      "type": "income",
+      "amount": 52980.0,
+      "category": "autre",
+      "label": "Historique quotidien agrégé"
+    },
+    {
+      "date": "2026-01-03",
+      "type": "expense",
+      "amount": 52390.0,
+      "category": "autre",
+      "label": "Historique quotidien agrégé"
+    },
+    {
+      "date": "2026-01-03",
+      "type": "income",
+      "amount": 41990.0,
+      "category": "autre",
+      "label": "Historique quotidien agrégé"
+    },
+    {
+      "date": "2026-01-04",
+      "type": "expense",
+      "amount": 64430.0,
+      "category": "autre",
+      "label": "Historique quotidien agrégé"
+    },
+    {
+      "date": "2026-01-04",
+      "type": "income",
+      "amount": 41720.0,
+      "category": "autre",
+      "label": "Historique quotidien agrégé"
+    },
+    {
+      "date": "2026-01-05",
+      "type": "expense",
+      "amount": 29920.0,
+      "category": "autre",
+      "label": "Historique quotidien agrégé"
+    },
+    {
+      "date": "2026-01-05",
+      "type": "income",
+      "amount": 62495.0,
+      "category": "autre",
+      "label": "Historique quotidien agrégé"
+    },
+    {
+      "date": "2026-01-06",
+      "type": "expense",
+      "amount": 21380.0,
+      "category": "autre",
+      "label": "Historique quotidien agrégé"
+    },
+    {
+      "date": "2026-01-06",
+      "type": "income",
+      "amount": 30485.0,
+      "category": "autre",
+      "label": "Historique quotidien agrégé"
+    },
+    {
+      "date": "2026-01-07",
+      "type": "expense",
+      "amount": 91180.0,
+      "category": "autre",
+      "label": "Historique quotidien agrégé"
+    },
+    {
+      "date": "2026-01-07",
+      "type": "income",
+      "amount": 47210.0,
+      "category": "autre",
+      "label": "Historique quotidien agrégé"
+    },
+    {
+      "date": "2026-01-08",
+      "type": "expense",
+      "amount": 35310.0,
+      "category": "autre",
+      "label": "Historique quotidien agrégé"
+    },
+    {
+      "date": "2026-01-08",
+      "type": "income",
+      "amount": 52875.0,
+      "category": "autre",
+      "label": "Historique quotidien agrégé"
+    },
+    {
+      "date": "2026-01-09",
+      "type": "income",
+      "amount": 30700.0,
+      "category": "autre",
+      "label": "Historique quotidien agrégé"
+    },
+    {
+      "date": "2026-01-10",
+      "type": "expense",
+      "amount": 27200.0,
+      "category": "autre",
+      "label": "Historique quotidien agrégé"
+    },
+    {
+      "date": "2026-01-10",
+      "type": "income",
+      "amount": 43080.0,
+      "category": "autre",
+      "label": "Historique quotidien agrégé"
+    },
+    {
+      "date": "2026-01-11",
+      "type": "expense",
+      "amount": 79580.0,
+      "category": "autre",
+      "label": "Historique quotidien agrégé"
+    },
+    {
+      "date": "2026-01-11",
+      "type": "income",
+      "amount": 56990.0,
+      "category": "autre",
+      "label": "Historique quotidien agrégé"
+    },
+    {
+      "date": "2026-01-12",
+      "type": "expense",
+      "amount": 35670.0,
+      "category": "autre",
+      "label": "Historique quotidien agrégé"
+    },
+    {
+      "date": "2026-01-12",
+      "type": "income",
+      "amount": 31910.0,
+      "category": "autre",
+      "label": "Historique quotidien agrégé"
+    },
+    {
+      "date": "2026-01-13",
+      "type": "expense",
+      "amount": 14650.0,
+      "category": "autre",
+      "label": "Historique quotidien agrégé"
+    },
+    {
+      "date": "2026-01-13",
+      "type": "income",
+      "amount": 38495.0,
+      "category": "autre",
+      "label": "Historique quotidien agrégé"
+    },
+    {
+      "date": "2026-01-14",
+      "type": "expense",
+      "amount": 70080.0,
+      "category": "autre",
+      "label": "Historique quotidien agrégé"
+    },
+    {
+      "date": "2026-01-14",
+      "type": "income",
+      "amount": 38510.0,
+      "category": "autre",
+      "label": "Historique quotidien agrégé"
+    },
+    {
+      "date": "2026-01-15",
+      "type": "expense",
+      "amount": 52572.0,
+      "category": "autre",
+      "label": "Historique quotidien agrégé"
+    },
+    {
+      "date": "2026-01-15",
+      "type": "income",
+      "amount": 65670.0,
+      "category": "autre",
+      "label": "Historique quotidien agrégé"
+    },
+    {
+      "date": "2026-01-16",
+      "type": "expense",
+      "amount": 900.0,
+      "category": "autre",
+      "label": "Historique quotidien agrégé"
+    },
+    {
+      "date": "2026-01-16",
+      "type": "income",
+      "amount": 44710.0,
+      "category": "autre",
+      "label": "Historique quotidien agrégé"
+    },
+    {
+      "date": "2026-01-17",
+      "type": "expense",
+      "amount": 36900.0,
+      "category": "autre",
+      "label": "Historique quotidien agrégé"
+    },
+    {
+      "date": "2026-01-17",
+      "type": "income",
+      "amount": 63835.0,
+      "category": "autre",
+      "label": "Historique quotidien agrégé"
+    },
+    {
+      "date": "2026-01-18",
+      "type": "expense",
+      "amount": 119010.0,
+      "category": "autre",
+      "label": "Historique quotidien agrégé"
+    },
+    {
+      "date": "2026-01-18",
+      "type": "income",
+      "amount": 49860.0,
+      "category": "autre",
+      "label": "Historique quotidien agrégé"
+    },
+    {
+      "date": "2026-01-19",
+      "type": "expense",
+      "amount": 49330.0,
+      "category": "autre",
+      "label": "Historique quotidien agrégé"
+    },
+    {
+      "date": "2026-01-19",
+      "type": "income",
+      "amount": 40410.0,
+      "category": "autre",
+      "label": "Historique quotidien agrégé"
+    },
+    {
+      "date": "2026-01-20",
+      "type": "expense",
+      "amount": 16850.0,
+      "category": "autre",
+      "label": "Historique quotidien agrégé"
+    },
+    {
+      "date": "2026-01-20",
+      "type": "income",
+      "amount": 50585.0,
+      "category": "autre",
+      "label": "Historique quotidien agrégé"
+    },
+    {
+      "date": "2026-01-21",
+      "type": "expense",
+      "amount": 73259.0,
+      "category": "autre",
+      "label": "Historique quotidien agrégé"
+    },
+    {
+      "date": "2026-01-21",
+      "type": "income",
+      "amount": 42080.0,
+      "category": "autre",
+      "label": "Historique quotidien agrégé"
+    },
+    {
+      "date": "2026-01-22",
+      "type": "expense",
+      "amount": 42780.0,
+      "category": "autre",
+      "label": "Historique quotidien agrégé"
+    },
+    {
+      "date": "2026-01-22",
+      "type": "income",
+      "amount": 62680.0,
+      "category": "autre",
+      "label": "Historique quotidien agrégé"
+    },
+    {
+      "date": "2026-01-23",
+      "type": "income",
+      "amount": 34215.0,
+      "category": "autre",
+      "label": "Historique quotidien agrégé"
+    },
+    {
+      "date": "2026-01-24",
+      "type": "expense",
+      "amount": 27850.0,
+      "category": "autre",
+      "label": "Historique quotidien agrégé"
+    },
+    {
+      "date": "2026-01-24",
+      "type": "income",
+      "amount": 59865.0,
+      "category": "autre",
+      "label": "Historique quotidien agrégé"
+    },
+    {
+      "date": "2026-01-25",
+      "type": "expense",
+      "amount": 110920.0,
+      "category": "autre",
+      "label": "Historique quotidien agrégé"
+    },
+    {
+      "date": "2026-01-25",
+      "type": "income",
+      "amount": 58225.0,
+      "category": "autre",
+      "label": "Historique quotidien agrégé"
+    },
+    {
+      "date": "2026-01-26",
+      "type": "expense",
+      "amount": 32790.0,
+      "category": "autre",
+      "label": "Historique quotidien agrégé"
+    },
+    {
+      "date": "2026-01-26",
+      "type": "income",
+      "amount": 25305.0,
+      "category": "autre",
+      "label": "Historique quotidien agrégé"
+    },
+    {
+      "date": "2026-01-27",
+      "type": "expense",
+      "amount": 51450.0,
+      "category": "autre",
+      "label": "Historique quotidien agrégé"
+    },
+    {
+      "date": "2026-01-27",
+      "type": "income",
+      "amount": 29000.0,
+      "category": "autre",
+      "label": "Historique quotidien agrégé"
+    },
+    {
+      "date": "2026-01-28",
+      "type": "expense",
+      "amount": 72410.0,
+      "category": "autre",
+      "label": "Historique quotidien agrégé"
+    },
+    {
+      "date": "2026-01-28",
+      "type": "income",
+      "amount": 54885.0,
+      "category": "autre",
+      "label": "Historique quotidien agrégé"
+    },
+    {
+      "date": "2026-01-29",
+      "type": "expense",
+      "amount": 31390.0,
+      "category": "autre",
+      "label": "Historique quotidien agrégé"
+    },
+    {
+      "date": "2026-01-29",
+      "type": "income",
+      "amount": 20015.0,
+      "category": "autre",
+      "label": "Historique quotidien agrégé"
+    },
+    {
+      "date": "2026-01-30",
+      "type": "income",
+      "amount": 13860.0,
+      "category": "autre",
+      "label": "Historique quotidien agrégé"
+    },
+    {
+      "date": "2026-01-31",
+      "type": "expense",
+      "amount": 25730.0,
+      "category": "autre",
+      "label": "Historique quotidien agrégé"
+    },
+    {
+      "date": "2026-01-31",
+      "type": "income",
+      "amount": 48165.0,
+      "category": "autre",
+      "label": "Historique quotidien agrégé"
+    },
+    {
+      "date": "2026-02-01",
+      "type": "expense",
+      "amount": 94660.0,
+      "category": "autre",
+      "label": "Historique quotidien agrégé"
+    },
+    {
+      "date": "2026-02-01",
+      "type": "income",
+      "amount": 56685.0,
+      "category": "autre",
+      "label": "Historique quotidien agrégé"
+    },
+    {
+      "date": "2026-02-02",
+      "type": "expense",
+      "amount": 44330.0,
+      "category": "autre",
+      "label": "Historique quotidien agrégé"
+    },
+    {
+      "date": "2026-02-02",
+      "type": "income",
+      "amount": 40685.0,
+      "category": "autre",
+      "label": "Historique quotidien agrégé"
+    },
+    {
+      "date": "2026-02-03",
+      "type": "expense",
+      "amount": 51000.0,
+      "category": "autre",
+      "label": "Historique quotidien agrégé"
+    },
+    {
+      "date": "2026-02-03",
+      "type": "income",
+      "amount": 48600.0,
+      "category": "autre",
+      "label": "Historique quotidien agrégé"
+    },
+    {
+      "date": "2026-02-04",
+      "type": "expense",
+      "amount": 60160.0,
+      "category": "autre",
+      "label": "Historique quotidien agrégé"
+    },
+    {
+      "date": "2026-02-04",
+      "type": "income",
+      "amount": 37325.0,
+      "category": "autre",
+      "label": "Historique quotidien agrégé"
+    },
+    {
+      "date": "2026-02-05",
+      "type": "expense",
+      "amount": 35670.0,
+      "category": "autre",
+      "label": "Historique quotidien agrégé"
+    },
+    {
+      "date": "2026-02-05",
+      "type": "income",
+      "amount": 46725.0,
+      "category": "autre",
+      "label": "Historique quotidien agrégé"
+    },
+    {
+      "date": "2026-02-06",
+      "type": "income",
+      "amount": 26800.0,
+      "category": "autre",
+      "label": "Historique quotidien agrégé"
+    },
+    {
+      "date": "2026-02-07",
+      "type": "expense",
+      "amount": 21550.0,
+      "category": "autre",
+      "label": "Historique quotidien agrégé"
+    },
+    {
+      "date": "2026-02-07",
+      "type": "income",
+      "amount": 48420.0,
+      "category": "autre",
+      "label": "Historique quotidien agrégé"
+    },
+    {
+      "date": "2026-02-08",
+      "type": "expense",
+      "amount": 85280.0,
+      "category": "autre",
+      "label": "Historique quotidien agrégé"
+    },
+    {
+      "date": "2026-02-08",
+      "type": "income",
+      "amount": 56245.0,
+      "category": "autre",
+      "label": "Historique quotidien agrégé"
+    },
+    {
+      "date": "2026-02-09",
+      "type": "expense",
+      "amount": 36530.0,
+      "category": "autre",
+      "label": "Historique quotidien agrégé"
+    },
+    {
+      "date": "2026-02-09",
+      "type": "income",
+      "amount": 60925.0,
+      "category": "autre",
+      "label": "Historique quotidien agrégé"
+    },
+    {
+      "date": "2026-02-10",
+      "type": "expense",
+      "amount": 29320.0,
+      "category": "autre",
+      "label": "Historique quotidien agrégé"
+    },
+    {
+      "date": "2026-02-10",
+      "type": "income",
+      "amount": 69415.0,
+      "category": "autre",
+      "label": "Historique quotidien agrégé"
+    },
+    {
+      "date": "2026-02-11",
+      "type": "expense",
+      "amount": 118010.0,
+      "category": "autre",
+      "label": "Historique quotidien agrégé"
+    },
+    {
+      "date": "2026-02-11",
+      "type": "income",
+      "amount": 58530.0,
+      "category": "autre",
+      "label": "Historique quotidien agrégé"
+    },
+    {
+      "date": "2026-02-12",
+      "type": "expense",
+      "amount": 43540.0,
+      "category": "autre",
+      "label": "Historique quotidien agrégé"
+    },
+    {
+      "date": "2026-02-12",
+      "type": "income",
+      "amount": 58120.0,
+      "category": "autre",
+      "label": "Historique quotidien agrégé"
+    },
+    {
+      "date": "2026-02-13",
+      "type": "income",
+      "amount": 30845.0,
+      "category": "autre",
+      "label": "Historique quotidien agrégé"
+    },
+    {
+      "date": "2026-02-14",
+      "type": "expense",
+      "amount": 27890.0,
+      "category": "autre",
+      "label": "Historique quotidien agrégé"
+    },
+    {
+      "date": "2026-02-14",
+      "type": "income",
+      "amount": 55110.0,
+      "category": "autre",
+      "label": "Historique quotidien agrégé"
+    },
+    {
+      "date": "2026-02-15",
+      "type": "expense",
+      "amount": 119770.0,
+      "category": "autre",
+      "label": "Historique quotidien agrégé"
+    },
+    {
+      "date": "2026-02-15",
+      "type": "income",
+      "amount": 66945.0,
+      "category": "autre",
+      "label": "Historique quotidien agrégé"
+    },
+    {
+      "date": "2026-02-16",
+      "type": "expense",
+      "amount": 32460.0,
+      "category": "autre",
+      "label": "Historique quotidien agrégé"
+    },
+    {
+      "date": "2026-02-16",
+      "type": "income",
+      "amount": 46265.0,
+      "category": "autre",
+      "label": "Historique quotidien agrégé"
+    },
+    {
+      "date": "2026-02-17",
+      "type": "expense",
+      "amount": 12890.0,
+      "category": "autre",
+      "label": "Historique quotidien agrégé"
+    },
+    {
+      "date": "2026-02-17",
+      "type": "income",
+      "amount": 42640.0,
+      "category": "autre",
+      "label": "Historique quotidien agrégé"
+    },
+    {
+      "date": "2026-02-18",
+      "type": "expense",
+      "amount": 74100.0,
+      "category": "autre",
+      "label": "Historique quotidien agrégé"
+    },
+    {
+      "date": "2026-02-18",
+      "type": "income",
+      "amount": 52005.0,
+      "category": "autre",
+      "label": "Historique quotidien agrégé"
+    },
+    {
+      "date": "2026-02-19",
+      "type": "expense",
+      "amount": 34660.0,
+      "category": "autre",
+      "label": "Historique quotidien agrégé"
+    },
+    {
+      "date": "2026-02-19",
+      "type": "income",
+      "amount": 49050.0,
+      "category": "autre",
+      "label": "Historique quotidien agrégé"
+    },
+    {
+      "date": "2026-02-20",
+      "type": "income",
+      "amount": 29240.0,
+      "category": "autre",
+      "label": "Historique quotidien agrégé"
+    },
+    {
+      "date": "2026-02-21",
+      "type": "expense",
+      "amount": 25930.0,
+      "category": "autre",
+      "label": "Historique quotidien agrégé"
+    },
+    {
+      "date": "2026-02-21",
+      "type": "income",
+      "amount": 45020.0,
+      "category": "autre",
+      "label": "Historique quotidien agrégé"
+    },
+    {
+      "date": "2026-02-22",
+      "type": "expense",
+      "amount": 91060.0,
+      "category": "autre",
+      "label": "Historique quotidien agrégé"
+    },
+    {
+      "date": "2026-02-22",
+      "type": "income",
+      "amount": 54450.0,
+      "category": "autre",
+      "label": "Historique quotidien agrégé"
+    },
+    {
+      "date": "2026-02-23",
+      "type": "expense",
+      "amount": 22770.0,
+      "category": "autre",
+      "label": "Historique quotidien agrégé"
+    },
+    {
+      "date": "2026-02-23",
+      "type": "income",
+      "amount": 58290.0,
+      "category": "autre",
+      "label": "Historique quotidien agrégé"
+    },
+    {
+      "date": "2026-02-24",
+      "type": "expense",
+      "amount": 19210.0,
+      "category": "autre",
+      "label": "Historique quotidien agrégé"
+    },
+    {
+      "date": "2026-02-24",
+      "type": "income",
+      "amount": 47365.0,
+      "category": "autre",
+      "label": "Historique quotidien agrégé"
+    },
+    {
+      "date": "2026-02-25",
+      "type": "expense",
+      "amount": 102380.0,
+      "category": "autre",
+      "label": "Historique quotidien agrégé"
+    },
+    {
+      "date": "2026-02-25",
+      "type": "income",
+      "amount": 55370.0,
+      "category": "autre",
+      "label": "Historique quotidien agrégé"
+    },
+    {
+      "date": "2026-02-26",
+      "type": "expense",
+      "amount": 33830.0,
+      "category": "autre",
+      "label": "Historique quotidien agrégé"
+    },
+    {
+      "date": "2026-02-26",
+      "type": "income",
+      "amount": 67695.0,
+      "category": "autre",
+      "label": "Historique quotidien agrégé"
+    },
+    {
+      "date": "2026-02-27",
+      "type": "expense",
+      "amount": 31100.0,
+      "category": "autre",
+      "label": "Historique quotidien agrégé"
+    },
+    {
+      "date": "2026-02-27",
+      "type": "income",
+      "amount": 45930.0,
+      "category": "autre",
+      "label": "Historique quotidien agrégé"
+    },
+    {
+      "date": "2026-02-28",
+      "type": "expense",
+      "amount": 43600.0,
+      "category": "autre",
+      "label": "Historique quotidien agrégé"
+    },
+    {
+      "date": "2026-02-28",
+      "type": "income",
+      "amount": 70625.0,
+      "category": "autre",
+      "label": "Historique quotidien agrégé"
+    },
+    {
+      "date": "2026-03-01",
+      "type": "expense",
+      "amount": 136730.0,
+      "category": "autre",
+      "label": "Historique quotidien agrégé"
+    },
+    {
+      "date": "2026-03-01",
+      "type": "income",
+      "amount": 56590.0,
+      "category": "autre",
+      "label": "Historique quotidien agrégé"
+    },
+    {
+      "date": "2026-03-02",
+      "type": "expense",
+      "amount": 38850.0,
+      "category": "autre",
+      "label": "Historique quotidien agrégé"
+    },
+    {
+      "date": "2026-03-02",
+      "type": "income",
+      "amount": 41770.0,
+      "category": "autre",
+      "label": "Historique quotidien agrégé"
+    },
+    {
+      "date": "2026-03-03",
+      "type": "expense",
+      "amount": 53030.0,
+      "category": "autre",
+      "label": "Historique quotidien agrégé"
+    },
+    {
+      "date": "2026-03-03",
+      "type": "income",
+      "amount": 39390.0,
+      "category": "autre",
+      "label": "Historique quotidien agrégé"
+    },
+    {
+      "date": "2026-03-04",
+      "type": "expense",
+      "amount": 78460.0,
+      "category": "autre",
+      "label": "Historique quotidien agrégé"
+    },
+    {
+      "date": "2026-03-04",
+      "type": "income",
+      "amount": 54900.0,
+      "category": "autre",
+      "label": "Historique quotidien agrégé"
+    },
+    {
+      "date": "2026-03-05",
+      "type": "expense",
+      "amount": 39290.0,
+      "category": "autre",
+      "label": "Historique quotidien agrégé"
+    },
+    {
+      "date": "2026-03-05",
+      "type": "income",
+      "amount": 53840.0,
+      "category": "autre",
+      "label": "Historique quotidien agrégé"
+    },
+    {
+      "date": "2026-03-06",
+      "type": "income",
+      "amount": 44040.0,
+      "category": "autre",
+      "label": "Historique quotidien agrégé"
+    },
+    {
+      "date": "2026-03-07",
+      "type": "expense",
+      "amount": 30520.0,
+      "category": "autre",
+      "label": "Historique quotidien agrégé"
+    },
+    {
+      "date": "2026-03-07",
+      "type": "income",
+      "amount": 47830.0,
+      "category": "autre",
+      "label": "Historique quotidien agrégé"
+    },
+    {
+      "date": "2026-03-08",
+      "type": "expense",
+      "amount": 115650.0,
+      "category": "autre",
+      "label": "Historique quotidien agrégé"
+    },
+    {
+      "date": "2026-03-08",
+      "type": "income",
+      "amount": 46620.0,
+      "category": "autre",
+      "label": "Historique quotidien agrégé"
+    },
+    {
+      "date": "2026-03-09",
+      "type": "expense",
+      "amount": 41620.0,
+      "category": "autre",
+      "label": "Historique quotidien agrégé"
+    },
+    {
+      "date": "2026-03-09",
+      "type": "income",
+      "amount": 45900.0,
+      "category": "autre",
+      "label": "Historique quotidien agrégé"
+    },
+    {
+      "date": "2026-03-10",
+      "type": "expense",
+      "amount": 16700.0,
+      "category": "autre",
+      "label": "Historique quotidien agrégé"
+    },
+    {
+      "date": "2026-03-10",
+      "type": "income",
+      "amount": 56755.0,
+      "category": "autre",
+      "label": "Historique quotidien agrégé"
+    },
+    {
+      "date": "2026-03-11",
+      "type": "expense",
+      "amount": 94970.0,
+      "category": "autre",
+      "label": "Historique quotidien agrégé"
+    },
+    {
+      "date": "2026-03-11",
+      "type": "income",
+      "amount": 45035.0,
+      "category": "autre",
+      "label": "Historique quotidien agrégé"
+    },
+    {
+      "date": "2026-03-12",
+      "type": "expense",
+      "amount": 45000.0,
+      "category": "autre",
+      "label": "Historique quotidien agrégé"
+    },
+    {
+      "date": "2026-03-12",
+      "type": "income",
+      "amount": 48920.0,
+      "category": "autre",
+      "label": "Historique quotidien agrégé"
+    },
+    {
+      "date": "2026-03-13",
+      "type": "expense",
+      "amount": 700.0,
+      "category": "autre",
+      "label": "Historique quotidien agrégé"
+    },
+    {
+      "date": "2026-03-13",
+      "type": "income",
+      "amount": 41815.0,
+      "category": "autre",
+      "label": "Historique quotidien agrégé"
+    },
+    {
+      "date": "2026-03-14",
+      "type": "expense",
+      "amount": 30760.0,
+      "category": "autre",
+      "label": "Historique quotidien agrégé"
+    },
+    {
+      "date": "2026-03-14",
+      "type": "income",
+      "amount": 67890.0,
+      "category": "autre",
+      "label": "Historique quotidien agrégé"
+    },
+    {
+      "date": "2026-03-15",
+      "type": "expense",
+      "amount": 119340.0,
+      "category": "autre",
+      "label": "Historique quotidien agrégé"
+    },
+    {
+      "date": "2026-03-15",
+      "type": "income",
+      "amount": 35640.0,
+      "category": "autre",
+      "label": "Historique quotidien agrégé"
+    },
+    {
+      "date": "2026-03-16",
+      "type": "expense",
+      "amount": 26750.0,
+      "category": "autre",
+      "label": "Historique quotidien agrégé"
+    },
+    {
+      "date": "2026-03-16",
+      "type": "income",
+      "amount": 68250.0,
+      "category": "autre",
+      "label": "Historique quotidien agrégé"
+    },
+    {
+      "date": "2026-03-17",
+      "type": "expense",
+      "amount": 17230.0,
+      "category": "autre",
+      "label": "Historique quotidien agrégé"
+    },
+    {
+      "date": "2026-03-17",
+      "type": "income",
+      "amount": 69595.0,
+      "category": "autre",
+      "label": "Historique quotidien agrégé"
+    },
+    {
+      "date": "2026-03-18",
+      "type": "expense",
+      "amount": 150270.0,
+      "category": "autre",
+      "label": "Historique quotidien agrégé"
+    },
+    {
+      "date": "2026-03-18",
+      "type": "income",
+      "amount": 86670.0,
+      "category": "autre",
+      "label": "Historique quotidien agrégé"
+    },
+    {
+      "date": "2026-03-19",
+      "type": "expense",
+      "amount": 37580.0,
+      "category": "autre",
+      "label": "Historique quotidien agrégé"
+    },
+    {
+      "date": "2026-03-19",
+      "type": "income",
+      "amount": 89870.0,
+      "category": "autre",
+      "label": "Historique quotidien agrégé"
+    },
+    {
+      "date": "2026-03-21",
+      "type": "expense",
+      "amount": 20980.0,
+      "category": "autre",
+      "label": "Historique quotidien agrégé"
+    },
+    {
+      "date": "2026-03-21",
+      "type": "income",
+      "amount": 12045.0,
+      "category": "autre",
+      "label": "Historique quotidien agrégé"
+    },
+    {
+      "date": "2026-03-22",
+      "type": "expense",
+      "amount": 62340.0,
+      "category": "autre",
+      "label": "Historique quotidien agrégé"
+    },
+    {
+      "date": "2026-03-22",
+      "type": "income",
+      "amount": 34080.0,
+      "category": "autre",
+      "label": "Historique quotidien agrégé"
+    },
+    {
+      "date": "2026-03-23",
+      "type": "expense",
+      "amount": 28220.0,
+      "category": "autre",
+      "label": "Historique quotidien agrégé"
+    },
+    {
+      "date": "2026-03-23",
+      "type": "income",
+      "amount": 42630.0,
+      "category": "autre",
+      "label": "Historique quotidien agrégé"
+    },
+    {
+      "date": "2026-03-24",
+      "type": "expense",
+      "amount": 18380.0,
+      "category": "autre",
+      "label": "Historique quotidien agrégé"
+    },
+    {
+      "date": "2026-03-24",
+      "type": "income",
+      "amount": 48460.0,
+      "category": "autre",
+      "label": "Historique quotidien agrégé"
+    },
+    {
+      "date": "2026-03-25",
+      "type": "expense",
+      "amount": 79990.0,
+      "category": "autre",
+      "label": "Historique quotidien agrégé"
+    },
+    {
+      "date": "2026-03-25",
+      "type": "income",
+      "amount": 51880.0,
+      "category": "autre",
+      "label": "Historique quotidien agrégé"
+    },
+    {
+      "date": "2026-03-26",
+      "type": "expense",
+      "amount": 34270.0,
+      "category": "autre",
+      "label": "Historique quotidien agrégé"
+    },
+    {
+      "date": "2026-03-26",
+      "type": "income",
+      "amount": 55940.0,
+      "category": "autre",
+      "label": "Historique quotidien agrégé"
+    },
+    {
+      "date": "2026-03-27",
+      "type": "expense",
+      "amount": 30000.0,
+      "category": "autre",
+      "label": "Historique quotidien agrégé"
+    },
+    {
+      "date": "2026-03-27",
+      "type": "income",
+      "amount": 32635.0,
+      "category": "autre",
+      "label": "Historique quotidien agrégé"
+    },
+    {
+      "date": "2026-03-28",
+      "type": "expense",
+      "amount": 39470.0,
+      "category": "autre",
+      "label": "Historique quotidien agrégé"
+    },
+    {
+      "date": "2026-03-28",
+      "type": "income",
+      "amount": 45780.0,
+      "category": "autre",
+      "label": "Historique quotidien agrégé"
+    },
+    {
+      "date": "2026-03-29",
+      "type": "expense",
+      "amount": 80970.0,
+      "category": "autre",
+      "label": "Historique quotidien agrégé"
+    },
+    {
+      "date": "2026-03-29",
+      "type": "income",
+      "amount": 44260.0,
+      "category": "autre",
+      "label": "Historique quotidien agrégé"
+    },
+    {
+      "date": "2026-03-30",
+      "type": "expense",
+      "amount": 35750.0,
+      "category": "autre",
+      "label": "Historique quotidien agrégé"
+    },
+    {
+      "date": "2026-03-30",
+      "type": "income",
+      "amount": 39920.0,
+      "category": "autre",
+      "label": "Historique quotidien agrégé"
+    },
+    {
+      "date": "2026-03-31",
+      "type": "expense",
+      "amount": 17200.0,
+      "category": "autre",
+      "label": "Historique quotidien agrégé"
+    },
+    {
+      "date": "2026-03-31",
+      "type": "income",
+      "amount": 31845.0,
+      "category": "autre",
+      "label": "Historique quotidien agrégé"
+    },
+    {
+      "date": "2026-04-01",
+      "type": "expense",
+      "amount": 62330.0,
+      "category": "autre",
+      "label": "Historique quotidien agrégé"
+    },
+    {
+      "date": "2026-04-01",
+      "type": "income",
+      "amount": 41925.0,
+      "category": "autre",
+      "label": "Historique quotidien agrégé"
+    },
+    {
+      "date": "2026-04-02",
+      "type": "expense",
+      "amount": 34910.0,
+      "category": "autre",
+      "label": "Historique quotidien agrégé"
+    },
+    {
+      "date": "2026-04-02",
+      "type": "income",
+      "amount": 55575.0,
+      "category": "autre",
+      "label": "Historique quotidien agrégé"
+    },
+    {
+      "date": "2026-04-03",
+      "type": "expense",
+      "amount": 36300.0,
+      "category": "autre",
+      "label": "Historique quotidien agrégé"
+    },
+    {
+      "date": "2026-04-03",
+      "type": "income",
+      "amount": 31415.0,
+      "category": "autre",
+      "label": "Historique quotidien agrégé"
+    },
+    {
+      "date": "2026-04-04",
+      "type": "expense",
+      "amount": 24770.0,
+      "category": "autre",
+      "label": "Historique quotidien agrégé"
+    },
+    {
+      "date": "2026-04-04",
+      "type": "income",
+      "amount": 51745.0,
+      "category": "autre",
+      "label": "Historique quotidien agrégé"
+    },
+    {
+      "date": "2026-04-05",
+      "type": "expense",
+      "amount": 86500.0,
+      "category": "autre",
+      "label": "Historique quotidien agrégé"
+    },
+    {
+      "date": "2026-04-05",
+      "type": "income",
+      "amount": 34790.0,
+      "category": "autre",
+      "label": "Historique quotidien agrégé"
+    },
+    {
+      "date": "2026-04-06",
+      "type": "expense",
+      "amount": 45240.0,
+      "category": "autre",
+      "label": "Historique quotidien agrégé"
+    },
+    {
+      "date": "2026-04-06",
+      "type": "income",
+      "amount": 39000.0,
+      "category": "autre",
+      "label": "Historique quotidien agrégé"
+    },
+    {
+      "date": "2026-04-07",
+      "type": "expense",
+      "amount": 17930.0,
+      "category": "autre",
+      "label": "Historique quotidien agrégé"
+    },
+    {
+      "date": "2026-04-07",
+      "type": "income",
+      "amount": 41585.0,
+      "category": "autre",
+      "label": "Historique quotidien agrégé"
+    },
+    {
+      "date": "2026-04-08",
+      "type": "expense",
+      "amount": 64880.0,
+      "category": "autre",
+      "label": "Historique quotidien agrégé"
+    },
+    {
+      "date": "2026-04-08",
+      "type": "income",
+      "amount": 42725.0,
+      "category": "autre",
+      "label": "Historique quotidien agrégé"
+    },
+    {
+      "date": "2026-04-09",
+      "type": "expense",
+      "amount": 35980.0,
+      "category": "autre",
+      "label": "Historique quotidien agrégé"
+    },
+    {
+      "date": "2026-04-09",
+      "type": "income",
+      "amount": 50950.0,
+      "category": "autre",
+      "label": "Historique quotidien agrégé"
+    },
+    {
+      "date": "2026-04-10",
+      "type": "income",
+      "amount": 31390.0,
+      "category": "autre",
+      "label": "Historique quotidien agrégé"
+    },
+    {
+      "date": "2026-04-11",
+      "type": "expense",
+      "amount": 22880.0,
+      "category": "autre",
+      "label": "Historique quotidien agrégé"
+    },
+    {
+      "date": "2026-04-11",
+      "type": "income",
+      "amount": 20560.0,
+      "category": "autre",
+      "label": "Historique quotidien agrégé"
+    },
+    {
+      "date": "2026-04-12",
+      "type": "expense",
+      "amount": 66120.0,
+      "category": "autre",
+      "label": "Historique quotidien agrégé"
+    },
+    {
+      "date": "2026-04-12",
+      "type": "income",
+      "amount": 45595.0,
+      "category": "autre",
+      "label": "Historique quotidien agrégé"
+    },
+    {
+      "date": "2026-04-13",
+      "type": "expense",
+      "amount": 36060.0,
+      "category": "autre",
+      "label": "Historique quotidien agrégé"
+    },
+    {
+      "date": "2026-04-13",
+      "type": "income",
+      "amount": 34000.0,
+      "category": "autre",
+      "label": "Historique quotidien agrégé"
+    },
+    {
+      "date": "2026-04-14",
+      "type": "expense",
+      "amount": 20760.0,
+      "category": "autre",
+      "label": "Historique quotidien agrégé"
+    },
+    {
+      "date": "2026-04-14",
+      "type": "income",
+      "amount": 45965.0,
+      "category": "autre",
+      "label": "Historique quotidien agrégé"
+    },
+    {
+      "date": "2026-04-15",
+      "type": "expense",
+      "amount": 86755.0,
+      "category": "autre",
+      "label": "Historique quotidien agrégé"
+    },
+    {
+      "date": "2026-04-15",
+      "type": "income",
+      "amount": 38065.0,
+      "category": "autre",
+      "label": "Historique quotidien agrégé"
+    },
+    {
+      "date": "2026-04-16",
+      "type": "expense",
+      "amount": 36650.0,
+      "category": "autre",
+      "label": "Historique quotidien agrégé"
+    },
+    {
+      "date": "2026-04-16",
+      "type": "income",
+      "amount": 43815.0,
+      "category": "autre",
+      "label": "Historique quotidien agrégé"
+    },
+    {
+      "date": "2026-04-17",
+      "type": "expense",
+      "amount": 1000.0,
+      "category": "autre",
+      "label": "Historique quotidien agrégé"
+    },
+    {
+      "date": "2026-04-17",
+      "type": "income",
+      "amount": 31940.0,
+      "category": "autre",
+      "label": "Historique quotidien agrégé"
+    },
+    {
+      "date": "2026-04-18",
+      "type": "expense",
+      "amount": 23640.0,
+      "category": "autre",
+      "label": "Historique quotidien agrégé"
+    },
+    {
+      "date": "2026-04-18",
+      "type": "income",
+      "amount": 38000.0,
+      "category": "autre",
+      "label": "Historique quotidien agrégé"
+    },
+    {
+      "date": "2026-04-19",
+      "type": "expense",
+      "amount": 72950.0,
+      "category": "autre",
+      "label": "Historique quotidien agrégé"
+    },
+    {
+      "date": "2026-04-19",
+      "type": "income",
+      "amount": 50020.0,
+      "category": "autre",
+      "label": "Historique quotidien agrégé"
+    },
+    {
+      "date": "2026-04-20",
+      "type": "expense",
+      "amount": 35650.0,
+      "category": "autre",
+      "label": "Historique quotidien agrégé"
+    },
+    {
+      "date": "2026-04-20",
+      "type": "income",
+      "amount": 39315.0,
+      "category": "autre",
+      "label": "Historique quotidien agrégé"
+    },
+    {
+      "date": "2026-04-21",
+      "type": "expense",
+      "amount": 20580.0,
+      "category": "autre",
+      "label": "Historique quotidien agrégé"
+    },
+    {
+      "date": "2026-04-21",
+      "type": "income",
+      "amount": 35735.0,
+      "category": "autre",
+      "label": "Historique quotidien agrégé"
+    },
+    {
+      "date": "2026-04-22",
+      "type": "expense",
+      "amount": 70480.0,
+      "category": "autre",
+      "label": "Historique quotidien agrégé"
+    },
+    {
+      "date": "2026-04-22",
+      "type": "income",
+      "amount": 46250.0,
+      "category": "autre",
+      "label": "Historique quotidien agrégé"
+    },
+    {
+      "date": "2026-04-23",
+      "type": "expense",
+      "amount": 35250.0,
+      "category": "autre",
+      "label": "Historique quotidien agrégé"
+    },
+    {
+      "date": "2026-04-23",
+      "type": "income",
+      "amount": 38240.0,
+      "category": "autre",
+      "label": "Historique quotidien agrégé"
+    },
+    {
+      "date": "2026-04-24",
+      "type": "income",
+      "amount": 34045.0,
+      "category": "autre",
+      "label": "Historique quotidien agrégé"
+    },
+    {
+      "date": "2026-04-25",
+      "type": "expense",
+      "amount": 21290.0,
+      "category": "autre",
+      "label": "Historique quotidien agrégé"
+    },
+    {
+      "date": "2026-04-25",
+      "type": "income",
+      "amount": 44810.0,
+      "category": "autre",
+      "label": "Historique quotidien agrégé"
+    },
+    {
+      "date": "2026-04-26",
+      "type": "expense",
+      "amount": 76480.0,
+      "category": "autre",
+      "label": "Historique quotidien agrégé"
+    },
+    {
+      "date": "2026-04-26",
+      "type": "income",
+      "amount": 45760.0,
+      "category": "autre",
+      "label": "Historique quotidien agrégé"
+    },
+    {
+      "date": "2026-04-27",
+      "type": "expense",
+      "amount": 61940.0,
+      "category": "autre",
+      "label": "Historique quotidien agrégé"
+    },
+    {
+      "date": "2026-04-27",
+      "type": "income",
+      "amount": 36430.0,
+      "category": "autre",
+      "label": "Historique quotidien agrégé"
+    },
+    {
+      "date": "2026-04-28",
+      "type": "expense",
+      "amount": 27630.0,
+      "category": "autre",
+      "label": "Historique quotidien agrégé"
+    },
+    {
+      "date": "2026-04-28",
+      "type": "income",
+      "amount": 39435.0,
+      "category": "autre",
+      "label": "Historique quotidien agrégé"
+    },
+    {
+      "date": "2026-04-29",
+      "type": "expense",
+      "amount": 65770.0,
+      "category": "autre",
+      "label": "Historique quotidien agrégé"
+    },
+    {
+      "date": "2026-04-29",
+      "type": "income",
+      "amount": 31620.0,
+      "category": "autre",
+      "label": "Historique quotidien agrégé"
+    },
+    {
+      "date": "2026-05-01",
+      "type": "expense",
+      "amount": 2430.0,
+      "category": "autre",
+      "label": "Historique quotidien agrégé"
+    },
+    {
+      "date": "2026-05-01",
+      "type": "income",
+      "amount": 26180.0,
+      "category": "autre",
+      "label": "Historique quotidien agrégé"
+    },
+    {
+      "date": "2026-05-02",
+      "type": "expense",
+      "amount": 17780.0,
+      "category": "autre",
+      "label": "Historique quotidien agrégé"
+    },
+    {
+      "date": "2026-05-02",
+      "type": "income",
+      "amount": 51445.0,
+      "category": "autre",
+      "label": "Historique quotidien agrégé"
+    },
+    {
+      "date": "2026-05-03",
+      "type": "expense",
+      "amount": 91680.0,
+      "category": "autre",
+      "label": "Historique quotidien agrégé"
+    },
+    {
+      "date": "2026-05-03",
+      "type": "income",
+      "amount": 47900.0,
+      "category": "autre",
+      "label": "Historique quotidien agrégé"
+    },
+    {
+      "date": "2026-05-04",
+      "type": "expense",
+      "amount": 27520.0,
+      "category": "autre",
+      "label": "Historique quotidien agrégé"
+    },
+    {
+      "date": "2026-05-04",
+      "type": "income",
+      "amount": 19875.0,
+      "category": "autre",
+      "label": "Historique quotidien agrégé"
+    },
+    {
+      "date": "2026-05-05",
+      "type": "expense",
+      "amount": 14700.0,
+      "category": "autre",
+      "label": "Historique quotidien agrégé"
+    },
+    {
+      "date": "2026-05-05",
+      "type": "income",
+      "amount": 36460.0,
+      "category": "autre",
+      "label": "Historique quotidien agrégé"
+    },
+    {
+      "date": "2026-05-06",
+      "type": "expense",
+      "amount": 50270.0,
+      "category": "autre",
+      "label": "Historique quotidien agrégé"
+    },
+    {
+      "date": "2026-05-06",
+      "type": "income",
+      "amount": 31505.0,
+      "category": "autre",
+      "label": "Historique quotidien agrégé"
+    },
+    {
+      "date": "2026-05-07",
+      "type": "expense",
+      "amount": 52070.0,
+      "category": "autre",
+      "label": "Historique quotidien agrégé"
+    },
+    {
+      "date": "2026-05-07",
+      "type": "income",
+      "amount": 43425.0,
+      "category": "autre",
+      "label": "Historique quotidien agrégé"
+    },
+    {
+      "date": "2026-05-08",
+      "type": "income",
+      "amount": 28190.0,
+      "category": "autre",
+      "label": "Historique quotidien agrégé"
+    },
+    {
+      "date": "2026-05-09",
+      "type": "expense",
+      "amount": 21320.0,
+      "category": "autre",
+      "label": "Historique quotidien agrégé"
+    },
+    {
+      "date": "2026-05-09",
+      "type": "income",
+      "amount": 45410.0,
+      "category": "autre",
+      "label": "Historique quotidien agrégé"
+    },
+    {
+      "date": "2026-05-10",
+      "type": "expense",
+      "amount": 64400.0,
+      "category": "autre",
+      "label": "Historique quotidien agrégé"
+    },
+    {
+      "date": "2026-05-10",
+      "type": "income",
+      "amount": 35175.0,
+      "category": "autre",
+      "label": "Historique quotidien agrégé"
+    },
+    {
+      "date": "2026-05-11",
+      "type": "expense",
+      "amount": 40810.0,
+      "category": "autre",
+      "label": "Historique quotidien agrégé"
+    },
+    {
+      "date": "2026-05-11",
+      "type": "income",
+      "amount": 26160.0,
+      "category": "autre",
+      "label": "Historique quotidien agrégé"
+    },
+    {
+      "date": "2026-05-12",
+      "type": "expense",
+      "amount": 18590.0,
+      "category": "autre",
+      "label": "Historique quotidien agrégé"
+    },
+    {
+      "date": "2026-05-12",
+      "type": "income",
+      "amount": 30385.0,
+      "category": "autre",
+      "label": "Historique quotidien agrégé"
+    },
+    {
+      "date": "2026-05-13",
+      "type": "expense",
+      "amount": 80610.0,
+      "category": "autre",
+      "label": "Historique quotidien agrégé"
+    },
+    {
+      "date": "2026-05-13",
+      "type": "income",
+      "amount": 38720.0,
+      "category": "autre",
+      "label": "Historique quotidien agrégé"
+    },
+    {
+      "date": "2026-05-14",
+      "type": "expense",
+      "amount": 31120.0,
+      "category": "autre",
+      "label": "Historique quotidien agrégé"
+    },
+    {
+      "date": "2026-05-14",
+      "type": "income",
+      "amount": 33640.0,
+      "category": "autre",
+      "label": "Historique quotidien agrégé"
+    },
+    {
+      "date": "2026-05-16",
+      "type": "expense",
+      "amount": 17490.0,
+      "category": "autre",
+      "label": "Historique quotidien agrégé"
+    },
+    {
+      "date": "2026-05-16",
+      "type": "income",
+      "amount": 44025.0,
+      "category": "autre",
+      "label": "Historique quotidien agrégé"
+    },
+    {
+      "date": "2026-05-17",
+      "type": "expense",
+      "amount": 46730.0,
+      "category": "autre",
+      "label": "Historique quotidien agrégé"
+    },
+    {
+      "date": "2026-05-17",
+      "type": "income",
+      "amount": 36890.0,
+      "category": "autre",
+      "label": "Historique quotidien agrégé"
+    },
+    {
+      "date": "2026-05-18",
+      "type": "expense",
+      "amount": 23780.0,
+      "category": "autre",
+      "label": "Historique quotidien agrégé"
+    },
+    {
+      "date": "2026-05-18",
+      "type": "income",
+      "amount": 32615.0,
+      "category": "autre",
+      "label": "Historique quotidien agrégé"
+    },
+    {
+      "date": "2026-05-19",
+      "type": "expense",
+      "amount": 14290.0,
+      "category": "autre",
+      "label": "Historique quotidien agrégé"
+    },
+    {
+      "date": "2026-05-19",
+      "type": "income",
+      "amount": 28300.0,
+      "category": "autre",
+      "label": "Historique quotidien agrégé"
+    },
+    {
+      "date": "2026-05-20",
+      "type": "expense",
+      "amount": 49840.0,
+      "category": "autre",
+      "label": "Historique quotidien agrégé"
+    },
+    {
+      "date": "2026-05-20",
+      "type": "income",
+      "amount": 29635.0,
+      "category": "autre",
+      "label": "Historique quotidien agrégé"
+    },
+    {
+      "date": "2026-05-21",
+      "type": "expense",
+      "amount": 91980.0,
+      "category": "autre",
+      "label": "Historique quotidien agrégé"
+    },
+    {
+      "date": "2026-05-21",
+      "type": "income",
+      "amount": 46965.0,
+      "category": "autre",
+      "label": "Historique quotidien agrégé"
+    },
+    {
+      "date": "2026-05-22",
+      "type": "expense",
+      "amount": 230.0,
+      "category": "autre",
+      "label": "Historique quotidien agrégé"
+    },
+    {
+      "date": "2026-05-22",
+      "type": "income",
+      "amount": 36175.0,
+      "category": "autre",
+      "label": "Historique quotidien agrégé"
+    },
+    {
+      "date": "2026-05-23",
+      "type": "expense",
+      "amount": 28110.0,
+      "category": "autre",
+      "label": "Historique quotidien agrégé"
+    },
+    {
+      "date": "2026-05-23",
+      "type": "income",
+      "amount": 59310.0,
+      "category": "autre",
+      "label": "Historique quotidien agrégé"
+    },
+    {
+      "date": "2026-05-24",
+      "type": "expense",
+      "amount": 71560.0,
+      "category": "autre",
+      "label": "Historique quotidien agrégé"
+    },
+    {
+      "date": "2026-05-24",
+      "type": "income",
+      "amount": 22535.0,
+      "category": "autre",
+      "label": "Historique quotidien agrégé"
+    },
+    {
+      "date": "2026-05-25",
+      "type": "expense",
+      "amount": 35740.0,
+      "category": "autre",
+      "label": "Historique quotidien agrégé"
+    },
+    {
+      "date": "2026-05-25",
+      "type": "income",
+      "amount": 38035.0,
+      "category": "autre",
+      "label": "Historique quotidien agrégé"
+    },
+    {
+      "date": "2026-05-26",
+      "type": "expense",
+      "amount": 11880.0,
+      "category": "autre",
+      "label": "Historique quotidien agrégé"
+    },
+    {
+      "date": "2026-05-26",
+      "type": "income",
+      "amount": 50525.0,
+      "category": "autre",
+      "label": "Historique quotidien agrégé"
+    },
+    {
+      "date": "2026-05-28",
+      "type": "expense",
+      "amount": 69100.0,
+      "category": "autre",
+      "label": "Historique quotidien agrégé"
+    },
+    {
+      "date": "2026-05-28",
+      "type": "income",
+      "amount": 16850.0,
+      "category": "autre",
+      "label": "Historique quotidien agrégé"
+    },
+    {
+      "date": "2026-05-29",
+      "type": "expense",
+      "amount": 300.0,
+      "category": "autre",
+      "label": "Historique quotidien agrégé"
+    },
+    {
+      "date": "2026-05-29",
+      "type": "income",
+      "amount": 22780.0,
+      "category": "autre",
+      "label": "Historique quotidien agrégé"
+    },
+    {
+      "date": "2026-05-30",
+      "type": "expense",
+      "amount": 14220.0,
+      "category": "autre",
+      "label": "Historique quotidien agrégé"
+    },
+    {
+      "date": "2026-05-30",
+      "type": "income",
+      "amount": 43790.0,
+      "category": "autre",
+      "label": "Historique quotidien agrégé"
+    },
+    {
+      "date": "2026-05-31",
+      "type": "expense",
+      "amount": 90930.0,
+      "category": "autre",
+      "label": "Historique quotidien agrégé"
+    },
+    {
+      "date": "2026-05-31",
+      "type": "income",
+      "amount": 41540.0,
+      "category": "autre",
+      "label": "Historique quotidien agrégé"
+    },
+    {
+      "date": "2026-06-01",
+      "type": "expense",
+      "amount": 36450.0,
+      "category": "autre",
+      "label": "Historique quotidien agrégé"
+    },
+    {
+      "date": "2026-06-01",
+      "type": "income",
+      "amount": 52910.0,
+      "category": "autre",
+      "label": "Historique quotidien agrégé"
+    },
+    {
+      "date": "2026-06-02",
+      "type": "expense",
+      "amount": 15510.0,
+      "category": "autre",
+      "label": "Historique quotidien agrégé"
+    },
+    {
+      "date": "2026-06-02",
+      "type": "income",
+      "amount": 29255.0,
+      "category": "autre",
+      "label": "Historique quotidien agrégé"
+    },
+    {
+      "date": "2026-06-03",
+      "type": "expense",
+      "amount": 112140.0,
+      "category": "autre",
+      "label": "Historique quotidien agrégé"
+    },
+    {
+      "date": "2026-06-03",
+      "type": "income",
+      "amount": 38660.0,
+      "category": "autre",
+      "label": "Historique quotidien agrégé"
+    },
+    {
+      "date": "2026-06-04",
+      "type": "expense",
+      "amount": 36000.0,
+      "category": "autre",
+      "label": "Historique quotidien agrégé"
+    },
+    {
+      "date": "2026-06-04",
+      "type": "income",
+      "amount": 32730.0,
+      "category": "autre",
+      "label": "Historique quotidien agrégé"
+    },
+    {
+      "date": "2026-06-05",
+      "type": "income",
+      "amount": 28660.0,
+      "category": "autre",
+      "label": "Historique quotidien agrégé"
+    },
+    {
+      "date": "2026-06-06",
+      "type": "expense",
+      "amount": 21910.0,
+      "category": "autre",
+      "label": "Historique quotidien agrégé"
+    },
+    {
+      "date": "2026-06-06",
+      "type": "income",
+      "amount": 41015.0,
+      "category": "autre",
+      "label": "Historique quotidien agrégé"
+    },
+    {
+      "date": "2026-06-07",
+      "type": "expense",
+      "amount": 51230.0,
+      "category": "autre",
+      "label": "Historique quotidien agrégé"
+    },
+    {
+      "date": "2026-06-07",
+      "type": "income",
+      "amount": 36020.0,
+      "category": "autre",
+      "label": "Historique quotidien agrégé"
+    },
+    {
+      "date": "2026-06-08",
+      "type": "expense",
+      "amount": 48620.0,
+      "category": "autre",
+      "label": "Historique quotidien agrégé"
+    },
+    {
+      "date": "2026-06-08",
+      "type": "income",
+      "amount": 47210.0,
+      "category": "autre",
+      "label": "Historique quotidien agrégé"
+    },
+    {
+      "date": "2026-06-09",
+      "type": "expense",
+      "amount": 18150.0,
+      "category": "autre",
+      "label": "Historique quotidien agrégé"
+    },
+    {
+      "date": "2026-06-09",
+      "type": "income",
+      "amount": 36045.0,
+      "category": "autre",
+      "label": "Historique quotidien agrégé"
+    },
+    {
+      "date": "2026-06-10",
+      "type": "expense",
+      "amount": 84000.0,
+      "category": "autre",
+      "label": "Historique quotidien agrégé"
+    },
+    {
+      "date": "2026-06-10",
+      "type": "income",
+      "amount": 65600.0,
+      "category": "autre",
+      "label": "Historique quotidien agrégé"
+    },
+    {
+      "date": "2026-06-11",
+      "type": "expense",
+      "amount": 38520.0,
+      "category": "autre",
+      "label": "Historique quotidien agrégé"
+    },
+    {
+      "date": "2026-06-11",
+      "type": "income",
+      "amount": 47690.0,
+      "category": "autre",
+      "label": "Historique quotidien agrégé"
+    },
+    {
+      "date": "2026-06-12",
+      "type": "expense",
+      "amount": 3710.0,
+      "category": "autre",
+      "label": "Historique quotidien agrégé"
+    },
+    {
+      "date": "2026-06-12",
+      "type": "income",
+      "amount": 40770.0,
+      "category": "autre",
+      "label": "Historique quotidien agrégé"
+    },
+    {
+      "date": "2026-06-13",
+      "type": "expense",
+      "amount": 28790.0,
+      "category": "autre",
+      "label": "Historique quotidien agrégé"
+    },
+    {
+      "date": "2026-06-13",
+      "type": "income",
+      "amount": 41140.0,
+      "category": "autre",
+      "label": "Historique quotidien agrégé"
+    },
+    {
+      "date": "2026-06-14",
+      "type": "expense",
+      "amount": 61690.0,
+      "category": "autre",
+      "label": "Historique quotidien agrégé"
+    },
+    {
+      "date": "2026-06-14",
+      "type": "income",
+      "amount": 37465.0,
+      "category": "autre",
+      "label": "Historique quotidien agrégé"
+    },
+    {
+      "date": "2026-06-15",
+      "type": "expense",
+      "amount": 53650.0,
+      "category": "autre",
+      "label": "Historique quotidien agrégé"
+    },
+    {
+      "date": "2026-06-15",
+      "type": "income",
+      "amount": 35445.0,
+      "category": "autre",
+      "label": "Historique quotidien agrégé"
+    },
+    {
+      "date": "2026-06-16",
+      "type": "expense",
+      "amount": 16970.0,
+      "category": "autre",
+      "label": "Historique quotidien agrégé"
+    },
+    {
+      "date": "2026-06-16",
+      "type": "income",
+      "amount": 38530.0,
+      "category": "autre",
+      "label": "Historique quotidien agrégé"
+    },
+    {
+      "date": "2026-06-17",
+      "type": "expense",
+      "amount": 66040.0,
+      "category": "autre",
+      "label": "Historique quotidien agrégé"
+    },
+    {
+      "date": "2026-06-17",
+      "type": "income",
+      "amount": 35160.0,
+      "category": "autre",
+      "label": "Historique quotidien agrégé"
+    },
+    {
+      "date": "2026-06-18",
+      "type": "expense",
+      "amount": 33010.0,
+      "category": "autre",
+      "label": "Historique quotidien agrégé"
+    },
+    {
+      "date": "2026-06-18",
+      "type": "income",
+      "amount": 37535.0,
+      "category": "autre",
+      "label": "Historique quotidien agrégé"
+    },
+    {
+      "date": "2026-06-19",
+      "type": "income",
+      "amount": 28145.0,
+      "category": "autre",
+      "label": "Historique quotidien agrégé"
+    },
+    {
+      "date": "2026-06-20",
+      "type": "expense",
+      "amount": 23860.0,
+      "category": "autre",
+      "label": "Historique quotidien agrégé"
+    },
+    {
+      "date": "2026-06-20",
+      "type": "income",
+      "amount": 48680.0,
+      "category": "autre",
+      "label": "Historique quotidien agrégé"
+    },
+    {
+      "date": "2026-06-21",
+      "type": "expense",
+      "amount": 72620.0,
+      "category": "autre",
+      "label": "Historique quotidien agrégé"
+    },
+    {
+      "date": "2026-06-21",
+      "type": "income",
+      "amount": 46905.0,
+      "category": "autre",
+      "label": "Historique quotidien agrégé"
+    },
+    {
+      "date": "2026-06-22",
+      "type": "expense",
+      "amount": 45900.0,
+      "category": "autre",
+      "label": "Historique quotidien agrégé"
+    },
+    {
+      "date": "2026-06-22",
+      "type": "income",
+      "amount": 37240.0,
+      "category": "autre",
+      "label": "Historique quotidien agrégé"
+    },
+    {
+      "date": "2026-06-23",
+      "type": "expense",
+      "amount": 12800.0,
+      "category": "autre",
+      "label": "Historique quotidien agrégé"
+    },
+    {
+      "date": "2026-06-23",
+      "type": "income",
+      "amount": 41495.0,
+      "category": "autre",
+      "label": "Historique quotidien agrégé"
+    },
+    {
+      "date": "2026-06-24",
+      "type": "expense",
+      "amount": 70000.0,
+      "category": "autre",
+      "label": "Historique quotidien agrégé"
+    },
+    {
+      "date": "2026-06-24",
+      "type": "income",
+      "amount": 46485.0,
+      "category": "autre",
+      "label": "Historique quotidien agrégé"
+    },
+    {
+      "date": "2026-06-25",
+      "type": "expense",
+      "amount": 34650.0,
+      "category": "autre",
+      "label": "Historique quotidien agrégé"
+    },
+    {
+      "date": "2026-06-25",
+      "type": "income",
+      "amount": 51635.0,
+      "category": "autre",
+      "label": "Historique quotidien agrégé"
+    },
+    {
+      "date": "2026-06-26",
+      "type": "income",
+      "amount": 27250.0,
+      "category": "autre",
+      "label": "Historique quotidien agrégé"
+    },
+    {
+      "date": "2026-06-27",
+      "type": "expense",
+      "amount": 52820.0,
+      "category": "autre",
+      "label": "Historique quotidien agrégé"
+    },
+    {
+      "date": "2026-06-27",
+      "type": "income",
+      "amount": 49900.0,
+      "category": "autre",
+      "label": "Historique quotidien agrégé"
+    },
+    {
+      "date": "2026-06-28",
+      "type": "expense",
+      "amount": 72740.0,
+      "category": "autre",
+      "label": "Historique quotidien agrégé"
+    },
+    {
+      "date": "2026-06-28",
+      "type": "income",
+      "amount": 36675.0,
+      "category": "autre",
+      "label": "Historique quotidien agrégé"
+    },
+    {
+      "date": "2026-06-30",
+      "type": "expense",
+      "amount": 34000.0,
+      "category": "autre",
+      "label": "Historique quotidien agrégé"
+    },
+    {
+      "date": "2026-06-30",
+      "type": "income",
+      "amount": 34880.0,
+      "category": "autre",
+      "label": "Historique quotidien agrégé"
+    },
+    {
+      "date": "2026-07-01",
+      "type": "expense",
+      "amount": 55740.0,
+      "category": "autre",
+      "label": "Historique quotidien agrégé"
+    },
+    {
+      "date": "2026-07-01",
+      "type": "income",
+      "amount": 39110.0,
+      "category": "autre",
+      "label": "Historique quotidien agrégé"
+    },
+    {
+      "date": "2026-07-02",
+      "type": "expense",
+      "amount": 94360.0,
+      "category": "autre",
+      "label": "Historique quotidien agrégé"
+    },
+    {
+      "date": "2026-07-02",
+      "type": "income",
+      "amount": 46575.0,
+      "category": "autre",
+      "label": "Historique quotidien agrégé"
+    },
+    {
+      "date": "2026-07-03",
+      "type": "expense",
+      "amount": 35000.0,
+      "category": "autre",
+      "label": "Historique quotidien agrégé"
+    },
+    {
+      "date": "2026-07-03",
+      "type": "income",
+      "amount": 34525.0,
+      "category": "autre",
+      "label": "Historique quotidien agrégé"
+    },
+    {
+      "date": "2026-07-04",
+      "type": "expense",
+      "amount": 25750.0,
+      "category": "autre",
+      "label": "Historique quotidien agrégé"
+    },
+    {
+      "date": "2026-07-04",
+      "type": "income",
+      "amount": 44330.0,
+      "category": "autre",
+      "label": "Historique quotidien agrégé"
+    },
+    {
+      "date": "2026-07-05",
+      "type": "expense",
+      "amount": 67130.0,
+      "category": "autre",
+      "label": "Historique quotidien agrégé"
+    },
+    {
+      "date": "2026-07-05",
+      "type": "income",
+      "amount": 42320.0,
+      "category": "autre",
+      "label": "Historique quotidien agrégé"
+    },
+    {
+      "date": "2026-07-06",
+      "type": "expense",
+      "amount": 28120.0,
+      "category": "autre",
+      "label": "Historique quotidien agrégé"
+    },
+    {
+      "date": "2026-07-06",
+      "type": "income",
+      "amount": 35615.0,
+      "category": "autre",
+      "label": "Historique quotidien agrégé"
+    },
+    {
+      "date": "2026-07-07",
+      "type": "expense",
+      "amount": 12510.0,
+      "category": "autre",
+      "label": "Historique quotidien agrégé"
+    },
+    {
+      "date": "2026-07-07",
+      "type": "income",
+      "amount": 33170.0,
+      "category": "autre",
+      "label": "Historique quotidien agrégé"
+    },
+    {
+      "date": "2026-07-08",
+      "type": "expense",
+      "amount": 57140.0,
+      "category": "autre",
+      "label": "Historique quotidien agrégé"
+    },
+    {
+      "date": "2026-07-08",
+      "type": "income",
+      "amount": 37070.0,
+      "category": "autre",
+      "label": "Historique quotidien agrégé"
+    },
+    {
+      "date": "2026-07-09",
+      "type": "expense",
+      "amount": 56600.0,
+      "category": "autre",
+      "label": "Historique quotidien agrégé"
+    },
+    {
+      "date": "2026-07-09",
+      "type": "income",
+      "amount": 39185.0,
+      "category": "autre",
+      "label": "Historique quotidien agrégé"
+    },
+    {
+      "date": "2026-07-10",
+      "type": "income",
+      "amount": 19285.0,
+      "category": "autre",
+      "label": "Historique quotidien agrégé"
+    },
+    {
+      "date": "2026-07-11",
+      "type": "expense",
+      "amount": 15050.0,
+      "category": "autre",
+      "label": "Historique quotidien agrégé"
+    },
+    {
+      "date": "2026-07-11",
+      "type": "income",
+      "amount": 18020.0,
+      "category": "autre",
+      "label": "Historique quotidien agrégé"
+    },
+    {
+      "date": "2026-07-12",
+      "type": "expense",
+      "amount": 52700.0,
+      "category": "autre",
+      "label": "Historique quotidien agrégé"
+    },
+    {
+      "date": "2026-07-12",
+      "type": "income",
+      "amount": 36040.0,
+      "category": "autre",
+      "label": "Historique quotidien agrégé"
+    },
+    {
+      "date": "2026-07-13",
+      "type": "expense",
+      "amount": 17170.0,
+      "category": "autre",
+      "label": "Historique quotidien agrégé"
+    },
+    {
+      "date": "2026-07-13",
+      "type": "income",
+      "amount": 35235.0,
+      "category": "autre",
+      "label": "Historique quotidien agrégé"
+    },
+    {
+      "date": "2026-07-14",
+      "type": "expense",
+      "amount": 13600.0,
+      "category": "autre",
+      "label": "Historique quotidien agrégé"
+    },
+    {
+      "date": "2026-07-14",
+      "type": "income",
+      "amount": 36865.0,
+      "category": "autre",
+      "label": "Historique quotidien agrégé"
+    },
+    {
+      "date": "2026-07-15",
+      "type": "expense",
+      "amount": 76643.0,
+      "category": "autre",
+      "label": "Historique quotidien agrégé"
+    },
+    {
+      "date": "2026-07-15",
+      "type": "income",
+      "amount": 36865.0,
+      "category": "autre",
+      "label": "Historique quotidien agrégé"
+    },
+    {
+      "date": "2026-07-16",
+      "type": "expense",
+      "amount": 54530.0,
+      "category": "autre",
+      "label": "Historique quotidien agrégé"
+    },
+    {
+      "date": "2026-07-16",
+      "type": "income",
+      "amount": 46110.0,
+      "category": "autre",
+      "label": "Historique quotidien agrégé"
+    },
+    {
+      "date": "2026-07-17",
+      "type": "income",
+      "amount": 23675.0,
+      "category": "autre",
+      "label": "Historique quotidien agrégé"
+    },
+    {
+      "date": "2026-07-18",
+      "type": "expense",
+      "amount": 19010.0,
+      "category": "autre",
+      "label": "Historique quotidien agrégé"
+    },
+    {
+      "date": "2026-07-18",
+      "type": "income",
+      "amount": 45955.0,
+      "category": "autre",
+      "label": "Historique quotidien agrégé"
+    },
+    {
+      "date": "2026-07-19",
+      "type": "expense",
+      "amount": 73790.0,
+      "category": "autre",
+      "label": "Historique quotidien agrégé"
+    },
+    {
+      "date": "2026-07-19",
+      "type": "income",
+      "amount": 41835.0,
+      "category": "autre",
+      "label": "Historique quotidien agrégé"
+    },
+    {
+      "date": "2026-07-20",
+      "type": "expense",
+      "amount": 29380.0,
+      "category": "autre",
+      "label": "Historique quotidien agrégé"
+    },
+    {
+      "date": "2026-07-20",
+      "type": "income",
+      "amount": 31195.0,
+      "category": "autre",
+      "label": "Historique quotidien agrégé"
+    },
+    {
+      "date": "2026-07-21",
+      "type": "expense",
+      "amount": 15022.0,
+      "category": "autre",
+      "label": "Historique quotidien agrégé"
+    },
+    {
+      "date": "2026-07-21",
+      "type": "income",
+      "amount": 35520.0,
+      "category": "autre",
+      "label": "Historique quotidien agrégé"
+    },
+    {
+      "date": "2026-07-22",
+      "type": "expense",
+      "amount": 65370.0,
+      "category": "autre",
+      "label": "Historique quotidien agrégé"
+    },
+    {
+      "date": "2026-07-22",
+      "type": "income",
+      "amount": 39770.0,
+      "category": "autre",
+      "label": "Historique quotidien agrégé"
+    },
+    {
+      "date": "2026-07-23",
+      "type": "expense",
+      "amount": 53800.0,
+      "category": "autre",
+      "label": "Historique quotidien agrégé"
+    },
+    {
+      "date": "2026-07-23",
+      "type": "income",
+      "amount": 50940.0,
+      "category": "autre",
+      "label": "Historique quotidien agrégé"
+    },
+    {
+      "date": "2026-07-24",
+      "type": "income",
+      "amount": 34450.0,
+      "category": "autre",
+      "label": "Historique quotidien agrégé"
+    },
+    {
+      "date": "2026-07-25",
+      "type": "expense",
+      "amount": 19900.0,
+      "category": "autre",
+      "label": "Historique quotidien agrégé"
+    },
+    {
+      "date": "2026-07-25",
+      "type": "income",
+      "amount": 35620.0,
+      "category": "autre",
+      "label": "Historique quotidien agrégé"
+    },
+    {
+      "date": "2026-07-26",
+      "type": "expense",
+      "amount": 62420.0,
+      "category": "autre",
+      "label": "Historique quotidien agrégé"
+    },
+    {
+      "date": "2026-07-26",
+      "type": "income",
+      "amount": 34240.0,
+      "category": "autre",
+      "label": "Historique quotidien agrégé"
+    },
+    {
+      "date": "2026-07-27",
+      "type": "expense",
+      "amount": 51880.0,
+      "category": "autre",
+      "label": "Historique quotidien agrégé"
+    },
+    {
+      "date": "2026-07-27",
+      "type": "income",
+      "amount": 32715.0,
+      "category": "autre",
+      "label": "Historique quotidien agrégé"
+    },
+    {
+      "date": "2026-07-28",
+      "type": "expense",
+      "amount": 22370.0,
+      "category": "autre",
+      "label": "Historique quotidien agrégé"
+    },
+    {
+      "date": "2026-07-28",
+      "type": "income",
+      "amount": 40350.0,
+      "category": "autre",
+      "label": "Historique quotidien agrégé"
+    },
+    {
+      "date": "2026-07-29",
+      "type": "expense",
+      "amount": 52460.0,
+      "category": "autre",
+      "label": "Historique quotidien agrégé"
+    },
+    {
+      "date": "2026-07-29",
+      "type": "income",
+      "amount": 18000.0,
+      "category": "autre",
+      "label": "Historique quotidien agrégé"
+    },
+    {
+      "date": "2026-07-30",
+      "type": "expense",
+      "amount": 53470.0,
+      "category": "autre",
+      "label": "Historique quotidien agrégé"
+    },
+    {
+      "date": "2026-07-30",
+      "type": "income",
+      "amount": 51625.0,
+      "category": "autre",
+      "label": "Historique quotidien agrégé"
+    },
+    {
+      "date": "2026-07-31",
+      "type": "income",
+      "amount": 38585.0,
+      "category": "autre",
+      "label": "Historique quotidien agrégé"
+    },
+    {
+      "date": "2026-08-01",
+      "type": "expense",
+      "amount": 22210.0,
+      "category": "autre",
+      "label": "Historique quotidien agrégé"
+    },
+    {
+      "date": "2026-08-01",
+      "type": "income",
+      "amount": 51875.0,
+      "category": "autre",
+      "label": "Historique quotidien agrégé"
+    },
+    {
+      "date": "2026-08-02",
+      "type": "expense",
+      "amount": 73270.0,
+      "category": "autre",
+      "label": "Historique quotidien agrégé"
+    },
+    {
+      "date": "2026-08-02",
+      "type": "income",
+      "amount": 39765.0,
+      "category": "autre",
+      "label": "Historique quotidien agrégé"
+    },
+    {
+      "date": "2026-08-03",
+      "type": "expense",
+      "amount": 67020.0,
+      "category": "autre",
+      "label": "Historique quotidien agrégé"
+    },
+    {
+      "date": "2026-08-03",
+      "type": "income",
+      "amount": 47755.0,
+      "category": "autre",
+      "label": "Historique quotidien agrégé"
+    },
+    {
+      "date": "2026-08-04",
+      "type": "expense",
+      "amount": 17620.0,
+      "category": "autre",
+      "label": "Historique quotidien agrégé"
+    },
+    {
+      "date": "2026-08-04",
+      "type": "income",
+      "amount": 32635.0,
+      "category": "autre",
+      "label": "Historique quotidien agrégé"
+    },
+    {
+      "date": "2026-08-05",
+      "type": "expense",
+      "amount": 70970.0,
+      "category": "autre",
+      "label": "Historique quotidien agrégé"
+    },
+    {
+      "date": "2026-08-05",
+      "type": "income",
+      "amount": 34820.0,
+      "category": "autre",
+      "label": "Historique quotidien agrégé"
+    },
+    {
+      "date": "2026-08-06",
+      "type": "expense",
+      "amount": 52130.0,
+      "category": "autre",
+      "label": "Historique quotidien agrégé"
+    },
+    {
+      "date": "2026-08-06",
+      "type": "income",
+      "amount": 44110.0,
+      "category": "autre",
+      "label": "Historique quotidien agrégé"
+    },
+    {
+      "date": "2026-08-07",
+      "type": "income",
+      "amount": 27210.0,
+      "category": "autre",
+      "label": "Historique quotidien agrégé"
+    },
+    {
+      "date": "2026-08-08",
+      "type": "expense",
+      "amount": 19050.0,
+      "category": "autre",
+      "label": "Historique quotidien agrégé"
+    },
+    {
+      "date": "2026-08-08",
+      "type": "income",
+      "amount": 48675.0,
+      "category": "autre",
+      "label": "Historique quotidien agrégé"
+    },
+    {
+      "date": "2026-08-09",
+      "type": "expense",
+      "amount": 62060.0,
+      "category": "autre",
+      "label": "Historique quotidien agrégé"
+    },
+    {
+      "date": "2026-08-09",
+      "type": "income",
+      "amount": 34185.0,
+      "category": "autre",
+      "label": "Historique quotidien agrégé"
+    },
+    {
+      "date": "2026-08-10",
+      "type": "expense",
+      "amount": 25680.0,
+      "category": "autre",
+      "label": "Historique quotidien agrégé"
+    },
+    {
+      "date": "2026-08-10",
+      "type": "income",
+      "amount": 36155.0,
+      "category": "autre",
+      "label": "Historique quotidien agrégé"
+    },
+    {
+      "date": "2026-08-11",
+      "type": "expense",
+      "amount": 12430.0,
+      "category": "autre",
+      "label": "Historique quotidien agrégé"
+    },
+    {
+      "date": "2026-08-11",
+      "type": "income",
+      "amount": 30115.0,
+      "category": "autre",
+      "label": "Historique quotidien agrégé"
+    },
+    {
+      "date": "2026-08-12",
+      "type": "expense",
+      "amount": 60440.0,
+      "category": "autre",
+      "label": "Historique quotidien agrégé"
+    },
+    {
+      "date": "2026-08-12",
+      "type": "income",
+      "amount": 37640.0,
+      "category": "autre",
+      "label": "Historique quotidien agrégé"
+    },
+    {
+      "date": "2026-08-13",
+      "type": "expense",
+      "amount": 57600.0,
+      "category": "autre",
+      "label": "Historique quotidien agrégé"
+    },
+    {
+      "date": "2026-08-13",
+      "type": "income",
+      "amount": 43875.0,
+      "category": "autre",
+      "label": "Historique quotidien agrégé"
+    },
+    {
+      "date": "2026-08-14",
+      "type": "income",
+      "amount": 23225.0,
+      "category": "autre",
+      "label": "Historique quotidien agrégé"
+    },
+    {
+      "date": "2026-08-15",
+      "type": "expense",
+      "amount": 25210.0,
+      "category": "autre",
+      "label": "Historique quotidien agrégé"
+    },
+    {
+      "date": "2026-08-15",
+      "type": "income",
+      "amount": 34150.0,
+      "category": "autre",
+      "label": "Historique quotidien agrégé"
+    },
+    {
+      "date": "2026-08-16",
+      "type": "expense",
+      "amount": 57240.0,
+      "category": "autre",
+      "label": "Historique quotidien agrégé"
+    },
+    {
+      "date": "2026-08-16",
+      "type": "income",
+      "amount": 34410.0,
+      "category": "autre",
+      "label": "Historique quotidien agrégé"
+    },
+    {
+      "date": "2026-08-17",
+      "type": "expense",
+      "amount": 20910.0,
+      "category": "autre",
+      "label": "Historique quotidien agrégé"
+    },
+    {
+      "date": "2026-08-17",
+      "type": "income",
+      "amount": 35600.0,
+      "category": "autre",
+      "label": "Historique quotidien agrégé"
+    },
+    {
+      "date": "2026-08-18",
+      "type": "expense",
+      "amount": 12530.0,
+      "category": "autre",
+      "label": "Historique quotidien agrégé"
+    },
+    {
+      "date": "2026-08-18",
+      "type": "income",
+      "amount": 26440.0,
+      "category": "autre",
+      "label": "Historique quotidien agrégé"
+    },
+    {
+      "date": "2026-08-19",
+      "type": "expense",
+      "amount": 52590.0,
+      "category": "autre",
+      "label": "Historique quotidien agrégé"
+    },
+    {
+      "date": "2026-08-19",
+      "type": "income",
+      "amount": 38465.0,
+      "category": "autre",
+      "label": "Historique quotidien agrégé"
+    },
+    {
+      "date": "2026-08-20",
+      "type": "expense",
+      "amount": 47210.0,
+      "category": "autre",
+      "label": "Historique quotidien agrégé"
+    },
+    {
+      "date": "2026-08-20",
+      "type": "income",
+      "amount": 36005.0,
+      "category": "autre",
+      "label": "Historique quotidien agrégé"
+    },
+    {
+      "date": "2026-08-21",
+      "type": "income",
+      "amount": 22885.0,
+      "category": "autre",
+      "label": "Historique quotidien agrégé"
+    },
+    {
+      "date": "2026-08-22",
+      "type": "expense",
+      "amount": 21260.0,
+      "category": "autre",
+      "label": "Historique quotidien agrégé"
+    },
+    {
+      "date": "2026-08-22",
+      "type": "income",
+      "amount": 44760.0,
+      "category": "autre",
+      "label": "Historique quotidien agrégé"
+    },
+    {
+      "date": "2026-08-23",
+      "type": "expense",
+      "amount": 54820.0,
+      "category": "autre",
+      "label": "Historique quotidien agrégé"
+    },
+    {
+      "date": "2026-08-23",
+      "type": "income",
+      "amount": 40735.0,
+      "category": "autre",
+      "label": "Historique quotidien agrégé"
+    },
+    {
+      "date": "2026-08-24",
+      "type": "expense",
+      "amount": 26050.0,
+      "category": "autre",
+      "label": "Historique quotidien agrégé"
+    },
+    {
+      "date": "2026-08-24",
+      "type": "income",
+      "amount": 37035.0,
+      "category": "autre",
+      "label": "Historique quotidien agrégé"
+    },
+    {
+      "date": "2026-08-25",
+      "type": "expense",
+      "amount": 18920.0,
+      "category": "autre",
+      "label": "Historique quotidien agrégé"
+    },
+    {
+      "date": "2026-08-25",
+      "type": "income",
+      "amount": 44270.0,
+      "category": "autre",
+      "label": "Historique quotidien agrégé"
+    },
+    {
+      "date": "2026-08-26",
+      "type": "expense",
+      "amount": 71700.0,
+      "category": "autre",
+      "label": "Historique quotidien agrégé"
+    },
+    {
+      "date": "2026-08-26",
+      "type": "income",
+      "amount": 41840.0,
+      "category": "autre",
+      "label": "Historique quotidien agrégé"
+    },
+    {
+      "date": "2026-08-27",
+      "type": "expense",
+      "amount": 87430.0,
+      "category": "autre",
+      "label": "Historique quotidien agrégé"
+    },
+    {
+      "date": "2026-08-27",
+      "type": "income",
+      "amount": 56715.0,
+      "category": "autre",
+      "label": "Historique quotidien agrégé"
+    },
+    {
+      "date": "2026-08-28",
+      "type": "expense",
+      "amount": 10500.0,
+      "category": "autre",
+      "label": "Historique quotidien agrégé"
+    },
+    {
+      "date": "2026-08-28",
+      "type": "income",
+      "amount": 30945.0,
+      "category": "autre",
+      "label": "Historique quotidien agrégé"
+    },
+    {
+      "date": "2026-08-29",
+      "type": "expense",
+      "amount": 26460.0,
+      "category": "autre",
+      "label": "Historique quotidien agrégé"
+    },
+    {
+      "date": "2026-08-29",
+      "type": "income",
+      "amount": 47760.0,
+      "category": "autre",
+      "label": "Historique quotidien agrégé"
+    },
+    {
+      "date": "2026-08-30",
+      "type": "expense",
+      "amount": 71120.0,
+      "category": "autre",
+      "label": "Historique quotidien agrégé"
+    },
+    {
+      "date": "2026-08-30",
+      "type": "income",
+      "amount": 43840.0,
+      "category": "autre",
+      "label": "Historique quotidien agrégé"
+    },
+    {
+      "date": "2026-08-31",
+      "type": "expense",
+      "amount": 31300.0,
+      "category": "autre",
+      "label": "Historique quotidien agrégé"
+    },
+    {
+      "date": "2026-08-31",
+      "type": "income",
+      "amount": 38165.0,
+      "category": "autre",
+      "label": "Historique quotidien agrégé"
+    },
+    {
+      "date": "2026-09-01",
+      "type": "expense",
+      "amount": 22030.0,
+      "category": "autre",
+      "label": "Historique quotidien agrégé"
+    },
+    {
+      "date": "2026-09-01",
+      "type": "income",
+      "amount": 48330.0,
+      "category": "autre",
+      "label": "Historique quotidien agrégé"
+    },
+    {
+      "date": "2026-09-02",
+      "type": "expense",
+      "amount": 74150.0,
+      "category": "autre",
+      "label": "Historique quotidien agrégé"
+    },
+    {
+      "date": "2026-09-02",
+      "type": "income",
+      "amount": 47675.0,
+      "category": "autre",
+      "label": "Historique quotidien agrégé"
+    },
+    {
+      "date": "2026-09-03",
+      "type": "expense",
+      "amount": 75910.0,
+      "category": "autre",
+      "label": "Historique quotidien agrégé"
+    },
+    {
+      "date": "2026-09-03",
+      "type": "income",
+      "amount": 70725.0,
+      "category": "autre",
+      "label": "Historique quotidien agrégé"
+    },
+    {
+      "date": "2026-09-04",
+      "type": "expense",
+      "amount": 1220.0,
+      "category": "autre",
+      "label": "Historique quotidien agrégé"
+    },
+    {
+      "date": "2026-09-04",
+      "type": "income",
+      "amount": 35070.0,
+      "category": "autre",
+      "label": "Historique quotidien agrégé"
+    },
+    {
+      "date": "2026-09-05",
+      "type": "expense",
+      "amount": 37740.0,
+      "category": "autre",
+      "label": "Historique quotidien agrégé"
+    },
+    {
+      "date": "2026-09-05",
+      "type": "income",
+      "amount": 62530.0,
+      "category": "autre",
+      "label": "Historique quotidien agrégé"
+    },
+    {
+      "date": "2026-09-06",
+      "type": "expense",
+      "amount": 101590.0,
+      "category": "autre",
+      "label": "Historique quotidien agrégé"
+    },
+    {
+      "date": "2026-09-06",
+      "type": "income",
+      "amount": 40660.0,
+      "category": "autre",
+      "label": "Historique quotidien agrégé"
+    },
+    {
+      "date": "2026-09-07",
+      "type": "expense",
+      "amount": 38330.0,
+      "category": "autre",
+      "label": "Historique quotidien agrégé"
+    },
+    {
+      "date": "2026-09-07",
+      "type": "income",
+      "amount": 38700.0,
+      "category": "autre",
+      "label": "Historique quotidien agrégé"
+    },
+    {
+      "date": "2026-09-08",
+      "type": "expense",
+      "amount": 18120.0,
+      "category": "autre",
+      "label": "Historique quotidien agrégé"
+    },
+    {
+      "date": "2026-09-08",
+      "type": "income",
+      "amount": 36940.0,
+      "category": "autre",
+      "label": "Historique quotidien agrégé"
+    },
+    {
+      "date": "2026-09-09",
+      "type": "expense",
+      "amount": 74810.0,
+      "category": "autre",
+      "label": "Historique quotidien agrégé"
+    },
+    {
+      "date": "2026-09-09",
+      "type": "income",
+      "amount": 49380.0,
+      "category": "autre",
+      "label": "Historique quotidien agrégé"
+    },
+    {
+      "date": "2026-09-10",
+      "type": "expense",
+      "amount": 35380.0,
+      "category": "autre",
+      "label": "Historique quotidien agrégé"
+    },
+    {
+      "date": "2026-09-10",
+      "type": "income",
+      "amount": 57970.0,
+      "category": "autre",
+      "label": "Historique quotidien agrégé"
+    },
+    {
+      "date": "2026-09-11",
+      "type": "income",
+      "amount": 32240.0,
+      "category": "autre",
+      "label": "Historique quotidien agrégé"
+    },
+    {
+      "date": "2026-09-12",
+      "type": "expense",
+      "amount": 33000.0,
+      "category": "autre",
+      "label": "Historique quotidien agrégé"
+    },
+    {
+      "date": "2026-09-12",
+      "type": "income",
+      "amount": 52120.0,
+      "category": "autre",
+      "label": "Historique quotidien agrégé"
+    },
+    {
+      "date": "2026-09-13",
+      "type": "expense",
+      "amount": 82970.0,
+      "category": "autre",
+      "label": "Historique quotidien agrégé"
+    },
+    {
+      "date": "2026-09-13",
+      "type": "income",
+      "amount": 54980.0,
+      "category": "autre",
+      "label": "Historique quotidien agrégé"
+    },
+    {
+      "date": "2026-09-14",
+      "type": "expense",
+      "amount": 41440.0,
+      "category": "autre",
+      "label": "Historique quotidien agrégé"
+    },
+    {
+      "date": "2026-09-14",
+      "type": "income",
+      "amount": 32245.0,
+      "category": "autre",
+      "label": "Historique quotidien agrégé"
+    },
+    {
+      "date": "2026-09-15",
+      "type": "expense",
+      "amount": 21760.0,
+      "category": "autre",
+      "label": "Historique quotidien agrégé"
+    },
+    {
+      "date": "2026-09-15",
+      "type": "income",
+      "amount": 35720.0,
+      "category": "autre",
+      "label": "Historique quotidien agrégé"
+    },
+    {
+      "date": "2026-09-16",
+      "type": "expense",
+      "amount": 76770.0,
+      "category": "autre",
+      "label": "Historique quotidien agrégé"
+    },
+    {
+      "date": "2026-09-16",
+      "type": "income",
+      "amount": 50795.0,
+      "category": "autre",
+      "label": "Historique quotidien agrégé"
+    },
+    {
+      "date": "2026-09-17",
+      "type": "expense",
+      "amount": 35960.0,
+      "category": "autre",
+      "label": "Historique quotidien agrégé"
+    },
+    {
+      "date": "2026-09-17",
+      "type": "income",
+      "amount": 52300.0,
+      "category": "autre",
+      "label": "Historique quotidien agrégé"
+    },
+    {
+      "date": "2026-09-18",
+      "type": "income",
+      "amount": 34880.0,
+      "category": "autre",
+      "label": "Historique quotidien agrégé"
+    },
+    {
+      "date": "2026-09-19",
+      "type": "expense",
+      "amount": 31650.0,
+      "category": "autre",
+      "label": "Historique quotidien agrégé"
+    },
+    {
+      "date": "2026-09-19",
+      "type": "income",
+      "amount": 48345.0,
+      "category": "autre",
+      "label": "Historique quotidien agrégé"
+    },
+    {
+      "date": "2026-09-20",
+      "type": "expense",
+      "amount": 82420.0,
+      "category": "autre",
+      "label": "Historique quotidien agrégé"
+    },
+    {
+      "date": "2026-09-20",
+      "type": "income",
+      "amount": 41290.0,
+      "category": "autre",
+      "label": "Historique quotidien agrégé"
+    },
+    {
+      "date": "2026-09-21",
+      "type": "expense",
+      "amount": 38150.0,
+      "category": "autre",
+      "label": "Historique quotidien agrégé"
+    },
+    {
+      "date": "2026-09-21",
+      "type": "income",
+      "amount": 38425.0,
+      "category": "autre",
+      "label": "Historique quotidien agrégé"
+    },
+    {
+      "date": "2026-09-22",
+      "type": "expense",
+      "amount": 17880.0,
+      "category": "autre",
+      "label": "Historique quotidien agrégé"
+    },
+    {
+      "date": "2026-09-22",
+      "type": "income",
+      "amount": 50710.0,
+      "category": "autre",
+      "label": "Historique quotidien agrégé"
+    },
+    {
+      "date": "2026-09-23",
+      "type": "expense",
+      "amount": 71810.0,
+      "category": "autre",
+      "label": "Historique quotidien agrégé"
+    },
+    {
+      "date": "2026-09-23",
+      "type": "income",
+      "amount": 39885.0,
+      "category": "autre",
+      "label": "Historique quotidien agrégé"
+    },
+    {
+      "date": "2026-09-24",
+      "type": "expense",
+      "amount": 35990.0,
+      "category": "autre",
+      "label": "Historique quotidien agrégé"
+    },
+    {
+      "date": "2026-09-24",
+      "type": "income",
+      "amount": 60205.0,
+      "category": "autre",
+      "label": "Historique quotidien agrégé"
+    },
+    {
+      "date": "2026-09-25",
+      "type": "income",
+      "amount": 48570.0,
+      "category": "autre",
+      "label": "Historique quotidien agrégé"
+    },
+    {
+      "date": "2026-09-26",
+      "type": "expense",
+      "amount": 29520.0,
+      "category": "autre",
+      "label": "Historique quotidien agrégé"
+    },
+    {
+      "date": "2026-09-26",
+      "type": "income",
+      "amount": 55270.0,
+      "category": "autre",
+      "label": "Historique quotidien agrégé"
+    },
+    {
+      "date": "2026-09-27",
+      "type": "expense",
+      "amount": 121950.0,
+      "category": "autre",
+      "label": "Historique quotidien agrégé"
+    },
+    {
+      "date": "2026-09-27",
+      "type": "income",
+      "amount": 60440.0,
+      "category": "autre",
+      "label": "Historique quotidien agrégé"
+    },
+    {
+      "date": "2026-09-28",
+      "type": "expense",
+      "amount": 57790.0,
+      "category": "autre",
+      "label": "Historique quotidien agrégé"
+    },
+    {
+      "date": "2026-09-28",
+      "type": "income",
+      "amount": 45345.0,
+      "category": "autre",
+      "label": "Historique quotidien agrégé"
+    },
+    {
+      "date": "2026-09-29",
+      "type": "expense",
+      "amount": 27470.0,
+      "category": "autre",
+      "label": "Historique quotidien agrégé"
+    },
+    {
+      "date": "2026-09-29",
+      "type": "income",
+      "amount": 45235.0,
+      "category": "autre",
+      "label": "Historique quotidien agrégé"
+    },
+    {
+      "date": "2026-09-30",
+      "type": "expense",
+      "amount": 88740.0,
+      "category": "autre",
+      "label": "Historique quotidien agrégé"
+    },
+    {
+      "date": "2026-09-30",
+      "type": "income",
+      "amount": 46815.0,
+      "category": "autre",
+      "label": "Historique quotidien agrégé"
+    },
+    {
+      "date": "2026-10-01",
+      "type": "expense",
+      "amount": 37840.0,
+      "category": "autre",
+      "label": "Historique quotidien agrégé"
+    },
+    {
+      "date": "2026-10-01",
+      "type": "income",
+      "amount": 62500.0,
+      "category": "autre",
+      "label": "Historique quotidien agrégé"
+    },
+    {
+      "date": "2026-10-02",
+      "type": "income",
+      "amount": 35775.0,
+      "category": "autre",
+      "label": "Historique quotidien agrégé"
+    },
+    {
+      "date": "2026-10-03",
+      "type": "expense",
+      "amount": 67390.0,
+      "category": "autre",
+      "label": "Historique quotidien agrégé"
+    },
+    {
+      "date": "2026-10-03",
+      "type": "income",
+      "amount": 65240.0,
+      "category": "autre",
+      "label": "Historique quotidien agrégé"
+    },
+    {
+      "date": "2026-10-04",
+      "type": "expense",
+      "amount": 91530.0,
+      "category": "autre",
+      "label": "Historique quotidien agrégé"
+    },
+    {
+      "date": "2026-10-04",
+      "type": "income",
+      "amount": 39765.0,
+      "category": "autre",
+      "label": "Historique quotidien agrégé"
+    },
+    {
+      "date": "2026-10-05",
+      "type": "expense",
+      "amount": 39370.0,
+      "category": "autre",
+      "label": "Historique quotidien agrégé"
+    },
+    {
+      "date": "2026-10-05",
+      "type": "income",
+      "amount": 42550.0,
+      "category": "autre",
+      "label": "Historique quotidien agrégé"
+    },
+    {
+      "date": "2026-10-06",
+      "type": "expense",
+      "amount": 16680.0,
+      "category": "autre",
+      "label": "Historique quotidien agrégé"
+    },
+    {
+      "date": "2026-10-06",
+      "type": "income",
+      "amount": 38040.0,
+      "category": "autre",
+      "label": "Historique quotidien agrégé"
+    },
+    {
+      "date": "2026-10-07",
+      "type": "expense",
+      "amount": 76380.0,
+      "category": "autre",
+      "label": "Historique quotidien agrégé"
+    },
+    {
+      "date": "2026-10-07",
+      "type": "income",
+      "amount": 32325.0,
+      "category": "autre",
+      "label": "Historique quotidien agrégé"
+    },
+    {
+      "date": "2026-10-08",
+      "type": "expense",
+      "amount": 36700.0,
+      "category": "autre",
+      "label": "Historique quotidien agrégé"
+    },
+    {
+      "date": "2026-10-08",
+      "type": "income",
+      "amount": 56435.0,
+      "category": "autre",
+      "label": "Historique quotidien agrégé"
+    },
+    {
+      "date": "2026-10-09",
+      "type": "income",
+      "amount": 35025.0,
+      "category": "autre",
+      "label": "Historique quotidien agrégé"
+    },
+    {
+      "date": "2026-10-10",
+      "type": "expense",
+      "amount": 32630.0,
+      "category": "autre",
+      "label": "Historique quotidien agrégé"
+    },
+    {
+      "date": "2026-10-10",
+      "type": "income",
+      "amount": 58710.0,
+      "category": "autre",
+      "label": "Historique quotidien agrégé"
+    },
+    {
+      "date": "2026-10-11",
+      "type": "expense",
+      "amount": 89020.0,
+      "category": "autre",
+      "label": "Historique quotidien agrégé"
+    },
+    {
+      "date": "2026-10-11",
+      "type": "income",
+      "amount": 58990.0,
+      "category": "autre",
+      "label": "Historique quotidien agrégé"
+    },
+    {
+      "date": "2026-10-12",
+      "type": "expense",
+      "amount": 40590.0,
+      "category": "autre",
+      "label": "Historique quotidien agrégé"
+    },
+    {
+      "date": "2026-10-12",
+      "type": "income",
+      "amount": 40855.0,
+      "category": "autre",
+      "label": "Historique quotidien agrégé"
+    },
+    {
+      "date": "2026-10-13",
+      "type": "expense",
+      "amount": 21620.0,
+      "category": "autre",
+      "label": "Historique quotidien agrégé"
+    },
+    {
+      "date": "2026-10-13",
+      "type": "income",
+      "amount": 50115.0,
+      "category": "autre",
+      "label": "Historique quotidien agrégé"
+    },
+    {
+      "date": "2026-10-14",
+      "type": "expense",
+      "amount": 90890.0,
+      "category": "autre",
+      "label": "Historique quotidien agrégé"
+    },
+    {
+      "date": "2026-10-14",
+      "type": "income",
+      "amount": 47030.0,
+      "category": "autre",
+      "label": "Historique quotidien agrégé"
+    },
+    {
+      "date": "2026-10-15",
+      "type": "expense",
+      "amount": 72008.0,
+      "category": "autre",
+      "label": "Historique quotidien agrégé"
+    },
+    {
+      "date": "2026-10-15",
+      "type": "income",
+      "amount": 57375.0,
+      "category": "autre",
+      "label": "Historique quotidien agrégé"
+    },
+    {
+      "date": "2026-10-16",
+      "type": "expense",
+      "amount": 380.0,
+      "category": "autre",
+      "label": "Historique quotidien agrégé"
+    },
+    {
+      "date": "2026-10-16",
+      "type": "income",
+      "amount": 35820.0,
+      "category": "autre",
+      "label": "Historique quotidien agrégé"
+    },
+    {
+      "date": "2026-10-17",
+      "type": "expense",
+      "amount": 27880.0,
+      "category": "autre",
+      "label": "Historique quotidien agrégé"
+    },
+    {
+      "date": "2026-10-17",
+      "type": "income",
+      "amount": 46440.0,
+      "category": "autre",
+      "label": "Historique quotidien agrégé"
+    },
+    {
+      "date": "2026-10-18",
+      "type": "expense",
+      "amount": 83340.0,
+      "category": "autre",
+      "label": "Historique quotidien agrégé"
+    },
+    {
+      "date": "2026-10-18",
+      "type": "income",
+      "amount": 50145.0,
+      "category": "autre",
+      "label": "Historique quotidien agrégé"
+    },
+    {
+      "date": "2026-10-19",
+      "type": "expense",
+      "amount": 40920.0,
+      "category": "autre",
+      "label": "Historique quotidien agrégé"
+    },
+    {
+      "date": "2026-10-19",
+      "type": "income",
+      "amount": 35110.0,
+      "category": "autre",
+      "label": "Historique quotidien agrégé"
+    },
+    {
+      "date": "2026-10-20",
+      "type": "expense",
+      "amount": 20830.0,
+      "category": "autre",
+      "label": "Historique quotidien agrégé"
+    },
+    {
+      "date": "2026-10-20",
+      "type": "income",
+      "amount": 44085.0,
+      "category": "autre",
+      "label": "Historique quotidien agrégé"
+    },
+    {
+      "date": "2026-10-21",
+      "type": "expense",
+      "amount": 82172.0,
+      "category": "autre",
+      "label": "Historique quotidien agrégé"
+    },
+    {
+      "date": "2026-10-21",
+      "type": "income",
+      "amount": 56610.0,
+      "category": "autre",
+      "label": "Historique quotidien agrégé"
+    },
+    {
+      "date": "2026-10-22",
+      "type": "expense",
+      "amount": 33690.0,
+      "category": "autre",
+      "label": "Historique quotidien agrégé"
+    },
+    {
+      "date": "2026-10-22",
+      "type": "income",
+      "amount": 52285.0,
+      "category": "autre",
+      "label": "Historique quotidien agrégé"
+    },
+    {
+      "date": "2026-10-23",
+      "type": "income",
+      "amount": 32335.0,
+      "category": "autre",
+      "label": "Historique quotidien agrégé"
+    },
+    {
+      "date": "2026-10-24",
+      "type": "expense",
+      "amount": 27050.0,
+      "category": "autre",
+      "label": "Historique quotidien agrégé"
+    },
+    {
+      "date": "2026-10-24",
+      "type": "income",
+      "amount": 27075.0,
+      "category": "autre",
+      "label": "Historique quotidien agrégé"
+    },
+    {
+      "date": "2026-10-25",
+      "type": "expense",
+      "amount": 66890.0,
+      "category": "autre",
+      "label": "Historique quotidien agrégé"
+    },
+    {
+      "date": "2026-10-25",
+      "type": "income",
+      "amount": 51655.0,
+      "category": "autre",
+      "label": "Historique quotidien agrégé"
+    },
+    {
+      "date": "2026-10-26",
+      "type": "expense",
+      "amount": 36610.0,
+      "category": "autre",
+      "label": "Historique quotidien agrégé"
+    },
+    {
+      "date": "2026-10-26",
+      "type": "income",
+      "amount": 50850.0,
+      "category": "autre",
+      "label": "Historique quotidien agrégé"
+    },
+    {
+      "date": "2026-10-27",
+      "type": "expense",
+      "amount": 52250.0,
+      "category": "autre",
+      "label": "Historique quotidien agrégé"
+    },
+    {
+      "date": "2026-10-27",
+      "type": "income",
+      "amount": 46620.0,
+      "category": "autre",
+      "label": "Historique quotidien agrégé"
+    },
+    {
+      "date": "2026-10-28",
+      "type": "expense",
+      "amount": 99950.0,
+      "category": "autre",
+      "label": "Historique quotidien agrégé"
+    },
+    {
+      "date": "2026-10-28",
+      "type": "income",
+      "amount": 46450.0,
+      "category": "autre",
+      "label": "Historique quotidien agrégé"
+    },
+    {
+      "date": "2026-10-29",
+      "type": "expense",
+      "amount": 35420.0,
+      "category": "autre",
+      "label": "Historique quotidien agrégé"
+    },
+    {
+      "date": "2026-10-29",
+      "type": "income",
+      "amount": 48770.0,
+      "category": "autre",
+      "label": "Historique quotidien agrégé"
+    },
+    {
+      "date": "2026-10-30",
+      "type": "income",
+      "amount": 32720.0,
+      "category": "autre",
+      "label": "Historique quotidien agrégé"
+    },
+    {
+      "date": "2026-10-31",
+      "type": "expense",
+      "amount": 28010.0,
+      "category": "autre",
+      "label": "Historique quotidien agrégé"
+    },
+    {
+      "date": "2026-10-31",
+      "type": "income",
+      "amount": 50200.0,
+      "category": "autre",
+      "label": "Historique quotidien agrégé"
+    },
+    {
+      "date": "2026-11-01",
+      "type": "expense",
+      "amount": 83170.0,
+      "category": "autre",
+      "label": "Historique quotidien agrégé"
+    },
+    {
+      "date": "2026-11-01",
+      "type": "income",
+      "amount": 42075.0,
+      "category": "autre",
+      "label": "Historique quotidien agrégé"
+    },
+    {
+      "date": "2026-11-02",
+      "type": "expense",
+      "amount": 42560.0,
+      "category": "autre",
+      "label": "Historique quotidien agrégé"
+    },
+    {
+      "date": "2026-11-02",
+      "type": "income",
+      "amount": 38230.0,
+      "category": "autre",
+      "label": "Historique quotidien agrégé"
+    },
+    {
+      "date": "2026-11-04",
+      "type": "expense",
+      "amount": 87510.0,
+      "category": "autre",
+      "label": "Historique quotidien agrégé"
+    },
+    {
+      "date": "2026-11-04",
+      "type": "income",
+      "amount": 41990.0,
+      "category": "autre",
+      "label": "Historique quotidien agrégé"
+    },
+    {
+      "date": "2026-11-05",
+      "type": "expense",
+      "amount": 29830.0,
+      "category": "autre",
+      "label": "Historique quotidien agrégé"
+    },
+    {
+      "date": "2026-11-05",
+      "type": "income",
+      "amount": 43605.0,
+      "category": "autre",
+      "label": "Historique quotidien agrégé"
+    },
+    {
+      "date": "2026-11-06",
+      "type": "income",
+      "amount": 23930.0,
+      "category": "autre",
+      "label": "Historique quotidien agrégé"
+    },
+    {
+      "date": "2026-11-07",
+      "type": "expense",
+      "amount": 38240.0,
+      "category": "autre",
+      "label": "Historique quotidien agrégé"
+    },
+    {
+      "date": "2026-11-07",
+      "type": "income",
+      "amount": 44765.0,
+      "category": "autre",
+      "label": "Historique quotidien agrégé"
+    },
+    {
+      "date": "2026-11-08",
+      "type": "expense",
+      "amount": 206420.0,
+      "category": "autre",
+      "label": "Historique quotidien agrégé"
+    },
+    {
+      "date": "2026-11-08",
+      "type": "income",
+      "amount": 36785.0,
+      "category": "autre",
+      "label": "Historique quotidien agrégé"
+    },
+    {
+      "date": "2026-11-09",
+      "type": "expense",
+      "amount": 23050.0,
+      "category": "autre",
+      "label": "Historique quotidien agrégé"
+    },
+    {
+      "date": "2026-11-09",
+      "type": "income",
+      "amount": 45715.0,
+      "category": "autre",
+      "label": "Historique quotidien agrégé"
+    },
+    {
+      "date": "2026-11-10",
+      "type": "expense",
+      "amount": 15060.0,
+      "category": "autre",
+      "label": "Historique quotidien agrégé"
+    },
+    {
+      "date": "2026-11-10",
+      "type": "income",
+      "amount": 38455.0,
+      "category": "autre",
+      "label": "Historique quotidien agrégé"
+    },
+    {
+      "date": "2026-11-11",
+      "type": "expense",
+      "amount": 23210.0,
+      "category": "autre",
+      "label": "Historique quotidien agrégé"
+    },
+    {
+      "date": "2026-11-11",
+      "type": "income",
+      "amount": 48665.0,
+      "category": "autre",
+      "label": "Historique quotidien agrégé"
+    },
+    {
+      "date": "2026-11-12",
+      "type": "expense",
+      "amount": 38410.0,
+      "category": "autre",
+      "label": "Historique quotidien agrégé"
+    },
+    {
+      "date": "2026-11-12",
+      "type": "income",
+      "amount": 40195.0,
+      "category": "autre",
+      "label": "Historique quotidien agrégé"
+    },
+    {
+      "date": "2026-11-13",
+      "type": "income",
+      "amount": 45180.0,
+      "category": "autre",
+      "label": "Historique quotidien agrégé"
+    },
+    {
+      "date": "2026-11-14",
+      "type": "expense",
+      "amount": 22870.0,
+      "category": "autre",
+      "label": "Historique quotidien agrégé"
+    },
+    {
+      "date": "2026-11-14",
+      "type": "income",
+      "amount": 51415.0,
+      "category": "autre",
+      "label": "Historique quotidien agrégé"
+    },
+    {
+      "date": "2026-11-15",
+      "type": "income",
+      "amount": 37925.0,
+      "category": "autre",
+      "label": "Historique quotidien agrégé"
+    },
+    {
+      "date": "2026-11-16",
+      "type": "expense",
+      "amount": 40560.0,
+      "category": "autre",
+      "label": "Historique quotidien agrégé"
+    },
+    {
+      "date": "2026-11-16",
+      "type": "income",
+      "amount": 39570.0,
+      "category": "autre",
+      "label": "Historique quotidien agrégé"
+    },
+    {
+      "date": "2026-11-17",
+      "type": "expense",
+      "amount": 18800.0,
+      "category": "autre",
+      "label": "Historique quotidien agrégé"
+    },
+    {
+      "date": "2026-11-17",
+      "type": "income",
+      "amount": 42925.0,
+      "category": "autre",
+      "label": "Historique quotidien agrégé"
+    },
+    {
+      "date": "2026-11-18",
+      "type": "expense",
+      "amount": 88130.0,
+      "category": "autre",
+      "label": "Historique quotidien agrégé"
+    },
+    {
+      "date": "2026-11-18",
+      "type": "income",
+      "amount": 45730.0,
+      "category": "autre",
+      "label": "Historique quotidien agrégé"
+    },
+    {
+      "date": "2026-11-19",
+      "type": "expense",
+      "amount": 38420.0,
+      "category": "autre",
+      "label": "Historique quotidien agrégé"
+    },
+    {
+      "date": "2026-11-19",
+      "type": "income",
+      "amount": 61010.0,
+      "category": "autre",
+      "label": "Historique quotidien agrégé"
+    },
+    {
+      "date": "2026-11-20",
+      "type": "expense",
+      "amount": 1000.0,
+      "category": "autre",
+      "label": "Historique quotidien agrégé"
+    },
+    {
+      "date": "2026-11-20",
+      "type": "income",
+      "amount": 49835.0,
+      "category": "autre",
+      "label": "Historique quotidien agrégé"
+    },
+    {
+      "date": "2026-11-21",
+      "type": "expense",
+      "amount": 28430.0,
+      "category": "autre",
+      "label": "Historique quotidien agrégé"
+    },
+    {
+      "date": "2026-11-21",
+      "type": "income",
+      "amount": 58290.0,
+      "category": "autre",
+      "label": "Historique quotidien agrégé"
+    },
+    {
+      "date": "2026-11-22",
+      "type": "expense",
+      "amount": 99650.0,
+      "category": "autre",
+      "label": "Historique quotidien agrégé"
+    },
+    {
+      "date": "2026-11-22",
+      "type": "income",
+      "amount": 53560.0,
+      "category": "autre",
+      "label": "Historique quotidien agrégé"
+    },
+    {
+      "date": "2026-11-23",
+      "type": "expense",
+      "amount": 38220.0,
+      "category": "autre",
+      "label": "Historique quotidien agrégé"
+    },
+    {
+      "date": "2026-11-23",
+      "type": "income",
+      "amount": 58220.0,
+      "category": "autre",
+      "label": "Historique quotidien agrégé"
+    },
+    {
+      "date": "2026-11-24",
+      "type": "expense",
+      "amount": 28070.0,
+      "category": "autre",
+      "label": "Historique quotidien agrégé"
+    },
+    {
+      "date": "2026-11-24",
+      "type": "income",
+      "amount": 44815.0,
+      "category": "autre",
+      "label": "Historique quotidien agrégé"
+    },
+    {
+      "date": "2026-11-25",
+      "type": "expense",
+      "amount": 92210.0,
+      "category": "autre",
+      "label": "Historique quotidien agrégé"
+    },
+    {
+      "date": "2026-11-25",
+      "type": "income",
+      "amount": 47365.0,
+      "category": "autre",
+      "label": "Historique quotidien agrégé"
+    },
+    {
+      "date": "2026-11-26",
+      "type": "expense",
+      "amount": 39700.0,
+      "category": "autre",
+      "label": "Historique quotidien agrégé"
+    },
+    {
+      "date": "2026-11-26",
+      "type": "income",
+      "amount": 56790.0,
+      "category": "autre",
+      "label": "Historique quotidien agrégé"
+    },
+    {
+      "date": "2026-11-27",
+      "type": "expense",
+      "amount": 30000.0,
+      "category": "autre",
+      "label": "Historique quotidien agrégé"
+    },
+    {
+      "date": "2026-11-27",
+      "type": "income",
+      "amount": 34775.0,
+      "category": "autre",
+      "label": "Historique quotidien agrégé"
+    },
+    {
+      "date": "2026-11-28",
+      "type": "expense",
+      "amount": 42080.0,
+      "category": "autre",
+      "label": "Historique quotidien agrégé"
+    },
+    {
+      "date": "2026-11-28",
+      "type": "income",
+      "amount": 58540.0,
+      "category": "autre",
+      "label": "Historique quotidien agrégé"
+    },
+    {
+      "date": "2026-11-29",
+      "type": "expense",
+      "amount": 84550.0,
+      "category": "autre",
+      "label": "Historique quotidien agrégé"
+    },
+    {
+      "date": "2026-11-29",
+      "type": "income",
+      "amount": 59200.0,
+      "category": "autre",
+      "label": "Historique quotidien agrégé"
+    },
+    {
+      "date": "2026-11-30",
+      "type": "expense",
+      "amount": 39500.0,
+      "category": "autre",
+      "label": "Historique quotidien agrégé"
+    },
+    {
+      "date": "2026-11-30",
+      "type": "income",
+      "amount": 50560.0,
+      "category": "autre",
+      "label": "Historique quotidien agrégé"
+    },
+    {
+      "date": "2026-12-01",
+      "type": "expense",
+      "amount": 23900.0,
+      "category": "autre",
+      "label": "Historique quotidien agrégé"
+    },
+    {
+      "date": "2026-12-01",
+      "type": "income",
+      "amount": 43405.0,
+      "category": "autre",
+      "label": "Historique quotidien agrégé"
+    },
+    {
+      "date": "2026-12-02",
+      "type": "expense",
+      "amount": 96490.0,
+      "category": "autre",
+      "label": "Historique quotidien agrégé"
+    },
+    {
+      "date": "2026-12-02",
+      "type": "income",
+      "amount": 41205.0,
+      "category": "autre",
+      "label": "Historique quotidien agrégé"
+    },
+    {
+      "date": "2026-12-03",
+      "type": "expense",
+      "amount": 72300.0,
+      "category": "autre",
+      "label": "Historique quotidien agrégé"
+    },
+    {
+      "date": "2026-12-03",
+      "type": "income",
+      "amount": 50935.0,
+      "category": "autre",
+      "label": "Historique quotidien agrégé"
+    },
+    {
+      "date": "2026-12-04",
+      "type": "income",
+      "amount": 29365.0,
+      "category": "autre",
+      "label": "Historique quotidien agrégé"
+    },
+    {
+      "date": "2026-12-05",
+      "type": "expense",
+      "amount": 25430.0,
+      "category": "autre",
+      "label": "Historique quotidien agrégé"
+    },
+    {
+      "date": "2026-12-05",
+      "type": "income",
+      "amount": 50650.0,
+      "category": "autre",
+      "label": "Historique quotidien agrégé"
+    },
+    {
+      "date": "2026-12-06",
+      "type": "expense",
+      "amount": 77300.0,
+      "category": "autre",
+      "label": "Historique quotidien agrégé"
+    },
+    {
+      "date": "2026-12-06",
+      "type": "income",
+      "amount": 48330.0,
+      "category": "autre",
+      "label": "Historique quotidien agrégé"
+    },
+    {
+      "date": "2026-12-07",
+      "type": "expense",
+      "amount": 39600.0,
+      "category": "autre",
+      "label": "Historique quotidien agrégé"
+    },
+    {
+      "date": "2026-12-07",
+      "type": "income",
+      "amount": 50100.0,
+      "category": "autre",
+      "label": "Historique quotidien agrégé"
+    },
+    {
+      "date": "2026-12-08",
+      "type": "expense",
+      "amount": 19830.0,
+      "category": "autre",
+      "label": "Historique quotidien agrégé"
+    },
+    {
+      "date": "2026-12-08",
+      "type": "income",
+      "amount": 53030.0,
+      "category": "autre",
+      "label": "Historique quotidien agrégé"
+    },
+    {
+      "date": "2026-12-09",
+      "type": "expense",
+      "amount": 98740.0,
+      "category": "autre",
+      "label": "Historique quotidien agrégé"
+    },
+    {
+      "date": "2026-12-09",
+      "type": "income",
+      "amount": 58410.0,
+      "category": "autre",
+      "label": "Historique quotidien agrégé"
+    },
+    {
+      "date": "2026-12-10",
+      "type": "expense",
+      "amount": 38010.0,
+      "category": "autre",
+      "label": "Historique quotidien agrégé"
+    },
+    {
+      "date": "2026-12-10",
+      "type": "income",
+      "amount": 59760.0,
+      "category": "autre",
+      "label": "Historique quotidien agrégé"
+    },
+    {
+      "date": "2026-12-11",
+      "type": "income",
+      "amount": 33900.0,
+      "category": "autre",
+      "label": "Historique quotidien agrégé"
+    },
+    {
+      "date": "2026-12-12",
+      "type": "expense",
+      "amount": 32540.0,
+      "category": "autre",
+      "label": "Historique quotidien agrégé"
+    },
+    {
+      "date": "2026-12-12",
+      "type": "income",
+      "amount": 48420.0,
+      "category": "autre",
+      "label": "Historique quotidien agrégé"
+    },
+    {
+      "date": "2026-12-13",
+      "type": "expense",
+      "amount": 98050.0,
+      "category": "autre",
+      "label": "Historique quotidien agrégé"
+    },
+    {
+      "date": "2026-12-13",
+      "type": "income",
+      "amount": 48770.0,
+      "category": "autre",
+      "label": "Historique quotidien agrégé"
+    },
+    {
+      "date": "2026-12-15",
+      "type": "expense",
+      "amount": 14620.0,
+      "category": "autre",
+      "label": "Historique quotidien agrégé"
+    },
+    {
+      "date": "2026-12-15",
+      "type": "income",
+      "amount": 34175.0,
+      "category": "autre",
+      "label": "Historique quotidien agrégé"
+    },
+    {
+      "date": "2026-12-16",
+      "type": "expense",
+      "amount": 46000.0,
+      "category": "autre",
+      "label": "Historique quotidien agrégé"
+    },
+    {
+      "date": "2026-12-16",
+      "type": "income",
+      "amount": 43105.0,
+      "category": "autre",
+      "label": "Historique quotidien agrégé"
+    },
+    {
+      "date": "2026-12-17",
+      "type": "expense",
+      "amount": 34300.0,
+      "category": "autre",
+      "label": "Historique quotidien agrégé"
+    },
+    {
+      "date": "2026-12-17",
+      "type": "income",
+      "amount": 46425.0,
+      "category": "autre",
+      "label": "Historique quotidien agrégé"
+    },
+    {
+      "date": "2026-12-18",
+      "type": "expense",
+      "amount": 900.0,
+      "category": "autre",
+      "label": "Historique quotidien agrégé"
+    },
+    {
+      "date": "2026-12-18",
+      "type": "income",
+      "amount": 31600.0,
+      "category": "autre",
+      "label": "Historique quotidien agrégé"
+    },
+    {
+      "date": "2026-12-19",
+      "type": "expense",
+      "amount": 25650.0,
+      "category": "autre",
+      "label": "Historique quotidien agrégé"
+    },
+    {
+      "date": "2026-12-19",
+      "type": "income",
+      "amount": 48960.0,
+      "category": "autre",
+      "label": "Historique quotidien agrégé"
+    },
+    {
+      "date": "2026-12-20",
+      "type": "expense",
+      "amount": 85400.0,
+      "category": "autre",
+      "label": "Historique quotidien agrégé"
+    },
+    {
+      "date": "2026-12-20",
+      "type": "income",
+      "amount": 45160.0,
+      "category": "autre",
+      "label": "Historique quotidien agrégé"
+    },
+    {
+      "date": "2026-12-21",
+      "type": "expense",
+      "amount": 64750.0,
+      "category": "autre",
+      "label": "Historique quotidien agrégé"
+    },
+    {
+      "date": "2026-12-21",
+      "type": "income",
+      "amount": 44700.0,
+      "category": "autre",
+      "label": "Historique quotidien agrégé"
+    },
+    {
+      "date": "2026-12-22",
+      "type": "expense",
+      "amount": 16030.0,
+      "category": "autre",
+      "label": "Historique quotidien agrégé"
+    },
+    {
+      "date": "2026-12-22",
+      "type": "income",
+      "amount": 56840.0,
+      "category": "autre",
+      "label": "Historique quotidien agrégé"
+    },
+    {
+      "date": "2026-12-23",
+      "type": "expense",
+      "amount": 82870.0,
+      "category": "autre",
+      "label": "Historique quotidien agrégé"
+    },
+    {
+      "date": "2026-12-23",
+      "type": "income",
+      "amount": 43010.0,
+      "category": "autre",
+      "label": "Historique quotidien agrégé"
+    },
+    {
+      "date": "2026-12-24",
+      "type": "expense",
+      "amount": 37990.0,
+      "category": "autre",
+      "label": "Historique quotidien agrégé"
+    },
+    {
+      "date": "2026-12-24",
+      "type": "income",
+      "amount": 57405.0,
+      "category": "autre",
+      "label": "Historique quotidien agrégé"
+    },
+    {
+      "date": "2026-12-25",
+      "type": "income",
+      "amount": 44725.0,
+      "category": "autre",
+      "label": "Historique quotidien agrégé"
+    },
+    {
+      "date": "2026-12-26",
+      "type": "expense",
+      "amount": 30520.0,
+      "category": "autre",
+      "label": "Historique quotidien agrégé"
+    },
+    {
+      "date": "2026-12-26",
+      "type": "income",
+      "amount": 55525.0,
+      "category": "autre",
+      "label": "Historique quotidien agrégé"
+    },
+    {
+      "date": "2026-12-27",
+      "type": "expense",
+      "amount": 123380.0,
+      "category": "autre",
+      "label": "Historique quotidien agrégé"
+    },
+    {
+      "date": "2026-12-27",
+      "type": "income",
+      "amount": 40645.0,
+      "category": "autre",
+      "label": "Historique quotidien agrégé"
+    },
+    {
+      "date": "2026-12-28",
+      "type": "expense",
+      "amount": 54960.0,
+      "category": "autre",
+      "label": "Historique quotidien agrégé"
+    },
+    {
+      "date": "2026-12-28",
+      "type": "income",
+      "amount": 48035.0,
+      "category": "autre",
+      "label": "Historique quotidien agrégé"
+    },
+    {
+      "date": "2026-12-29",
+      "type": "expense",
+      "amount": 17330.0,
+      "category": "autre",
+      "label": "Historique quotidien agrégé"
+    },
+    {
+      "date": "2026-12-29",
+      "type": "income",
+      "amount": 36440.0,
+      "category": "autre",
+      "label": "Historique quotidien agrégé"
+    },
+    {
+      "date": "2026-12-30",
+      "type": "expense",
+      "amount": 83540.0,
+      "category": "autre",
+      "label": "Historique quotidien agrégé"
+    },
+    {
+      "date": "2026-12-30",
+      "type": "income",
+      "amount": 38690.0,
+      "category": "autre",
+      "label": "Historique quotidien agrégé"
+    },
+    {
+      "date": "2026-12-31",
+      "type": "expense",
+      "amount": 36530.0,
+      "category": "autre",
+      "label": "Historique quotidien agrégé"
+    },
+    {
+      "date": "2026-12-31",
+      "type": "income",
+      "amount": 52075.0,
+      "category": "autre",
+      "label": "Historique quotidien agrégé"
+    }
+  ],
+  "planned_events": []
+}
