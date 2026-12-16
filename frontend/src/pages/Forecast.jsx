@@ -7,7 +7,6 @@ import { useForecast } from '../hooks/useForecast'
 import ForecastChart from '../components/dashboard/ForecastChart'
 import StatCard from '../components/dashboard/StatCard'
 import { card, primaryBtn, ghostBtn, inputCls, iconBtn } from '../components/ui/Field'
-import { MIN_HISTORY_DAYS } from '../utils/forecast'
 import { addDaysISO } from '../utils/finance'
 
 const SINGLE_ACCOUNT_ID = 'ACC-0001'
@@ -31,7 +30,7 @@ export default function Forecast() {
   const { t, tl, fmtMoney, fmtDate } = useApp()
   const { events, addEvent, updateEvent, deleteEvent, simulateDelay, clearDelay } = useData()
   const fc = useForecast(30)
-  const { result, payload, mode } = fc
+  const { result, mode } = fc
 
   const [clientLabel, setClientLabel] = useState('')
   const [clientAmount, setClientAmount] = useState('')
@@ -94,7 +93,6 @@ export default function Forecast() {
   const start = result.daily[0].date, end = result.daily[result.daily.length - 1].date
   const delayable = events.filter((e) => e.type === 'income' && (!e.recurrence || e.recurrence === 'none'))
     .sort((a, b) => a.date.localeCompare(b.date))
-  const delayedSent = payload.planned_events.filter((e) => e.delay_days > 0)
 
   const handleAddClientPayment = (ev) => {
     ev.preventDefault()
@@ -126,8 +124,6 @@ export default function Forecast() {
     else simulateDelay(e.id, daysDiff(e.date, newDate))
   }
 
-  const level = mode === 'local' || fc.historyDays < MIN_HISTORY_DAYS ? 'limited' : fc.historyDays < 84 ? 'fair' : 'good'
-  const levelCls = { limited: 'bg-amber-100 text-amber-800 dark:bg-amber-400/20 dark:text-amber-200', fair: 'bg-rose-soft/40 text-[#8f2646] dark:bg-berry/20 dark:text-rose-soft', good: 'bg-teal-soft/60 text-teal-dark dark:bg-teal/20 dark:text-teal-soft' }[level]
   const th = 'sticky top-0 z-10 bg-white px-3 py-2.5 text-xs font-semibold uppercase tracking-wide text-slate-500 dark:bg-[#211D26] dark:text-slate-400'
   const signedMoney = (v) => `${v > 0 ? '+' : v < 0 ? '−' : ''}${fmtMoney(Math.abs(v))}`
 
@@ -251,31 +247,6 @@ export default function Forecast() {
         </section>
 
         <ForecastChart rows={fc.chartRows} threshold={result.minThreshold} horizon={result.horizon} showToggle={false} />
-
-        {/* Assumptions & reliability */}
-        <section className={card} aria-labelledby="fc-hyp">
-          <div className="mb-4 flex flex-wrap items-center justify-between gap-2">
-            <h3 id="fc-hyp" className="text-lg font-semibold">{t('hypTitle')}</h3>
-            <span className="flex items-center gap-2 text-xs text-slate-500 dark:text-slate-400">{t('hypReliability')}<span className={`rounded-full px-2.5 py-1 font-semibold ${levelCls}`}>{t('rel_' + level)}</span></span>
-          </div>
-          <dl className="grid gap-4 text-sm md:grid-cols-3">
-            <div className="space-y-1"><dt className="font-semibold">{t('hypThreshold')}</dt><dd className="text-slate-600 dark:text-slate-300">{fill(t('hypThresholdText'), { amount: fmtMoney(result.minThreshold) })}</dd></div>
-            <div className="space-y-1"><dt className="font-semibold">{t('hypModel')}</dt>
-              <dd className="text-slate-600 dark:text-slate-300">{result.modelUsed ? fill(t('hypModelLive'), { model: result.modelUsed }) : t('hypModelLocal')}</dd></div>
-            <div className="space-y-1"><dt className="font-semibold">{t('hypUncertainty')}</dt><dd className="text-slate-600 dark:text-slate-300">{t(result.hasBand ? 'hypBandShown' : 'hypBandNone')}</dd></div>
-          </dl>
-          <div className="mt-4 rounded-2xl bg-rose-soft/20 p-4 dark:bg-white/5">
-            <h4 className="mb-2 text-sm font-semibold">{t('hypAssumptions')}</h4>
-            <ul className="list-disc space-y-1 ps-5 text-sm text-slate-600 dark:text-slate-300">
-              <li>{fill(t('hypHistory'), { days: fc.historyDays })}</li>
-              <li>{fill(t('hypStart'), { amount: fmtMoney(payload.initial_balance) })}</li>
-              <li>{fill(t('hypHorizon'), { n: result.horizon })}</li>
-              <li>{fill(t('hypEvents'), { count: payload.planned_events.length })}</li>
-              <li>{delayedSent.length ? fill(t('hypDelays'), { count: delayedSent.length, list: delayedSent.map((e) => `${e.label} (+${e.delay_days} ${t('daysUnit')})`).join(', ') }) : t('hypNoDelays')}</li>
-            </ul>
-          </div>
-          <p className="mt-3 text-xs text-slate-500 dark:text-slate-400">{t('relNote')} {t('advisory')}</p>
-        </section>
 
         {/* Daily forecast table (daily_forecasts) */}
         <section className={card} aria-labelledby="fc-table">

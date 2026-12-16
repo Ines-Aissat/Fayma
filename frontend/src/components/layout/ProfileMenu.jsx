@@ -7,11 +7,11 @@ import { useAuth } from '../../hooks/AuthContext'
 // Merchant profile button with a dropdown: name, email, switch account, log out.
 export default function ProfileMenu() {
   const { t } = useApp()
-  const { user, isDemo, logout } = useAuth()
+  const { user, logout } = useAuth()
   const navigate = useNavigate()
   const [open, setOpen] = useState(false)
   const ref = useRef()
-  const name = isDemo ? t('merchant') : user.name
+  const name = user.name
 
   useEffect(() => { // close on outside click or Escape
     if (!open) return
@@ -37,7 +37,7 @@ export default function ProfileMenu() {
         <div role="menu" className="absolute end-0 top-full z-30 mt-2 w-64 rounded-2xl border border-rose-soft/40 bg-white p-2 shadow-lg dark:border-white/10 dark:bg-[#211D26]">
           <div className="border-b border-rose-soft/30 px-3 pb-2 pt-1 dark:border-white/10">
             <p className="truncate text-sm font-semibold">{name}</p>
-            <p dir="ltr" className="truncate text-xs text-slate-500 dark:text-slate-400 ltr:text-left rtl:text-right">{isDemo ? t('demoBadge') : user.email}</p>
+            <p dir="ltr" className="truncate text-xs text-slate-500 dark:text-slate-400 ltr:text-left rtl:text-right">{user.email}</p>
           </div>
           <button role="menuitem" className={`${item} mt-1`} onClick={leave} autoFocus><RefreshCw className="h-4 w-4 text-teal" aria-hidden />{t('switchAccount')}</button>
           <button role="menuitem" className={`${item} text-berry`} onClick={leave}><LogOut className="h-4 w-4" aria-hidden />{t('logout')}</button>

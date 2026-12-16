@@ -10,9 +10,9 @@ import { AppProvider } from './hooks/AppContext.jsx'
 
 // Data providers are re-created per user (key=...), so each merchant only sees their own data.
 function Root() {
-  const { user, isDemo } = useAuth()
+  const { user } = useAuth()
   return (
-    <DataProvider key={user?.email || 'anon'} storageKey={user ? dataKeyFor(user.email) : null} seedDemo={isDemo}>
+    <DataProvider key={user?.email || 'anon'} storageKey={user ? dataKeyFor(user.email) : null}>
       <AppProvider><App /></AppProvider>
     </DataProvider>
   )

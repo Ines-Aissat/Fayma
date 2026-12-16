@@ -20,7 +20,7 @@ const K = {
   errNumber: ['Entrez un nombre valide (0 ou plus).', 'Enter a valid number (0 or more).', 'أدخل رقماً صالحاً (0 أو أكثر).'],
   confirmDeleteTitle: ['Confirmer la suppression', 'Confirm deletion', 'تأكيد الحذف'], confirmDeleteTx: ['Supprimer cette transaction ? Le solde du compte sera recalculé.', 'Delete this transaction? The account balance will be recalculated.', 'حذف هذه المعاملة؟ سيُعاد حساب رصيد الحساب.'],
   noResults: ['Aucun résultat pour ces filtres.', 'No results for these filters.', 'لا نتائج لهذه المرشحات.'], results: ['résultat(s)', 'result(s)', 'نتيجة'],
-  needAccount: ['Créez d’abord un compte, ou chargez le scénario démo.', 'Create an account first, or load the demo scenario.', 'أنشئ حساباً أولاً أو حمّل السيناريو التجريبي.'], createAccount: ['Créer un compte', 'Create an account', 'إنشاء حساب'],
+  createAccount: ['Créer un compte', 'Create an account', 'إنشاء حساب'],
   cat_vente: ['Ventes', 'Sales', 'مبيعات'], cat_fournisseur: ['Fournisseurs', 'Suppliers', 'الموردون'], cat_loyer: ['Loyer', 'Rent', 'الإيجار'], cat_salaires: ['Salaires', 'Salaries', 'الرواتب'],
   cat_charges: ['Charges (eau, gaz, internet)', 'Utilities', 'الفواتير'], cat_credit_client: ['Crédit client (kridi)', 'Customer credit (kridi)', 'دين الزبائن (كريدي)'], cat_impots_taxes: ['Impôts et taxes', 'Taxes', 'الضرائب'], cat_autre: ['Autre', 'Other', 'أخرى'],
   totalBalance: ['Solde total', 'Total balance', 'الرصيد الإجمالي'], accountCount: ['Nombre de comptes', 'Number of accounts', 'عدد الحسابات'], newAccount: ['Nouveau compte', 'New account', 'حساب جديد'],

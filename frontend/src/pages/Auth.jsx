@@ -93,8 +93,6 @@ export default function Auth() {
             {err.form && <p role="alert" className="rounded-xl bg-berry/10 px-3 py-2 text-sm font-medium text-berry">{err.form}</p>}
             <button type="submit" disabled={busy} className={`${primaryBtn} w-full`}>{busy && <Loader2 className="h-4 w-4 animate-spin" />}{t(reg ? 'tabRegister' : 'tabLogin')}</button>
           </form>
-
-          <p className="mt-6 text-center text-xs text-slate-400">{t('mockNote')}</p>
         </div>
       </main>
     </div>
