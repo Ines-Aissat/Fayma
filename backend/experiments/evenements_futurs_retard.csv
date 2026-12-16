@@ -1,0 +1,21 @@
+﻿date,type,amount,label,delayed
+2027-01-03,expense,35000,Loyer du local - janvier 2027,False
+2027-01-12,expense,2600,Abonnement téléphone et internet,False
+2027-01-13,expense,24000,Événement exceptionnel - réparation vitrine réfrigérée,False
+2027-01-17,income,65000,Règlement client attendu - association de quartier,True
+2027-01-17,expense,20200,Facture Sonelgaz T1 2027 (estimation),False
+2027-01-21,expense,1700,Facture d'eau T1 2027 (estimation),False
+2027-01-27,expense,30000,Salaire employé - janvier 2027,False
+2027-01-28,expense,10500,Cotisations sociales - janvier 2027,False
+2027-01-31,expense,120000,Achat fournisseur exceptionnel - stock avant Ramadan,False
+2027-02-03,expense,35000,Loyer du local - février 2027,False
+2027-02-03,expense,45000,Achat fournisseur exceptionnel - complément Ramadan,False
+2027-02-12,expense,2600,Abonnement téléphone et internet,False
+2027-02-24,income,30000,Commande exceptionnelle - couffins de solidarité,False
+2027-02-27,expense,30000,Salaire employé - février 2027,False
+2027-02-28,expense,10500,Cotisations sociales - février 2027,False
+2027-03-03,expense,35000,Loyer du local - mars 2027,False
+2027-03-03,expense,40000,Achat fournisseur exceptionnel - stock avant Aïd el-Fitr,False
+2027-03-12,expense,2600,Abonnement téléphone et internet,False
+2027-03-27,expense,30000,Salaire employé - mars 2027,False
+2027-03-28,expense,10500,Cotisations sociales - mars 2027,False

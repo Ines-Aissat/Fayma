@@ -1,0 +1,7 @@
+horizon,modele,precision,recall,f1,tp,fp,fn,tn
+7,HW flux séparés,0.0,0.0,0.0,0,0,0,48
+7,HW flux net,0.0,0.0,0.0,0,0,0,48
+7,Baseline,0.0,0.0,0.0,0,0,0,48
+30,HW flux séparés,0.0,0.0,0.0,0,0,0,48
+30,HW flux net,0.0,0.0,0.0,0,0,0,48
+30,Baseline,0.0,0.0,0.0,0,0,0,48
